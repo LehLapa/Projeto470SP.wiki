@@ -1,13 +1,13 @@
 # Narrativa
 O Saruê Samuel, é um grafiteiro do interior de São Paulo, mas sua mente implora por mais… Ele quer ser reconhecido, quer estar entre os grandes artistas, e para isso ele precisa ir para outro lugar e vai de encontro à capital São Paulo, o coração do grafite e a arte de rua.
 
-Ao chegar, se depara com a quebra de expectativa da triste realidade vivida em São Paulo. Samuca, vindo em busca de novas oportunidades de propagar sua arte e aprender, desejando por um “gole de vida”, aclama por transformar o mundo a sua volta. 
+Ao chegar, se depara com a quebra de expectativa da triste realidade em São Paulo. Samuca, vindo em busca de novas oportunidades de propagar sua arte e aprender, desejando por um “gole de vida”, aclama por transformar o mundo a sua volta. 
 
-Na tentativa de se enturmar e se sentir pertencente, ele se encontra com Rafael, Caio e Matheus, uma gangue de baratas pichadoras e mentoras, que irão ajudá-lo em sua jornada e obstáculos que Samuca deverá percorrer, fazendo amizades pelo caminho do centro de São Paulo.
+Na tentativa de se enturmar e se sentir pertencente, ele se encontra com Rafael, Caio e Matheus, uma gangue de baratas pichadoras e mentoras, que irão ajudá-lo em sua jornada e obstáculos que Samuca deverá percorrer, fazendo amizades pelo caminho do Centro de São Paulo.
 
-Suas amizades são criadas ao ser recebido em São Paulo, o ensinarão sobre os diferentes tipos de artes, grafites e pichações. Esses aprendizados podem ser convertidos como habilidades para o jogador, (Ex: habilidades com pichação).
+Ao longo de sua jornada, Samuca vai adentrando ao mundo e a real vivência rotineira na capital o assusta. Durante seu caminho ele vai pichando locais, passando sua mensagem de revolta e indignação para que os trabalhadores que vivem isso todo dia, na tentativa de tirar a sociedade da alienação ao trabalho, responsabilidades, angústias e a gangue das baratas mentoras vão auxiliar o jogador na questão de vivência das pessoas em SP.
 
-Ao longo de sua jornada, Samuca vai adentrando ao mundo e a real vivência rotineira na capital, durante seu caminho ele vai pichando locais, passando sua mensagem de revolta e indignação para que os trabalhadores que vivem isso todo dia, na tentativa de tirar a sociedade da alienação ao trabalho, responsabilidades, angústias e a gangue das baratas mentoras vão auxiliar o jogador na questão de vivência das pessoas em SP.
+Suas amizades são criadas ao ser recebido em São Paulo, e o ensinarão sobre os diferentes tipos de artes, grafites e pichações. Esses aprendizados podem ser convertidos como habilidades para o jogador, (Ex: habilidades com pichação).
 
 # Motivação
 As pessoas mais pobres e “jogadas de lado” pela sociedade estão cansadas de ter os problemas ignorados pelo Estado e partes mais privilegiadas da cidade, a partir da pichação se revoltam e precisam mostrar que eles existem, sofrem de problemas que estão sendo acobertados pelas pessoas. Ao longo da jornada há uma pessoa de alto escalão, que não deseja que a imagem do picho seja transmitida e faz de tudo para apagar as artes feitas por essas pessoas, porque não é bem visto a mistura de classes sociais.
