@@ -2,4 +2,4 @@
 
 # Motivação
 
-# Criticas Abordadas 
+# Críticas Abordadas 
