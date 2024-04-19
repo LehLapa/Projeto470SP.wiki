@@ -10,5 +10,5 @@ No Museu terá mecânicas de gameplay furtiva, os policiais verão em um raio de
 # Fase 4
 Mecânica de parkour além de fazer puzzles e terem tempo limite para passar por alguma barreira que será desativada por um curto período de tempo e o jogador tem o objetivo de ser rápido no parkour para passar. Os puzzles serão para liberar as passagens e chegar ao topo da catedral, também alguns puzzles extras de pichações.
 
-# Fase 5 (FINAL)
+# Fase 5 (Final)
 O chefe terá mecânicas de controlar alguns servos além de atacar o jogador, para o atacar, o jogador terá que resolver diversos puzzles para atingir o chefe.
