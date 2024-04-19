@@ -5,7 +5,7 @@ Ao chegar, se depara com a quebra de expectativa da triste realidade vivida em S
 
 Na tentativa de se enturmar e se sentir pertencente, ele se encontra com Rafael, Caio e Matheus, uma gangue de baratas pichadoras e mentoras, que irão ajudá-lo em sua jornada e obstáculos que Samuca deverá percorrer, fazendo amizades pelo caminho do centro de São Paulo.
 
-Algumas amizades são criadas ao ser recebido em São Paulo, que vão o ensinando sobre os diferentes tipos de artes, grafites e pichações. Esses aprendizados podem ser convertidos como habilidades para o jogador, (Ex: habilidades com pichação).
+Suas amizades são criadas ao ser recebido em São Paulo, o ensinarão sobre os diferentes tipos de artes, grafites e pichações. Esses aprendizados podem ser convertidos como habilidades para o jogador, (Ex: habilidades com pichação).
 
 Ao longo de sua jornada, Samuel vai adentrando ao mundo da real vivência rotineira na capital,  e o durante seu caminho ele vai pichando alguns locais passando uma mensagem de revolta e indignação para que essas pessoas que vivem isso todo dia, na tentativa de tirar a sociedade da alienação ao trabalho, responsabilidades, angústias e a gangue das baratas mentoras vão auxiliar o jogador na questão de vivência das pessoas em SP.
 
