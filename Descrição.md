@@ -1,3 +1,5 @@
 # Narrativa
 
 # Motivação
+
+# Criticas Abordadas 
