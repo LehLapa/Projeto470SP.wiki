@@ -26,6 +26,9 @@
 **Pixo - lançado dia 1 de Junho de 2009**
 -  aborda sobre a comunidade do Pixo, acompanha um ex-pichador por 200 horas, mostra como os jovens usam o Spray e a tinta como forma de serem ouvidos
 
+![image](https://github.com/LehLapa/Projeto470SP/assets/127865166/145fc847-e09f-4a1c-8245-f9c7090fde8b)
+
+
 
 ### Filmes
 **Urubus - lançado dia 1 de junho de 2023**
