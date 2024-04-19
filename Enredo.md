@@ -1,5 +1,5 @@
 # Narrativa
-O Saruê Samuel, é um grafiteiro do interior de São Paulo, mas sua mente implora por mais… Ele quer ser reconhecido, quer estar entre os grandes artistas, afinal, para isso ele precisa ir para outro lugar e vai de encontro à capital São Paulo, o coração do grafite e a arte de rua.
+O Saruê Samuel, é um grafiteiro do interior de São Paulo, mas sua mente implora por mais… Ele quer ser reconhecido, quer estar entre os grandes artistas, e para isso ele precisa ir para outro lugar e vai de encontro à capital São Paulo, o coração do grafite e a arte de rua.
 
 Ao chegar, se depara com a quebra de expectativa da triste realidade vivida em São Paulo. Samuca, vindo em busca de novas oportunidades de propagar sua arte e aprender, desejando por um “gole de vida”, aclama por transformar o mundo a sua volta. 
 
