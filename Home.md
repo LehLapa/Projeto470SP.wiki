@@ -4,4 +4,4 @@ Nesse repositório, vamos abordar o projeto de um jogo, proposto em sala de aula
 
 O projeto será avaliado e apresentado em nossa Feira Cultural, como objetivo a comemoração dos 470 anos da cidade de São Paulo. 
 
-Para conhecer mais, basta clicar no link! https://www.saopaulo.sp.gov.br (Site Governo do Estado de São Paulo)
+Para conhecer mais, basta clicar no link! https://www.saopaulo.sp.gov.br _(Site - Governo do Estado de São Paulo)_
