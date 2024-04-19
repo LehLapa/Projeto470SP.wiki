@@ -19,6 +19,10 @@
  
 # Inspiração Cinematográfica 
 ### Documentarios
-**Pixo - lançado dia 1 Junho de 2009**
+**Pixo - lançado dia 1 de Junho de 2009**
 -  aborda sobre a comunidade do Pixo, acompanha um ex-pichador por 200 horas, mostra como os jovens usam o Spray e a tinta como forma de serem ouvidos
+
+
 ### Filmes
+**Urubus - lançado dia 1 de junho de 2023**
+- o Filme aborda a vida de Trinchas que comando seu grupo de pichadores que escalam prédios altos para deixarem sua marca
