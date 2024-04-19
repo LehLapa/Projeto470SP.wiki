@@ -8,6 +8,6 @@
 
 # Fase 4: Catedral da Sé
 
-# (FINAL) Fase 5: Aquário de SP 
+# (Final) Fase 5: Aquário de SP 
 
 # CRÉDITOS
