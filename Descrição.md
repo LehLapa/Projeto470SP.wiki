@@ -2,4 +2,4 @@ No projeto, vamos acompanhar o Samuel (Samuca), um Saruê que acabou de se mudar
 
 Em uma atitude de impulso e 5 minutos de coragem, viaja para São Paulo sem anseios... Ao chegar, ele faz novas amizades e sua jornada começa. 
 
-Nosso projeto em desenvolvimento, planejamos desenvolver nossos cenários e personagens, ao máximo a criação autoral. 
+Nosso projeto em progressão, planejamos desenvolver nossos cenários e personagens, ao máximo a criação autoral. 
