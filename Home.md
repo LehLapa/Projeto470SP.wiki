@@ -1,4 +1,4 @@
-Olá! Nós somos alunos da Etec Professor Basilídes de Godoy! 
+Olá! Nós somos alunos da Etec Professor Basilides de Godoy! 
 
 Nesse repositório, vamos abordar o projeto de um jogo, proposto em sala de aula. Fomos sorteados de forma aleatória por nossas orientadoras, assim como nossos locais, animais e gênero, que todos precisam compor nosso jogo. Desenvolvido na Game Engine Unity, esse projeto irá descrever passo a passo nossas decisões, design, narrativa, programação, documentações e etc. 
 
