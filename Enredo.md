@@ -10,7 +10,7 @@ Suas amizades são criadas ao ser recebido em São Paulo, o ensinarão sobre os 
 Ao longo de sua jornada, Samuca vai adentrando ao mundo e a real vivência rotineira na capital, durante seu caminho ele vai pichando locais, passando sua mensagem de revolta e indignação para que os trabalhadores que vivem isso todo dia, na tentativa de tirar a sociedade da alienação ao trabalho, responsabilidades, angústias e a gangue das baratas mentoras vão auxiliar o jogador na questão de vivência das pessoas em SP.
 
 # Motivação
-As pessoas mais pobres e “jogadas de lado” pela sociedade estão cansadas de ter os problemas ignorados pelo estado e partes mais privilegiadas da cidade, a partir da pichação se revoltam e tentam “aparecer” para mostrar que eles existem e sofrem de problemas que está sendo “escondido” pelas pessoas. Ao longo de certo processo há uma pessoa de alto escalão, de uma parte alta da sociedade, não quer que a imagem do picho seja transmitida e faz de tudo para apagar as artes feitas por essas pessoas, porque não é bem visto a mistura de classes sociais.
+As pessoas mais pobres e “jogadas de lado” pela sociedade estão cansadas de ter os problemas ignorados pelo Estado e partes mais privilegiadas da cidade, a partir da pichação se revoltam e precisam mostrar que eles existem, sofrem de problemas que estão sendo acobertados pelas pessoas. Ao longo da jornada há uma pessoa de alto escalão, que não deseja que a imagem do picho seja transmitida e faz de tudo para apagar as artes feitas por essas pessoas, porque não é bem visto a mistura de classes sociais.
 
 # Críticas Abordadas 
 
@@ -18,10 +18,10 @@ As pessoas mais pobres e “jogadas de lado” pela sociedade estão cansadas de
 
 - **FASE 1**: Crítica a vida monótona e sem sentimentos vívida pelos trabalhadores, representando o fluxo cansado e a vida limitada ao transporte público.
 
-- **FASE 2**: Crítica a revolta ao Estado e a censura oprimida em grupos de artistas, o não sentimento de pertencimento vem à tona e a maneira e é apresentado a maneira de se expressar através da arte.
+- **FASE 2**: Crítica a revolta ao Estado e a censura oprimida em grupos de artistas, o não sentimento de pertencimento vem à tona e é apresentado a maneira de se expressar através da arte.
 
 - **FASE 3**: Crítica ao questionamento “o que é ou não arte?”.
 
-- **FASE 4**: Crítica a perseguição da polícia a artistas.
+- **FASE 4**: Crítica a perseguição da polícia sobre artistas.
 
 - **FASE 5**: Crítica ao controle dos três poderes em classes discriminadas e a teoria da marionete social.
