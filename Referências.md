@@ -18,3 +18,7 @@
 # Inspirações Jogos Digitais
  
 # Inspiração Cinematográfica 
+### Documentarios
+**Pixo - lançado dia 1 Junho de 2009**
+-  aborda sobre a comunidade do Pixo, acompanha um ex-pichador por 200 horas, mostra como os jovens usam o Spray e a tinta como forma de serem ouvidos
+### Filmes
