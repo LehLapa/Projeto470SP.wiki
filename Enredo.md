@@ -7,10 +7,10 @@ Na tentativa de se enturmar e se sentir pertencente, ele se encontra com Rafael,
 
 Suas amizades são criadas ao ser recebido em São Paulo, o ensinarão sobre os diferentes tipos de artes, grafites e pichações. Esses aprendizados podem ser convertidos como habilidades para o jogador, (Ex: habilidades com pichação).
 
-Ao longo de sua jornada, Samuel vai adentrando ao mundo da real vivência rotineira na capital,  e o durante seu caminho ele vai pichando alguns locais passando uma mensagem de revolta e indignação para que essas pessoas que vivem isso todo dia, na tentativa de tirar a sociedade da alienação ao trabalho, responsabilidades, angústias e a gangue das baratas mentoras vão auxiliar o jogador na questão de vivência das pessoas em SP.
+Ao longo de sua jornada, Samuca vai adentrando ao mundo e a real vivência rotineira na capital, durante seu caminho ele vai pichando locais, passando sua mensagem de revolta e indignação para que os trabalhadores que vivem isso todo dia, na tentativa de tirar a sociedade da alienação ao trabalho, responsabilidades, angústias e a gangue das baratas mentoras vão auxiliar o jogador na questão de vivência das pessoas em SP.
 
 # Motivação
-As pessoas mais pobres e “jogados de lado” pela sociedade estão cansadas de ter os problemas ignorados pelo estado e partes mais privilegiadas da cidade, a partir da pichação se revoltam e tentam “aparecer” para mostrar que eles existem e sofrem de problemas que está sendo “escondido” pelas pessoas. Ao longo de certo processo há uma pessoa de alto escalão, de uma parte alta da sociedade, não quer que a imagem do picho seja transmitida e faz de tudo para apagar as artes feitas por essas pessoas, porque não é bem visto a mistura de classes sociais.
+As pessoas mais pobres e “jogadas de lado” pela sociedade estão cansadas de ter os problemas ignorados pelo estado e partes mais privilegiadas da cidade, a partir da pichação se revoltam e tentam “aparecer” para mostrar que eles existem e sofrem de problemas que está sendo “escondido” pelas pessoas. Ao longo de certo processo há uma pessoa de alto escalão, de uma parte alta da sociedade, não quer que a imagem do picho seja transmitida e faz de tudo para apagar as artes feitas por essas pessoas, porque não é bem visto a mistura de classes sociais.
 
 # Críticas Abordadas 
 
