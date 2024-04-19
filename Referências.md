@@ -33,3 +33,5 @@
 ### Filmes
 **Urubus - lançado dia 1 de junho de 2023**
 - o Filme aborda a vida de Trinchas que comando seu grupo de pichadores que escalam prédios altos para deixarem sua marca
+
+![image](https://github.com/LehLapa/Projeto470SP/assets/127865166/1ad3fddb-a9e1-4961-972c-66b017b9a839)
