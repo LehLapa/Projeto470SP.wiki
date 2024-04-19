@@ -1,15 +1,15 @@
 ## Fase 1: 
-- São Paulo 1 - Titãs
-- São, São Paulo - Tom Zé 
+- São Paulo 1 - _Titãs_
+- São, São Paulo - _Tom Zé_ 
 
 ## Fase 2: 
-- Pixadores 3 - Nocivo Shomon
+- Pixadores 3 - _Nocivo Shomon_
 
 ## Fase 3: 
-- A vida é desafio - Racionais
+- A vida é desafio - _Racionais_
 
 ## Fase 4: 
-- Pânico em SP - Inocentes
+- Pânico em SP - _Inocentes_
 
 ## Fase 5: 
-- Hino - Dv tribo
+- Hino - _Dv tribo_
