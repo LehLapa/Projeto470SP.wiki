@@ -16,7 +16,11 @@
 - Hino - _Dv tribo_
 
 # Inspirações Jogos Digitais
- 
+ **Bully - Lançado dia 16 de outubro de 2006, desenvolvido pela Rockstar Games**
+- Um jogo eletronico que retrata a vida de Jimmy que esta indo para uma nova escola e tem que lidar com diversas atividades escolares e "amigos"
+
+![image](https://github.com/LehLapa/Projeto470SP/assets/127865166/aafbfb48-3f89-4119-88a8-a9b4addd954d)
+
 # Inspiração Cinematográfica 
 ### Documentarios
 **Pixo - lançado dia 1 de Junho de 2009**
