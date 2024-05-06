@@ -80,3 +80,4 @@ Para o projeto, foram sorteados pelas orientadoras animais obrigatórios que dev
 
 - **Palheta de Cores**: 
 	- Representação: Fóssil 
+	- Cores: Bege 
