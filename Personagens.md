@@ -1,6 +1,6 @@
 Para o projeto, foram sorteados pelas orientadoras animais obrigatórios que devem compor o jogo. A seguir, serão apresentados os animais, nomes e funções que possuem no enredo.
 
-### - **Saruê** (Samuel - Vulgo: Samuca) - **Protagonista**
+- ### **Saruê** (Samuel - Vulgo: Samuca) - **Protagonista**
 
 **Características:**
 
@@ -12,7 +12,7 @@ Para o projeto, foram sorteados pelas orientadoras animais obrigatórios que dev
 	- **Roupas**: Tons quentes (Contraste com o amigo Gusta), Bermuda cargo c/ regata. 
 	- **Acessórios**: Mochila 
 
-### - **Barata** (Rafael, Caio e Matheus) - **Gangue dos Caros**
+- ### **Barata** (Rafael, Caio e Matheus) - **Gangue dos Caros**
 
 **Características:**
 
@@ -24,7 +24,7 @@ Para o projeto, foram sorteados pelas orientadoras animais obrigatórios que dev
 	- **Roupas**: Camisa de time, Bermuda Jeans, Tenis 12 mola, meia na canela 
 	- **Complemento**: Shoulder Bag (Bolsa de lado), Bonés, Juliette 
 
-### - **Bicho Preguiça** - **Trabalhadores Salariados** 
+- ### **Bicho Preguiça** - **Trabalhadores Salariados** 
 
 **Características:**
 
@@ -36,7 +36,7 @@ Para o projeto, foram sorteados pelas orientadoras animais obrigatórios que dev
 	- **Roupas**: Camisa polo c/ Gravata, Calça Social, (Tons de camisas pastel, gravata simples)
 	- **Complemento**: (Ideia: Todos com a cabeã baixa olhando pro celular, alienados.) ??
 
-### - **Aranha de Fio de Ouro** - **Policiais**
+- ### **Aranha de Fio de Ouro** - **Policiais**
 
 **Características:**
 
@@ -49,7 +49,7 @@ Para o projeto, foram sorteados pelas orientadoras animais obrigatórios que dev
 	- **Complemento**: Distintivo, Boina, Colete
 
 
-### - **Preá** (Teodoro  Belmonte) - **Prefeito**: Contra o Grafites e Artes de Rua
+- ### **Preá** (Teodoro  Belmonte) - **Prefeito**: Contra o Grafites e Artes de Rua
 
 **Características:**
 
@@ -61,7 +61,7 @@ Para o projeto, foram sorteados pelas orientadoras animais obrigatórios que dev
 	- **Roupas**: Terno com Tons Escuros, Gravata com cor marcante (Tons escuros)
 	- **Complemento**: Maleta do trabalho
 
-### - **Sarapós** (Gustavo Vulgo: Gusta) - **“Nemo” vida louca**
+- ### **Sarapós** (Gustavo Vulgo: Gusta) - **“Nemo” vida louca**
 
 **Características:**
 
@@ -74,7 +74,7 @@ Para o projeto, foram sorteados pelas orientadoras animais obrigatórios que dev
 	- **Complemento**: Pochete preta/couro
   
 
-### - **Titanossauro** (BryEx) - Task do Museu (Fase 3) - Modelagem na cena o representará
+- ### **Titanossauro** (BryEx) - Task do Museu (Fase 3) - Modelagem na cena o representará
 
 **Características:**
 
