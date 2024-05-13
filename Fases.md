@@ -1,5 +1,5 @@
 # Sinopse 
-Um Saruê sai da sua cidade natal no interior de São Paulo, cansado de ser desmerecido onde vive, ele no intuito de expressar sua arte em escala global e fascinado pelo grande centro metropolitano de São Paulo, decide viajar e arriscar para conhecer o grande coração do grafite e pichação.
+Um Saruê sai da sua cidade natal no interior de São Paulo, cansado de ser desmerecido onde vive, ele no intuito de expressar sua arte em escala global e fascinado pelo grande centro metropolitano de São Paulo, decide viajar e arriscar para conhecer o grande coração do grafite e pichação, em busca do seu sonho e melhor amigo, Gusta.
 Em todos os cenários que o Saruê passa, ele vai deixar sua arte como forma de protesto. 
 
 # Fase 1: Estação da Luz (Tutorial do Jogo)
