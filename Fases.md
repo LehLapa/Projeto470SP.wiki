@@ -28,7 +28,7 @@ Em todos os cenários que o Saruê passa, ele vai deixar sua arte como forma de 
 # Fase 1: Estação da Luz (Tutorial do Jogo)
 Chegando de viagem, o saruê meio perdido, ele é recebido pelas baratas que seriam seus mentores e guiarão seu caminho, mas antes o Saruê terá que mostrar seu valor para entrar no grupo (seria o tutorial do jogo) logo após isso, as baratas querem levar o Saruê a sua base na Av. Paulista, porém o jogador terá que passar por alguns puzzles para chegar a saída, antes de sair ele deixará uma grande pichação no local expressando seu protesto do grupo das baratas e dele em relação ao que está ocorrendo na cidade.
 
-**Caracterísitcas Visuais:**
+**Características Visuais:**
 - Atmosfera e cores melancólicas.
 - Protagonista irá ter contraste com a cena.
 
@@ -38,7 +38,7 @@ Chegando de viagem, o saruê meio perdido, ele é recebido pelas baratas que ser
 Chegando na Av. Paulista, o saruê fica abismado com as grandes construções e a quantidade de pessoas no local. As baratas o levam para a sua base e lá os membros compartilham um pouco sobre sua filosofia, suas experiências e as realidades da vida na cidade grande. O saruê então, sente-se motivado a usar sua arte para fazer a diferença na cidade. Juntos, eles recebem uma missão de pichar locais estratégicos na avenida, transmitindo suas mensagens e protestos por meio da arte de rua. Em meio a uma pichação, um policial aranha hostil se opõe ao que o grupo está fazendo e começa a persegui-los. O grupo então começa a correr enquanto fazem diversas pichações buscando não serem pegos. No fim, eles são encurralados em um beco, as baratas por serem pequenas conseguem escapar entrando em um bueiro, o saruê ao tentar entrar, fica preso e é pego pelo policial (Aranha de Fio de Ouro)
 Os dois começam a conversar, o policial não acredita que a pichação e o grafite sejam um tipo de arte, ele então, leva o Saruê para o Centro Cultural Banco do Brasil para mostrar o que seria “arte de verdade”.
 
-**Caracterísitcas Visuais:**
+**Características Visuais:**
 
 **Ambientes:** Maps, Torre Casper Líbero (Gazeta) e FIESP
 - Todos os pontos vão ser pichados.
@@ -48,7 +48,7 @@ Os dois começam a conversar, o policial não acredita que a pichação e o graf
 Ao ser levado para o Museu, o Saruê deverá explorar o ambiente (Será uma sala com os fósseis do Titanossauro ao centro, (BryEx)) e se depara com a “tesk” a ser realizada, unir os fósseis na ordem correta. Em um momento de distração dos policiais, o protagonista incomodado por não estar se sentindo ouvido e pertencente a toda a situação, deverá pichar a fachada do museu em sinônimo de revolta. Após isso, os agentes de autoridade chamam reforços e agora fugir sem ser visto está nas mãos do Saruê.
 Ao conseguir fugir, o saruê se sente perdido, o sentimento de solidão o toma por completo. Andando pelas ruas escuras, ele lembra da conversa com seus amigos na Avenida Paulista, comentando sobre a  Catedral da Sé, o símbolo para resistência do movimento da arte da rua, então, assim ele vai na esperança de encontrar seus amigos novamente. 
 
-**Caracterísitcas Visuais:**
+**Características Visuais:**
 
 - Policiais percorrendo verticalmente a superfície em busca do Saruê.
 - Protagonista irá expressar a sua arte na exposição do Titanossauro e fachada do Museu. 
@@ -60,7 +60,7 @@ Ao conseguir fugir, o saruê se sente perdido, o sentimento de solidão o toma p
 
 Por conta da fuga do Saruê, os policiais fazem algumas barreiras para impedir o protagonista de vagar pelas ruas, na Praça da Sé não foi diferente, o jogador terá barricadas (podem ser de teias) que só serão liberadas com os puzzles completos possuindo um tempo limite para a fase (Ex: 5 minutos para resolver 3 puzzles, caso contrário, a fase irá reiniciar), o jogador terá que resolver e passar por um parkour, gradativamente o Saruê terá o objetivo de chegar no topo de uma das torres da Catedral onde irá pichar e usará sua localização para fugir para a Fase Final tentando encontrar seus amigos e ter uma ação final contra o prefeito que está a todo custo impedindo que as pessoas mais carentes sejam notadas.
 
-**Caracterísitcas Visuais:**
+**Características Visuais:**
 
 - Show de luzes 
 - Iluminação vinda de baixo do edifício (Tons Claros), mantendo destaque para o cenário.
@@ -71,12 +71,13 @@ Por conta da fuga do Saruê, os policiais fazem algumas barreiras para impedir o
 Chegando ao aquário, ele encontra seu novo amigo Gustavo, da espécie Peixes Sarapos, e mal sabe que daquele momento em diante, ele será seu companheiro. O Prefeito da cidade, Teodoro  Belmonte não tolera a arte de rua e seus servos policiais propagam sua mensagem, o Aquário de São Paulo será a decisão final para o Saruê. Ele terá de enfrentar os lacaios do Prefeito, junto com sua nova gangue das baratas e amigo Gustavo o cardume de peixes sanguinários que são controlados pelo Alcaide Teodoro  Belmonte e sua autoridade.
 Ao decorrer do conflito e o controle do Prefeito sobre os peixes, Saruê percebe seu novo amigo Gustavo, sofrendo os efeitos do poder da autoridade e começando a se sentir controlado. Agora, Saruê deverá decidir entre executar seu companheiro ou salvar o grafite e a arte de rua. 
 
-**Caracterísitcas Visuais:**
-- Tons de Azul e Roxo (representando o místico, controle mental)
-- Fachada Inovadora (Diferente da Atual), mais destaque
-- Luzes indiretas vermelhas (iniciar combate)
-- Destaque para o combate 
-- Elaborar espaço dentro do cenário
+**Características Visuais:**
+
+- Tons de Azul e Roxo (representando o místico, controle mental).
+- Fachada Inovadora (Diferente da Atual) manter mais destaque.
+- Luzes indiretas vermelhas (iniciar combate, transmitindo perigo).
+- Destaque para o combate.
+- Elaborar espaço de percurso dentro do cenário.
 
 # CRÉDITOS
 A cena dos créditos irá se iniciar e ao fundo a cutscene de uma batalha de rima das baratas e peixes.
