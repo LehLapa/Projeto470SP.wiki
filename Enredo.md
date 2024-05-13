@@ -1,7 +1,7 @@
 # Narrativa
-O Saruê Samuel, é um grafiteiro do interior de São Paulo, mas sua mente implora por mais… Ele quer ser reconhecido, quer estar entre os grandes artistas, e para isso ele precisa ir para outro lugar e vai de encontro à capital São Paulo, o coração do grafite e a arte de rua.
+O Saruê Samuel, é um grafiteiro do interior de São Paulo, mas sua mente implora por mais… Ele quer ser reconhecido, quer estar entre os grandes artistas, e para isso ele precisa ir para outro lugar e vai de encontro à capital São Paulo, o coração do grafite e a arte de rua. Em sua cidade natal, Samuca tinha um melhor amigo, o Gusta (Gustavo). Eles possuiam os mesmos sonhos e objetivos, mas por ironia do destino, Gusta se aventurou primeiro em São Paulo, e ao chegar, sua arte não foi aceita e os policiais os pegaram e o levaram para o Áquario de São Paulo, um ambiente hostil e desde lá eles não se encontraram mais. 
 
-Ao chegar, se depara com a quebra de expectativa da triste realidade em São Paulo. Samuca, vindo em busca de novas oportunidades de propagar sua arte e aprender, desejando por um “gole de vida”, aclama por transformar o mundo a sua volta. 
+Ao Samuca chegar, se depara com a quebra de expectativa da triste realidade em São Paulo. Samuca, vindo em busca de novas oportunidades de propagar sua arte e aprender, desejando por um “gole de vida”, aclama por transformar o mundo a sua volta. 
 
 Na tentativa de se enturmar e se sentir pertencente, ele se encontra com Rafael, Caio e Matheus, uma gangue de baratas pichadoras e mentoras, que irão ajudá-lo em sua jornada e obstáculos que Samuca deverá percorrer, fazendo amizades pelo caminho do Centro de São Paulo.
 
