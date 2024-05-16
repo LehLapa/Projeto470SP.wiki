@@ -81,7 +81,7 @@ Por conta da fuga do Saruê, os policiais fazem algumas barreiras para impedir o
 - Sirene dos carros da polícia se tornam um ponto de luz da cena.
 
 # (Final) Fase 5: Aquário de SP 
-Chegando ao aquário, ele encontra seu novo amigo Gustavo, da espécie Peixes Sarapos, e mal sabe que daquele momento em diante, ele será seu companheiro. O Prefeito da cidade, Teodoro  Belmonte não tolera a arte de rua e seus servos policiais propagam sua mensagem, o Aquário de São Paulo será a decisão final para o Saruê. Ele terá de enfrentar os lacaios do Prefeito, junto com sua nova gangue das baratas e amigo Gustavo o cardume de peixes sanguinários que são controlados pelo Alcaide Teodoro  Belmonte e sua autoridade.
+Chegando ao aquário, ele encontra seu amigo Gustavo, da espécie Peixes Sarapos, a saudade toma espaço naquele momento e em diante, eles precisam se juntar para sair dessa situação. O Prefeito da cidade, Teodoro  Belmonte não tolera a arte de rua e seus servos policiais propagam sua mensagem, o Aquário de São Paulo será a decisão final para o Saruê. Ele terá de enfrentar os lacaios do Prefeito, junto com sua nova gangue das baratas e amigo Gustavo o cardume de peixes sanguinários que são controlados pelo Alcaide Teodoro  Belmonte e sua autoridade. Samuca se sente em perigo sendo perseguido pelos inimigos, percebendo que o Prefeito está rodeado por seus lacaios particulares, ele orquestra uma grande ideia... Samuca deverá fazer pichações, os cardumes rapidamente irão para os pontos apagar a arte de rua, abrindo assim uma brecha para atingir o Prefeito que por alguns está sozinho nessa multidão.
 Ao decorrer do conflito e o controle do Prefeito sobre os peixes, Saruê percebe seu novo amigo Gustavo, sofrendo os efeitos do poder da autoridade e começando a se sentir controlado. Agora, Saruê deverá decidir entre executar seu companheiro ou salvar o grafite e a arte de rua. 
 
 ## **CENÁRIO**
@@ -90,7 +90,7 @@ Ao decorrer do conflito e o controle do Prefeito sobre os peixes, Saruê percebe
 - Tons de Azul e Roxo (representando o místico, controle mental).
 - Fachada Inovadora (Diferente da Atual) manter mais destaque.
 - Luzes indiretas vermelhas (iniciar combate, transmitindo perigo).
-- Destaque para o combate.
+- Destaque para o combate // Ao iniciar o combate, as luzes se apagam e o alarme de emergência dispara as luzes vermelhas indicando o perigo e confronto.
 - Elaborar espaço de percurso dentro do cenário.
 - Ser representado os aquários durante o percurso até chegar no ambiente de combate.
 - Área de combate será representado pela praça de alimentação // Combate na jaula de alguns animais (alterações nas estruturas para representar nosso estilo).
