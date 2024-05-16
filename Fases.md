@@ -4,6 +4,7 @@ Em todos os cenários que o Saruê passa, ele vai deixar sua arte como forma de 
 
 **Aspectos Cenários em Geral:**
 
+- Câmera terceira pessoa fixa
 - Possuir contraste dos personagens com o cenário.
 - Com o passar das fases, o cenário se enche de cores e se torna mais vivo.
 - Todas as fases são estilo Cartoon.
