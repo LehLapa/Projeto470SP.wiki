@@ -48,7 +48,7 @@ Os dois começam a conversar, o policial não acredita que a pichação e o graf
 ## **CENÁRIO**
 **Características Visuais:**
 
-**Ambientes:** Maps, Torre Casper Líbero (Gazeta) e FIESP
+**Ambientes:** Masp, Torre Casper Líbero (Gazeta) e FIESP
 - Atmosfera e cores melancólicas, trazendo mais iluminação. 
 - Todos os pontos vão ser pichados.
 - Destaque para os Pontos Turísticos.
