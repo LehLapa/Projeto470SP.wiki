@@ -1,0 +1,2 @@
+- Add Img dos cenários coloridos e seguindo as instruções do Teams.
+- Add Descrição das fases (Essa parte contém na Wiki >Fases<)
