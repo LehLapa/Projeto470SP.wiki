@@ -38,4 +38,21 @@ Nessa Wiki, vamos abordar as concepts iniciais dos cenários, seguindo as intru�
 
 ![image](https://github.com/LehLapa/Projeto470SP/assets/128638269/bf7888c4-81a6-4491-8d04-4b4db939c5e9)
 
+# **Fase 2: Avenida Paulista**
+# **Fase 3: Museu (Centro Cultural Banco do Brasil)**
+
+## **CENÁRIO**
+**Características Visuais:**
+- Interior do Museu será importante.
+- Saruê irá percorrer os andares a procura dos ossos para o puzzle.
+- Cenário: Dividido em camadas/andares, visão panorâmica.
+- Policiais percorrendo verticalmente a superfície (Paredes) em busca do Saruê.
+- Protagonista irá expressar a sua arte na exposição do Titanossauro e fachada do Museu. 
+- Tons claros e iluminação presente irão descrever essa cena. 
+- Tiranossauro exposto e em destaque, restante do ambiente possui parede claras mas mantém tom sombrio.
+
+![image](https://github.com/LehLapa/Projeto470SP/assets/128638269/961d3c40-fe24-4628-b70c-6ea5e3612879)
+
+# **Fase 4: Catedral da Sé**
+# **(Final) Fase 5: Aquário de SP**
 
