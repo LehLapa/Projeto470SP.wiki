@@ -3,29 +3,6 @@ Um Saruê sai da sua cidade natal no interior de São Paulo, cansado de ser desm
 Em todos os cenários que o Saruê passar, ele vai deixar sua arte como forma de protesto. 
 
 
-## **Aspectos: Cenários em Geral:**
-
-- Câmera terceira pessoa fixa
-- Possuir contraste dos personagens com o cenário.
-- Com o passar das fases, o cenário se enche de cores e se torna mais vivo.
-- Todas as fases são estilo Cartoon.
-- Em planejamento, manter cores originais dos Pontos Turísticos.
-- Manter também as estrutura originais dos Pontos Turísticos.
-
-***
- Os horários do dia evoluem ao longo das fases.
-
-- **Amanhecendo** (Estação da Luz)
-
-- **Manhã** (Avenida Paulista)
-
-- **Tarde** (CCBB)
-
-- **Anoitecer** (Catedral da Sé)
-
-- **Madrugada** (Aquário SP)
-
-***
 
 # Fase 1: Estação da Luz (Tutorial do Jogo)
 Chegando de viagem, o saruê meio perdido, ele é recebido pelas baratas que serão seus mentores e guiarão seu caminho, mas antes o Saruê terá que mostrar seu valor para entrar no grupo (tutorial do jogo), logo após isso, as baratas querem levar o Saruê a sua base na Av. Paulista, porém o jogador terá que passar por alguns desafios (Multidão, fluxo de trabalhadores, etc) para chegar a saída, antes de partir ele deixará uma grande pichação no local expressando seu protesto do grupo das baratas e dele, a sua nova realidade na cidade.
