@@ -2,7 +2,7 @@ Olá! Seja bem vindo as Concepts do Cenário.
 
 Nessa Wiki, vamos abordar as concepts iniciais dos cenários, seguindo as intruções propostas pela orientadora. Alguns aspectos foram definitos para conter em todos as fases, como: 
 
-## **Aspectos: Cenários em Geral**
+# **Aspectos: Cenários em Geral**
 
 - Câmera: terceira pessoa fixa.
 - Possuir contraste dos personagens com o cenário.
