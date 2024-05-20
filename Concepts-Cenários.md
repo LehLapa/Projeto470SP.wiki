@@ -37,29 +37,24 @@ Ao decorrer do projeto, o Sarue terá contraste com o cenário de cores melancó
 
 # **Fase 2: Avenida Paulista**
 
-Em primeiro plano, após a introdução do player ao jogo, ele será levado ao cenário representando a Avenida Paulista. Para essas concepts, estão em pauta três pontos turísticos e marcantes da Avenida, sendo: Masp, Torre Casper Líbero (Gazeta) e FIESP. 
+Em primeiro plano, após a introdução do player ao jogo, ele será levado ao cenário representando a Avenida Paulista. Para essas concepts, estão em pauta três pontos turísticos e marcantes da Avenida, sendo: Masp, Torre Casper Líbero (Gazeta) e FIESP. As primeiras imagens a seguir contém suas respectivas descrições e elementos, estão sendo retratados os pontos turísticos separdamente e detalhadamente, em seguida, a concept art final representa a localização dos 3 pontos turísticos juntos, para melhor análise de suas distribuições perante ao cenário. Em todos os cenários, suas características visuais detalham o ar sem muita variação de cores, porém, a iluminação estã mais presente na cena ao ar livre neste momento. Nas concepts, o Protagonista Sarue está sendo representado na cor amarela e as Baratas na cor azul.
 
-
-## *CENÁRIO*
-*Características Visuais:*
-
-*Ambientes:* Masp, Torre Casper Líbero (Gazeta) e FIESP
-- Atmosfera e cores melancólicas, trazendo mais iluminação. 
-- Todos os pontos vão ser pichados.
-- Destaque para os Pontos Turísticos.
-
+Todos os pontos turísticos em detaques e citados serão pichados assim como segue a narrativa. 
 
 MASP
 
-<img width="900" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/c1f8a2ee-a52b-4b4e-9926-db08c340eedc">
+<img width="900" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/ccdc632e-796c-4e7f-b3a7-281a312466cf">
+
 
 FIESP
 
-<img width="900" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/ea4f9325-11d8-4694-bbd3-61eaffb238cc">
+<img width="900" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/750ac5f5-469a-4057-9b1e-765c5a802ad4">
+
 
 GAZETA
 
-<img width="900" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/49b0c518-e223-40bc-99a5-51add2c9ded9">
+<img width="900" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/b1f72264-ac87-4b04-81d1-d298698c759d">
+
 
 LOCALIZACAO
 
