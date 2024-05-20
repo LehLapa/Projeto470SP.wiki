@@ -36,12 +36,12 @@ Nessa Wiki, vamos abordar as concepts iniciais dos cenários, seguindo as intru�
 - Atmosfera e cores melancólicas.
 - Protagonista irá ter contraste com a cena.
 
-![image](https://github.com/LehLapa/Projeto470SP/assets/128638269/bf7888c4-81a6-4491-8d04-4b4db939c5e9)
+![](img width="100" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/bf7888c4-81a6-4491-8d04-4b4db939c5e9")
 
 # **Fase 2: Avenida Paulista**
 MASP
 
-![image](https://github.com/LehLapa/Projeto470SP/assets/128638269/c1f8a2ee-a52b-4b4e-9926-db08c340eedc)
+![](https://github.com/LehLapa/Projeto470SP/assets/128638269/c1f8a2ee-a52b-4b4e-9926-db08c340eedc)
 
 FIESP
 
