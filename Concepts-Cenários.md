@@ -39,6 +39,16 @@ Nessa Wiki, vamos abordar as concepts iniciais dos cenários, seguindo as intru�
 <img width="800" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/bf7888c4-81a6-4491-8d04-4b4db939c5e9">
 
 # **Fase 2: Avenida Paulista**
+
+## *CENÁRIO*
+*Características Visuais:*
+
+*Ambientes:* Masp, Torre Casper Líbero (Gazeta) e FIESP
+- Atmosfera e cores melancólicas, trazendo mais iluminação. 
+- Todos os pontos vão ser pichados.
+- Destaque para os Pontos Turísticos.
+
+
 MASP
 
 <img width="800" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/c1f8a2ee-a52b-4b4e-9926-db08c340eedc">
