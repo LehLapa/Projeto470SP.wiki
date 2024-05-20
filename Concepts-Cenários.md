@@ -36,24 +36,24 @@ Nessa Wiki, vamos abordar as concepts iniciais dos cenários, seguindo as intru�
 - Atmosfera e cores melancólicas.
 - Protagonista irá ter contraste com a cena.
 
-![](img width="100" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/bf7888c4-81a6-4491-8d04-4b4db939c5e9")
+<img width="800" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/bf7888c4-81a6-4491-8d04-4b4db939c5e9">
 
 # **Fase 2: Avenida Paulista**
 MASP
 
-![](https://github.com/LehLapa/Projeto470SP/assets/128638269/c1f8a2ee-a52b-4b4e-9926-db08c340eedc)
+<img width="800" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/c1f8a2ee-a52b-4b4e-9926-db08c340eedc">
 
 FIESP
 
-![image](https://github.com/LehLapa/Projeto470SP/assets/128638269/ea4f9325-11d8-4694-bbd3-61eaffb238cc)
+<img width="800" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/ea4f9325-11d8-4694-bbd3-61eaffb238cc">
 
 GAZETA
 
-![image](https://github.com/LehLapa/Projeto470SP/assets/128638269/49b0c518-e223-40bc-99a5-51add2c9ded9)
+<img width="800" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/49b0c518-e223-40bc-99a5-51add2c9ded9">
 
 LOCALIZACAO
 
-![image](https://github.com/LehLapa/Projeto470SP/assets/128638269/a482b539-9b2b-467f-9623-acb707c559eb)
+<img width="800" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/a482b539-9b2b-467f-9623-acb707c559eb">
 
 
 # **Fase 3: Museu (Centro Cultural Banco do Brasil)**
@@ -68,7 +68,7 @@ LOCALIZACAO
 - Tons claros e iluminação presente irão descrever essa cena. 
 - Tiranossauro exposto e em destaque, restante do ambiente possui parede claras mas mantém tom sombrio.
 
-![image](https://github.com/LehLapa/Projeto470SP/assets/128638269/961d3c40-fe24-4628-b70c-6ea5e3612879)
+<img width="800" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/961d3c40-fe24-4628-b70c-6ea5e3612879">
 
 # **Fase 4: Catedral da Sé**
 
@@ -80,7 +80,7 @@ LOCALIZACAO
 - Saruê vai ser pequeno em relação ao cenário, como uma sombra escalando o monumento.
 - Sirene dos carros da polícia se tornam um ponto de luz da cena.
 
-![image](https://github.com/LehLapa/Projeto470SP/assets/128638269/dd0322d1-202f-4b8a-bf47-2c1be7ae72f3)
+<img width="800" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/dd0322d1-202f-4b8a-bf47-2c1be7ae72f3">
 
 # **(Final) Fase 5: Aquário de SP**
 
@@ -94,4 +94,4 @@ LOCALIZACAO
 - Ser representado os aquários durante o percurso até chegar no ambiente de combate.
 - Área de combate será representado pela praça de alimentação // Combate na jaula de alguns animais (alterações nas estruturas para representar nosso estilo).
 
-![image](https://github.com/LehLapa/Projeto470SP/assets/128638269/3b15060f-d9d2-4566-9635-d1311ccf08ae)
+<img width="800" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/3b15060f-d9d2-4566-9635-d1311ccf08ae">
