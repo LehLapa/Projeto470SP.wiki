@@ -37,41 +37,37 @@ Ao decorrer do projeto, o Sarue terá contraste com o cenário de cores melancó
 
 # **Fase 2: Avenida Paulista**
 
-Em primeiro plano, após a introdução do player ao jogo, ele será levado ao cenário representando a Avenida Paulista. Para essas concepts, estão em pauta três pontos turísticos e marcantes da Avenida, sendo: Masp, Torre Casper Líbero (Gazeta) e FIESP. As primeiras imagens a seguir contém suas respectivas descrições e elementos, estão sendo retratados os pontos turísticos separdamente e detalhadamente, em seguida, a concept art final representa a localização dos 3 pontos turísticos juntos, para melhor análise de suas distribuições perante ao cenário. Em todos os cenários, suas características visuais detalham o ar sem muita variação de cores, porém, a iluminação estã mais presente na cena ao ar livre neste momento. Nas concepts, o Protagonista Sarue está sendo representado na cor amarela e as Baratas na cor azul.
+Em primeiro plano, após a introdução do player ao jogo, ele será levado ao cenário representando a Avenida Paulista. Para essas concepts, estão em pauta três pontos turísticos e marcantes da Avenida, sendo: Masp, Torre Casper Líbero (Gazeta) e FIESP. As primeiras imagens a seguir contém suas respectivas descrições e elementos, estão sendo retratados os pontos turísticos separdamente e detalhadamente, em seguida, a concept art final representa a localização dos 3 pontos turísticos juntos, para melhor análise de suas distribuições perante ao cenário. Em todos os cenários, suas características visuais detalham o ar sem muita variação de cores, tons opacos, porém, a iluminação estã mais presente na cena ao ar livre neste momento. Nas concepts, o Protagonista Sarue está sendo representado na cor amarela e as Baratas na cor azul.
 
 Todos os pontos turísticos em detaques e citados serão pichados assim como segue a narrativa. 
 
-MASP
+### MASP (Museu de Arte de São Paulo)
+
+A representação do Masp segue as cores originais, com os detalhes de aspecto antigo, remetendo ao escuro e alguns prédios ao fundo, em frente ao ponto turístico a Banca de Jornal é apresentada. A Banca de Jornal transmite uma atmosfera simplificada e com pouca variação de cores, na intenção de transmitir a sensação "sem vida", trazendo destaque ao ponto turístico, a Banca de Jornal possui um picho (tag) dos Caros, a gangue das baratas. A Banca de Jornal será a sede que as Baratas irão apresentar ao Sarue e compondo a cena, temos algumas árvores para contribuir a ambientação e natureza.
 
 <img width="900" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/ccdc632e-796c-4e7f-b3a7-281a312466cf">
 
+### FIESP (Federação das Indústrias do Estado de São Paulo)
 
-FIESP
+Assim como o MASP, a FIESP contém seu cenário detalhado, sendo os prédios ao redor correspondendo as cores originais da construções. O prédio da FIESP contém cores rústicas e escuras, na intenção de remeter ao prédio original localizado na Av. Paulista, possuindo dois fechos de luz nas suas laterais. 
 
 <img width="900" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/750ac5f5-469a-4057-9b1e-765c5a802ad4">
 
+### Fundação Cásper Líbero - Gazeta
 
-GAZETA
+Por fim, a Fundação Cásper Líbero exibe suas cores originais e os detaques nas letras Gazeta em sua fachada. Os prédios representados para ambientação seguem suas cores e estruturas (simplificadas) originais.
 
 <img width="900" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/b1f72264-ac87-4b04-81d1-d298698c759d">
 
+### Distribuição dos elementos ao cenários
 
-LOCALIZACAO
+A arte a seguir apresenta todos os pontos turísticos e como eles devem ser posicionados na cena juntamente com seus elementos de ambientação representados acima, pontos os quais devem ser interagidos por meio da pichação com ação do player. Suas cores constinuam rústicas, tons de marrom, preto e cinza estão presentes, separadamente ao MAPS, que possui a cor vermelha.
 
 <img width="900" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/a482b539-9b2b-467f-9623-acb707c559eb">
 
-
 # **Fase 3: Museu (Centro Cultural Banco do Brasil)**
 
-## **CENÁRIO**
-**Características Visuais:**
-- Interior do Museu será importante.
-- Saruê irá percorrer os andares a procura dos ossos para o puzzle.
-- Cenário: Dividido em camadas/andares, visão panorâmica.
-- Policiais percorrendo verticalmente a superfície (Paredes) em busca do Saruê.
-- Protagonista irá expressar a sua arte na exposição do Titanossauro e fachada do Museu. 
-- Tons claros e iluminação presente irão descrever essa cena. 
-- Tiranossauro exposto e em destaque, restante do ambiente possui parede claras mas mantém tom sombrio.
+O cenário representará o o interior do Museu, as paredes são claras e a iluminação presente descreverá essa cena, mantendo o tom sombrio (É notório o tom sombrio, mas gradativamente ao passar dos cenários o tons de cores se tornam mais vivos e em destaque). O Sarue deve percorrer os andares em buscas dos ossos para realizar o puzzel, e o cerário sepa dividido em camadas/andares, em uma visão panorâmica. O protagonista ao chegar ao momento furtivo desse puzzel, os policiais devem percorrer verticalmente a superfície (paredes) em busca do Sarue, tendo em vista que o protagonista deve expressar a sua arte na exposição do titanossauro (suspenso por cabos ao centro do prédio) e fachada do Museu. 
 
 <img width="900" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/961d3c40-fe24-4628-b70c-6ea5e3612879">
 
