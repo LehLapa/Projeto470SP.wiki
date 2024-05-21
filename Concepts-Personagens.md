@@ -1,2 +1,1 @@
-- Add Img dos Personagens coloridos e seguindo as instruções do Teams.
-- Add Descrição dos personagens (Essa parte contém na Wiki >Personagens<)
+a
