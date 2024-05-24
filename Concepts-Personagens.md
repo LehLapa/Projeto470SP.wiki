@@ -11,10 +11,12 @@ Nessa Wiki, vamos abordar as concepts iniciais dos personagens, seguindo as intr
 - **Palheta de cores**:
 	- **Pele**: Cinza Claro/Tons de Roedores
 	- **Característica marcante**: Fucinho
-	- **Roupas**: Inicial: Bermuda Escuras e Moletom. (Ideia a se solidificar: Bermuda cargo c/ regata, Tons quentes (Contraste com o amigo Gusta))
+	- **Roupas**: Bermuda cargo c/ regata, Tons quentes (Contraste com o amigo Gusta))
 	- **Acessórios**: Mochila 
 
-<img width="500" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/259e94ce-5dd7-4ac1-9f3c-983521890e57">
+<img width="800" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/259e94ce-5dd7-4ac1-9f3c-983521890e57">
+
+
 
 
 # **Barata (Rafael, Caio e Matheus) - Gangue dos Caros**
