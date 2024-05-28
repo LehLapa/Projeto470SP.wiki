@@ -36,7 +36,7 @@ Nessa Wiki, vamos abordar as concepts iniciais dos personagens, seguindo as intr
 **Características:**
 
 - **Personalidade**: NPC's, Trabalhadores CLT
-- **Comportamento**:  Trabalham Rápido, Andam Rápido, Ansiosos, "Correndo contra o tempo" (Contra Proposta com o comportamento do animal)
+- **Comportamento**:  Trabalham Rápido, Andam Rápido, Ansiosos, "Correndo contra o tempo" (Contraproposta com o comportamento do animal)
 - **Palheta de Cores**: 
 	- **Pele**: Castanho c/ bege (Grisalho)
 	- **Característica Marcante**: Mancha clara no rosto (Característica do animal)
