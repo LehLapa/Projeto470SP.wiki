@@ -112,7 +112,7 @@ https://github.com/LehLapa/Projeto470SP/assets/128638269/954d6391-bea4-4b4b-b894
 
 ## Iluminação
 
-<img height="700" width="900" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/00927101-3212-4e78-b727-93e2fc503797">
+<img height="700" width="950" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/00927101-3212-4e78-b727-93e2fc503797">
 
 
 
