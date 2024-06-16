@@ -53,17 +53,22 @@ Para a criação desse projeto, toda a estrutura (paredes, chão) foram utilizad
 
 - [Spray Paint Sound Effect](https://www.youtube.com/watch?v=o0OjLB2A0VQ) (Audio ao usar a habilidade)
 
-# Desenvolvimento
+# **Desenvolvimento**
 A seguir, vamos abordar como foi todo o **processo detalhado de desenvolvimento** da cena representada abaixo.
 
 ![image](https://github.com/LehLapa/Projeto470SP/assets/128638269/76bd06e7-707a-4299-a142-a734246e6e67)
 
-## Câmera
+## **Câmera**
 ### Representação na Cena
+
+A câmera em nosso jogo foi elaborada para ser em terceira pessoa, fixa e com o ângulo de movimentação até em torno de 90º. Sua movimentação é muito importante na cena, principalmente nas próximas fases do projeto que estão a ser desenvolvidas, ao qual os jogadores precisam de agilidade e muita observação.
 
 https://github.com/LehLapa/Projeto470SP/assets/128638269/7cbad54c-760e-46a8-849c-958f8b0208e5
 
-## Script
+## **Script da Câmera**
+
+Todo o Script apresenta suas respectivas descrições importantes. 
+
 <img height="410" width="450" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/de319bd1-bb13-4334-8a22-8657a972472d">
 <img height="400" width="350" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/b979029d-18d0-4fd1-9637-9219baf83d5e">
 
@@ -112,18 +117,27 @@ https://github.com/LehLapa/Projeto470SP/assets/128638269/7cbad54c-760e-46a8-849c
 >         }
 >
 >         sDesejado = (transform.position - player.position).normalized * dPlayer + player.position;
+>       }
 >     }
->  }
 >
 
 ## 
 
-## Movimentação
+## **Movimentação**
+
+Outro fator importante é a movimentação, utilizamos as teclas W, A, S, D.
+- **Tecla W**: Pressione para mover o personagem para a frente.
+- **Tecla A**: Pressione para mover o personagem para a esquerda.
+- **Tecla S**: Pressione para mover o personagem para trás.
+- **Tecla D**: Pressione para mover o personagem para a direita.
+
 ### Representação na Cena
 
 https://github.com/LehLapa/Projeto470SP/assets/128638269/c707c7b5-8cc2-43d6-b964-776ac638f03d
 
-## Script
+## **Script de Movimentação**
+
+Todo o Script apresenta suas respectivas descrições importantes. 
 
 > 		using System.Collections;
 > 		using System.Collections.Generic;
@@ -142,8 +156,8 @@ https://github.com/LehLapa/Projeto470SP/assets/128638269/c707c7b5-8cc2-43d6-b964
 > 		using TMPro;
 
 
-> 	public class Sarue : MonoBehaviour
-> 	{
+> 	   public class Sarue : MonoBehaviour
+> 	  {
 >
 > 		public float vel; // velocidade de movimento
 > 	    public float mouseVel; // velocidade do mouse
@@ -207,42 +221,204 @@ https://github.com/LehLapa/Projeto470SP/assets/128638269/c707c7b5-8cc2-43d6-b964
 >   	  }
 
 
-## Criação do Fluxo de Trabalhadores (Bichos Preguiças)
+## **Criação do Fluxo de Trabalhadores (Bichos Preguiças)**
+
+O fluxo de rabalhadores representa a realidade na região central da capital paulista, em nosso projeto eles se tornam o puzzel para o jogador. Seu **objetivo** é atravessar toda a multidão para chegar na outra plataforma que está atrás dos trens e concluir a pichação na parede, não se deixe colidir com os trabalhadores, **eles podem te empurrar para o vão**!
+
 ### Representação na Cena
 
 https://github.com/LehLapa/Projeto470SP/assets/128638269/6231f188-f862-42cb-8243-5918b9900804
 
-## Script
+## **Script de Movimentação dos Trabalhadores**
 
-## Criação do Vão
+Todo o Script apresenta suas respectivas descrições importantes. 
+
+> 		using System.Collections;
+> 		using System.Collections.Generic;
+> 		using System.Data;
+> 		using Unity.VisualScripting;
+> 		using UnityEngine;
+>
+> 	   public class Preguica : MonoBehaviour
+> 	  {
+>  	    Vector3 pos;
+>  	    public int n; // Start is called before the first frame update
+>
+>   	 void Start()
+>   	  {
+>    	     pos = GameObject.Find($"ProtoPreguiça{n} (1)").transform.position;
+>  	   }
+
+> 	    // Update is called once per frame
+>  	   void FixedUpdate()
+>  	   {
+>  	       transform.Translate(0.15f,0,0);
+>  	   }
+
+>   	  void OnTriggerEnter(Collider collider){
+>    	     if(collider.gameObject.tag == "delete"){
+>     	        transform.position = pos;
+>      	       }
+>   	     }
+>          }
+
+
+## **Criação do Vão**
+
+**Cuidado com o vão entre o trem e a plataforma!** É necessário cuidado. Em nosso projeto, a maneira de perder e acabar com seu progresso durante essa cena, é caindo nos vãos. 
+
 ### Representação na Cena
+
 https://github.com/LehLapa/Projeto470SP/assets/128638269/1f5e0a90-e20e-4b33-8e7a-8539d9723c40
 
-## Mudança de Cena 
-### Game Over 
-Ao cair no vão, é apresentado ao jogador a opção de "reiniciar" e "sair" do jogo.
+## **Mudança de Cena **
+De maneira mais técnica, no vão existe uma área colisão, ao personagem cair é apresenta a Tela de Game Over, com dois botôes visíveis para retornar ou sair do jogo.
+ 
+### **Game Over **
+
+Ao cair no vão, é apresentado ao jogador a opção de "reiniciar" e "sair" do jogo e também o áudio adicionado [People Screaming - Sound Effect](https://www.youtube.com/watch?v=yc-3anmzghk).
 
 ![image](https://github.com/LehLapa/Projeto470SP/assets/128638269/d149ca18-3a4b-404b-ac45-9eecf3dc65c4)
 
+## **Script de Mudança de Cena**
 
-## Script
+Todo o Script apresenta suas respectivas descrições importantes. 
 
-## Pichação (Habilidade)
+Fazendo parte do **Script de movimentação do personagem**. 
+
+> 	   void OnTriggerEnter(Collider collider)
+>     	 {
+> 			// caso colida com um objeto que o mate, ele é levado para a tela de morte
+>        	   if (collider.gameObject.tag == "morte")
+>        	 {
+>          	    SceneManager.LoadScene("gameOver");
+>      	    }else{
+> 				 Debug.Log('1');
+> 			}
+>  	   }
+
+## **Pichação (Habilidade)**
+
+A habilidade de pichação será apresentada e de muita importância em todo o desenvolvimento, está definida para iniciar ao clicar com o botão Direito do Mouse (0). 
+
+(Até o momento ão foi definida a arte exata para ser executada ao concluir a pichação)
+
 ### Representação na Cena
 
 https://github.com/LehLapa/Projeto470SP/assets/128638269/d9c5936a-41aa-4017-8075-67b19f9e855f
 
-## Script
+## **Script de Pichação**
 
-## Fase Finalizada
+Todo o Script apresenta suas respectivas descrições importantes. 
+
+> 	   using System.Collections;
+>
+> 	   using System.Collections.Generic;
+>
+> 	   using UnityEngine;
+
+> 	   public class Spray : MonoBehaviour
+>      {
+>     	   Ray raio; // um raio usado para detectar colisões
+>     	   Vector3 point; // um vetor para armazenar coordenadas
+>
+>     	   public LayerMask ignorar; // uma máscara de camada para especificar quais camadas ignorar ao lançar um raio
+>     	   public Camera cam; // uma referência à câmera principal
+>      	   public GameObject imagePrefab; // um prefab de imagem que será instanciado ao "pichar"
+>     	   public Rigidbody rb; // uma referência ao componente Rigidbody
+>     	   public AudioSource somGrafite; // um componente de áudio para reproduzir um som ao "pichar"
+>
+>     	   private int quantPicha = 0; // um contador para rastrear quantas vezes o jogador "pichou"
+>    	   private bool ContarTempoGrafite = false; // uma flag para controlar o temporizador
+>    	   private float tempoGrafite = 0f; // um temporizador para controlar o tempo entre as pichações
+
+>    	 void Update() // Se ContarTempoGrafite é true, tempoGrafite é incrementado com o tempo decorrido desde o último frame (Time.deltaTime).
+> Se tempoGrafite estiver entre 2 e 4 segundos, ContarTempoGrafite é resetado para false e tempoGrafite é zerado.
+>     	{
+>       	  if(ContarTempoGrafite){
+>            	 tempoGrafite += 1* Time.deltaTime;
+>            	 if(tempoGrafite >= 2 && tempoGrafite <= 4){
+>             	    ContarTempoGrafite = false;
+>               	  tempoGrafite = 0;
+>           	  }
+>       	  }
+>      	  if(!ContarTempoGrafite){
+>           	  if (Input.GetMouseButtonDown(0))
+>           	  {
+>                	 point = new Vector3(cam.pixelWidth / 2, cam.pixelHeight / 2, 0);
+>               	  raio = cam.ScreenPointToRay(point);
+>               	  RaycastHit hit;
+>                	 float maxDistance = 6.0f;
+>                	 if (Physics.Raycast(transform.position, transform.TransformDirection(Vector3.forward), out hit, maxDistance, ~ignorar ))
+>               	  {
+>                       	  Debug.DrawRay(transform.position, transform.TransformDirection(Vector3.forward) * hit.distance, Color.yellow);
+>                       	  quantPicha++;
+>                       	  ContarTempoGrafite = true;
+>                       	  somGrafite.Play();
+> 	
+>                        	 GameObject image = Instantiate(imagePrefab, hit.point, Quaternion.LookRotation(hit.normal));
+>                       	  image.transform.position += hit.normal * 0.01f;
+>                   	  Debug.Log(1);
+>                 }
+>             }
+>          }
+>    	}
+>     }
+
+Entretanto, é necessário um **script anexado ao personagem jogável**, a seguir o script abordado está anexado ao **script de movimentação**.
+
+>     		void OnTriggerStay(Collider collider)
+> 	   {
+>        		 if (Input.GetMouseButton(0) && collider.gameObject.tag == "pichar")
+>          {
+>           		  SceneManager.LoadScene("menu");
+>                  }
+>    	       }
+>         }
+
+## **Fase Finalizada**
+
+Por fim, a fase irá se encerrar com player chegando ao outro lado da estação e encontrando o checkpoint (sinalizado com os efeitos visuais na cena)
+
 ### Representação na Cena
 
 https://github.com/LehLapa/Projeto470SP/assets/128638269/954d6391-bea4-4b4b-b894-d1202c60216b
 
-## Script
+## **Script para Finalização da Cena**
+
+Todo o Script apresenta suas respectivas descrições importantes. 
+
 <img height="500" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/60c68d69-6852-41d9-a070-7a16d133905d">
 
-## Iluminação
+> 		using System.Collections;
+> 		using System.Collections.Generic;
+> 		using UnityEngine;
+> 		using UnityEngine.SceneManagement;
+
+> 		public class manipularCenas : MonoBehaviour
+> 	       {
+>  		 public void abrirMenu()
+>    	        {
+>     		    SceneManager.LoadScene("menu");
+>        	 }
+>    		 public void carregarCena1()
+>    	        {
+>     		   SceneManager.LoadScene("Luz");
+>   	        }
+>   		 public void carregarCena3()
+>    	        {
+>       		  SceneManager.LoadScene("catedral");
+>   	        }
+
+> 		private void Start()
+>  	       {
+>       		  Cursor.lockState = CursorLockMode.None;
+>   	       }
+> 	   }
+> 	   Menus
+
+
+## **Iluminação**
 Em nosso projeto, antes da solidificação da cena no Unity, foi realizado uma pesquisa para estudar e definir os tipos de iluminações, finalidades, principais métodos e parâmetros para compor a cena com mais objetividade e atenção.
 
 - O link a seguir irá te redirecionar para a documentação ao qual foi realizada a pesquisa: [Documento de Iluminação](https://docs.google.com/document/d/1zJkxd1ORheMdgsH90iQ9beTU6a5DYISYVzf8br-QaS0/edit?usp=sharing)
