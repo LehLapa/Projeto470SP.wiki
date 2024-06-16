@@ -68,6 +68,13 @@ https://github.com/LehLapa/Projeto470SP/assets/128638269/6231f188-f862-42cb-8243
 ## Pichação (Habilidade)
 ### Representação na Cena
 
+
+https://github.com/LehLapa/Projeto470SP/assets/128638269/d9c5936a-41aa-4017-8075-67b19f9e855f
+
+
+
+
+
  
 
 
