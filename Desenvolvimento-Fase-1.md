@@ -24,22 +24,19 @@ Para analisar e avaliar essa cena, é preciso a Game Engine Unity com a seguinte
 
 1. Clonar o projeto (Pasta está zipada para preservação do Projeto construído na Unity. Possuindo Scripts no C#, Projeto da Unity e imagem referente a pichação.
 
+Link irá redirecioná-lo para pasta no Drive: [Acesso ao Jogo](https://drive.google.com/drive/folders/1kh5m8shLBmdRZWtMXDfCwpAK9EZHKf19?usp=sharing)
+
 2. Instalar, descompactar e abrir o projeto no Unity.
 
 # Assets Utilizados 
 Para a criação desse projeto, toda a estrutura (paredes, chão) foram utilizados formas já presentes na Unity. 
 
-![image](https://github.com/LehLapa/Projeto470SP/assets/128638269/3710fb3b-748e-4187-9c31-34bd81493468)
-![image](https://github.com/LehLapa/Projeto470SP/assets/128638269/57acb609-5d00-4294-bef8-d1a38fb21ba4)
-![image](https://github.com/LehLapa/Projeto470SP/assets/128638269/617a1f15-dee1-4917-acc6-fa3ec6364e27)
-![image](https://github.com/LehLapa/Projeto470SP/assets/128638269/a72935f7-1e52-4d8c-a369-8d908e575ec3)
-![image](https://github.com/LehLapa/Projeto470SP/assets/128638269/cd982bc0-3f6c-4308-ac64-5e6d44312816)
-![image](https://github.com/LehLapa/Projeto470SP/assets/128638269/a2ebf41d-2301-41a7-9d66-5ff2c5d06292)
-![image](https://github.com/LehLapa/Projeto470SP/assets/128638269/85bad268-7ef3-4d87-af51-8d40f40997fe)
-![image](https://github.com/LehLapa/Projeto470SP/assets/128638269/8c15b6a1-74ce-4192-a04c-ef85dd8463b5)
-![image](https://github.com/LehLapa/Projeto470SP/assets/128638269/5f38dda7-d0e2-4ca1-969e-08216d957f0e)
-![image](https://github.com/LehLapa/Projeto470SP/assets/128638269/7e0a7815-3661-4574-9b3c-ced193904f51)
-![image](https://github.com/LehLapa/Projeto470SP/assets/128638269/25f64867-e3de-4adf-9c88-a775345aaaea)
+**Unity Asset Store:**
+
+![image](https://github.com/LehLapa/Projeto470SP/assets/128638269/4c71649b-9fee-4b6e-ab76-a71b26002a07)
+
+**CgTrader:**
+
 <img height="200" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/951bba71-e64d-4e43-92d8-810cc393aee3">
 
 # Efeitos Sonoros Utilizados
@@ -60,23 +57,35 @@ EFEITO SONORO PICHAÇÃO
 ## Câmera
 ### Representação na Cena
 
+## Script
+
 ## Movimentação
 ### Representação na Cena
+
+## Script
+
 
 ## Criação do Fluxo de Trabalhadores (Bichos Preguiças)
 ### Representação na Cena
 
 https://github.com/LehLapa/Projeto470SP/assets/128638269/6231f188-f862-42cb-8243-5918b9900804
 
+## Script
+
 ## Criação do Vão
 ### Representação na Cena
 
 https://github.com/LehLapa/Projeto470SP/assets/128638269/1f5e0a90-e20e-4b33-8e7a-8539d9723c40
 
+## Script
+
+
 ## Pichação (Habilidade)
 ### Representação na Cena
 
 https://github.com/LehLapa/Projeto470SP/assets/128638269/d9c5936a-41aa-4017-8075-67b19f9e855f
+
+## Script
 
 ## Mudança de Cena 
 ### Game Over 
