@@ -1,6 +1,7 @@
 # Desenvolvimento: Fase Estação da Luz 
 
-Nessa wiki iremos abordar como foi realizada toda a produção da cena, dentre: mecâncias, funcionalidades, movimentações e etc. Criado na Game Engine Unity, o player deverá atravessar todo o fluxo de personagens sem ser empurrado no vão da plataforma, ao atravessar, é preciso passar pelos trens e chegar no checkpoint representado com efeitos, o personagem jogável também possui a habilidade de pichar na cena. (Lembrando que todas as mecânicas estão funcionando, não foi aplicado as modelagens corretas dos personagens até o momento)
+Nessa wiki iremos abordar como foi realizada toda a produção da cena, dentre: mecâncias, funcionalidades, movimentações e etc. Criado na Game Engine Unity, o player deverá atravessar todo o fluxo de personagens sem ser empurrado no vão da plataforma, ao atravessar, é preciso passar pelos trens e chegar no checkpoint representado com efeitos, o personagem jogável também possui a habilidade de pichar na cena. 
+(Lembrando que todas as mecânicas estão funcionando, não foi aplicado as modelagens corretas dos personagens até o momento)
 
 # Integrantes
 
@@ -57,17 +58,23 @@ EFEITO SONORO PICHAÇÃO
 
 # Desenvolvimento
 ## Câmera
+### Representação na Cena
+
 ## Movimentação
+### Representação na Cena
+
 ## Criação do Fluxo de Trabalhadores (Bichos Preguiças)
 ### Representação na Cena
 
 https://github.com/LehLapa/Projeto470SP/assets/128638269/6231f188-f862-42cb-8243-5918b9900804
 
-
 ## Criação do Vão
-## Pichação (Habilidade)
 ### Representação na Cena
 
+https://github.com/LehLapa/Projeto470SP/assets/128638269/1f5e0a90-e20e-4b33-8e7a-8539d9723c40
+
+## Pichação (Habilidade)
+### Representação na Cena
 
 https://github.com/LehLapa/Projeto470SP/assets/128638269/d9c5936a-41aa-4017-8075-67b19f9e855f
 
