@@ -68,6 +68,58 @@ https://github.com/LehLapa/Projeto470SP/assets/128638269/7cbad54c-760e-46a8-849c
 <img height="400" width="350" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/b979029d-18d0-4fd1-9637-9219baf83d5e">
 
 
+>      using System.Collections;
+>      using System.Collections.Generic;
+>      using System.Diagnostics;
+>      using Unity.Mathematics;
+>      using Unity.VisualScripting;
+>      using UnityEngine;
+>      using UnityEngine.SocialPlatforms.GameCenter;
+>      using UnityEngine.UIElements;
+
+>      public class POV : MonoBehaviour
+>      {
+>     public Transform player; // posição do jogador
+
+>     public float dPlayer; // distancia da posição ao jogador
+>     public float vPov; // velocidade da camera
+>     public float alturaCam; // altura da camera
+
+
+>     public Vector3 axis; // eixo
+>     public Vector3 sDesejado;
+>     public Vector3 posAtual; // posição atual
+>     void Start()
+>     {
+>         axis = Vector3.up;
+>         transform.position = new Vector3(transform.position.x, player.position.y + 4f, transform.position.z);
+>     }
+
+>     void FixedUpdate(){
+>         transform.position = (transform.position - player.position).normalized * dPlayer + player.position; // deifine a posição em relação ao sarue
+>         posAtual = transform.position;
+>         alturaCam = player.position.y + 4f;
+>     }
+
+>     void Update()
+>     {
+
+>         transform.position = new Vector3(posAtual.x, alturaCam,posAtual.z); // matém a autura da camera
+>         vPov = Input.GetAxis("Mouse X") * 40; // define a velocidade da camera
+
+>         transform.RotateAround(player.position, axis, vPov * Time.deltaTime);// rotaciona a camera ao redor do boneco com o mouse
+>         if (vPov < 0)
+>         {
+>             vPov = vPov * -1; // inverte o sentindo da camera
+>         }
+
+>         sDesejado = (transform.position - player.position).normalized * dPlayer + player.position;
+>     }
+>  }
+>
+
+## 
+
 ## Movimentação
 ### Representação na Cena
 
