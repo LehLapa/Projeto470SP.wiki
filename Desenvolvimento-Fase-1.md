@@ -43,21 +43,30 @@ Para a criação desse projeto, toda a estrutura (paredes, chão) foram utilizad
 
 # Efeitos Sonoros Utilizados
 
-Link a seguir irá redirecioná-lo para a plataforma Youtube.
+Link a seguir irá redirecioná-lo para a plataforma Youtube. 
+Audio Inicial.
 ["Cuidado com o vão"](https://www.youtube.com/watch?v=eEcvFEb1Y6c)
 
 Link a seguir irá redirecioná-lo para a plataforma Youtube.
+Audio ao cair no vão.
 AUDIO CRIANCAS GRITANDO
 
 Link a seguir irá redirecioná-lo para a plataforma Youtube.
+Audio ao usar a habilidade
 EFEITO SONORO PICHAÇÃO
 
 # Desenvolvimento
 ## Câmera
 ## Movimentação
 ## Criação do Fluxo de Trabalhadores (Bichos Preguiças)
+### Representação na Cena
+
+https://github.com/LehLapa/Projeto470SP/assets/128638269/6231f188-f862-42cb-8243-5918b9900804
+
+
 ## Criação do Vão
 ## Pichação (Habilidade)
+### Representação na Cena
 
  
 
