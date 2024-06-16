@@ -80,15 +80,13 @@ https://github.com/LehLapa/Projeto470SP/assets/128638269/7cbad54c-760e-46a8-849c
 >      public class POV : MonoBehaviour
 >      {
 >     public Transform player; // posição do jogador
-
 >     public float dPlayer; // distancia da posição ao jogador
 >     public float vPov; // velocidade da camera
 >     public float alturaCam; // altura da camera
-
-
 >     public Vector3 axis; // eixo
 >     public Vector3 sDesejado;
 >     public Vector3 posAtual; // posição atual
+
 >     void Start()
 >     {
 >         axis = Vector3.up;
@@ -103,16 +101,16 @@ https://github.com/LehLapa/Projeto470SP/assets/128638269/7cbad54c-760e-46a8-849c
 
 >     void Update()
 >     {
-
+>
 >         transform.position = new Vector3(posAtual.x, alturaCam,posAtual.z); // matém a autura da camera
 >         vPov = Input.GetAxis("Mouse X") * 40; // define a velocidade da camera
-
+>
 >         transform.RotateAround(player.position, axis, vPov * Time.deltaTime);// rotaciona a camera ao redor do boneco com o mouse
 >         if (vPov < 0)
 >         {
 >             vPov = vPov * -1; // inverte o sentindo da camera
 >         }
-
+>
 >         sDesejado = (transform.position - player.position).normalized * dPlayer + player.position;
 >     }
 >  }
@@ -126,6 +124,88 @@ https://github.com/LehLapa/Projeto470SP/assets/128638269/7cbad54c-760e-46a8-849c
 https://github.com/LehLapa/Projeto470SP/assets/128638269/c707c7b5-8cc2-43d6-b964-776ac638f03d
 
 ## Script
+
+> 		using System.Collections;
+> 		using System.Collections.Generic;
+> 		using System.Globalization;
+> 		using System.Numerics;
+> 		using System.Runtime.CompilerServices;
+> 		using NUnit.Framework.Constraints;
+> 		using Unity.Cinemachine;
+> 		using Unity.Mathematics;
+> 		using Unity.VisualScripting;
+> 		using UnityEditor.Callbacks;
+> 		using UnityEngine;
+> 		using UnityEngine.AI;
+> 		using static UnityEditor.PlayerSettings;
+> 		using UnityEngine.SceneManagement;
+> 		using TMPro;
+
+
+> 	public class Sarue : MonoBehaviour
+> 	{
+>
+> 		public float vel; // velocidade de movimento
+> 	    public float mouseVel; // velocidade do mouse
+>
+> 		public float fPulo; // força do pulo
+> 		public bool noChao;// verifica se o boneco está no chão
+> 		public bool pichar; // verifica se pode pichar
+>
+> 	    public Ray raio; // raio do raycast
+> 	    public RaycastHit hit; // objeto que o raio acertou
+>
+> 		public UnityEngine.Vector3 pulo; // vector3 do pulo
+> 		public Rigidbody rb; // elemento Rigidbody
+>
+> 	    public Transform cam; // variavel da posição da camera
+> 		public Camera pov; // variavel da camera	
+
+> 		void Start()
+> 		{
+> 			noChao = true;
+> 			pichar = false;
+> 			rb = GetComponent<Rigidbody>();
+> 			Cursor.lockState = CursorLockMode.Locked;
+> 		}
+
+>   	  void Update(){
+> 			// Rotaciona para a direção que a camera aponta
+> 			if(Input.GetKey(KeyCode.W) || Input.GetKey(KeyCode.S))
+>       	  {
+> 				transform.rotation = cam.rotation;
+> 			}
+> 			// Pula ao apertar o espaço
+>      	   if (Input.GetKeyDown(KeyCode.Space) && noChao == true)
+>       	  {
+>            	 rb.AddForce(pulo * fPulo, ForceMode.Impulse);
+>             	noChao = false;
+>       	  }
+> 			// Identifica se o boneco está no chão
+> 			if (Physics.Raycast(transform.position, transform.TransformDirection(UnityEngine.Vector3.down), out hit, 5))
+>   	      {
+>    	         Debug.DrawRay(transform.position, transform.TransformDirection(UnityEngine.Vector3.down) * hit.distance, Color.yellow);
+> 				noChao = true;
+>    	     }else{
+> 				noChao = false;
+> 			}
+>  	   }	
+
+> 		void LateUpdate()
+> 	    {
+> 			// Andar
+> 			if(Input.GetKey(KeyCode.D)){
+> 				transform.Translate(vel,0,0);
+> 			}else if(Input.GetKey(KeyCode.A)){
+> 				transform.Translate(-vel,0,0);
+> 			}
+> 			if(Input.GetKey(KeyCode.W)){
+> 				transform.Translate(0,0,vel);
+> 			}else if(Input.GetKey(KeyCode.S)){
+> 				transform.Translate(0,0,-vel);
+> 			}
+>   	  }
+
 
 ## Criação do Fluxo de Trabalhadores (Bichos Preguiças)
 ### Representação na Cena
