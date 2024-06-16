@@ -117,9 +117,3 @@ O link a seguir irá te redirecionar para a documentação ao qual foi realizada
 
 <img height="700" width="950" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/00927101-3212-4e78-b727-93e2fc503797">
 
-
-
-
- 
-
-
