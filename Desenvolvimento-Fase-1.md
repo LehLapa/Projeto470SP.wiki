@@ -56,7 +56,7 @@ Para a criação desse projeto, toda a estrutura (paredes, chão) foram utilizad
 # Desenvolvimento
 A seguir, vamos abordar como foi todo o **processo detalhado de desenvolvimento** da cena representada abaixo.
 
-<img height="700" width="1200" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/00927101-3212-4e78-b727-93e2fc503797">
+<img height="800" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/00927101-3212-4e78-b727-93e2fc503797">
 
 ## Câmera
 ### Representação na Cena
