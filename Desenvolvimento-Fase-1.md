@@ -111,6 +111,9 @@ https://github.com/LehLapa/Projeto470SP/assets/128638269/954d6391-bea4-4b4b-b894
 <img height="500" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/60c68d69-6852-41d9-a070-7a16d133905d">
 
 ## Iluminação
+Em nosso projeto, antes da solidificação da cena no Unity, foi realizado uma pesquisa para estudar e definir os tipos de iluminações, finalidades, principais métodos e parâmetros para compor a cena com mais objetividade e atenção.
+
+O link a seguir irá te redirecionar para a documentação ao qual foi realizada a pesquisa: [Documento de Iluminação](https://docs.google.com/document/d/1zJkxd1ORheMdgsH90iQ9beTU6a5DYISYVzf8br-QaS0/edit?usp=sharing)
 
 <img height="700" width="950" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/00927101-3212-4e78-b727-93e2fc503797">
 
