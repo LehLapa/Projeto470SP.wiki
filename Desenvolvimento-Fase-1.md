@@ -80,10 +80,14 @@ https://github.com/LehLapa/Projeto470SP/assets/128638269/6231f188-f862-42cb-8243
 
 ## Criação do Vão
 ### Representação na Cena
-
 https://github.com/LehLapa/Projeto470SP/assets/128638269/1f5e0a90-e20e-4b33-8e7a-8539d9723c40
 
+## Mudança de Cena 
+### Game Over 
+### Representação na Cena
+
 ## Script
+
 
 
 ## Pichação (Habilidade)
@@ -93,14 +97,7 @@ https://github.com/LehLapa/Projeto470SP/assets/128638269/d9c5936a-41aa-4017-8075
 
 ## Script
 
-## Mudança de Cena 
-### Game Over 
-### Representação na Cena
-
-## Script
-
-
-### Fase Finalizada
+## Fase Finalizada
 ### Representação na Cena
 
 ## Script
