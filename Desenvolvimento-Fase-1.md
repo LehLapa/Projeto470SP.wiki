@@ -57,10 +57,16 @@ EFEITO SONORO PICHAÇÃO
 ## Câmera
 ### Representação na Cena
 
+https://github.com/LehLapa/Projeto470SP/assets/128638269/7cbad54c-760e-46a8-849c-958f8b0208e5
+
+
 ## Script
 
 ## Movimentação
 ### Representação na Cena
+
+https://github.com/LehLapa/Projeto470SP/assets/128638269/c707c7b5-8cc2-43d6-b964-776ac638f03d
+
 
 ## Script
 
@@ -91,8 +97,14 @@ https://github.com/LehLapa/Projeto470SP/assets/128638269/d9c5936a-41aa-4017-8075
 ### Game Over 
 ### Representação na Cena
 
+## Script
+
+
 ### Fase Finalizada
 ### Representação na Cena
+
+## Script
+
 
 
 
