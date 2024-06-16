@@ -56,7 +56,7 @@ Para a criação desse projeto, toda a estrutura (paredes, chão) foram utilizad
 # Desenvolvimento
 A seguir, vamos abordar como foi todo o **processo detalhado de desenvolvimento** da cena representada abaixo.
 
-<img height="600" width="900" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/00927101-3212-4e78-b727-93e2fc503797">
+![image](https://github.com/LehLapa/Projeto470SP/assets/128638269/76bd06e7-707a-4299-a142-a734246e6e67)
 
 ## Câmera
 ### Representação na Cena
@@ -73,7 +73,6 @@ https://github.com/LehLapa/Projeto470SP/assets/128638269/7cbad54c-760e-46a8-849c
 
 https://github.com/LehLapa/Projeto470SP/assets/128638269/c707c7b5-8cc2-43d6-b964-776ac638f03d
 
-
 ## Script
 
 ## Criação do Fluxo de Trabalhadores (Bichos Preguiças)
@@ -89,6 +88,10 @@ https://github.com/LehLapa/Projeto470SP/assets/128638269/1f5e0a90-e20e-4b33-8e7a
 
 ## Mudança de Cena 
 ### Game Over 
+Ao cair no vão, é apresentado ao jogador a opção de "reiniciar" e "sair" do jogo.
+
+![image](https://github.com/LehLapa/Projeto470SP/assets/128638269/d149ca18-3a4b-404b-ac45-9eecf3dc65c4)
+
 
 ## Script
 
@@ -107,8 +110,9 @@ https://github.com/LehLapa/Projeto470SP/assets/128638269/954d6391-bea4-4b4b-b894
 ## Script
 <img height="500" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/60c68d69-6852-41d9-a070-7a16d133905d">
 
+## Iluminação
 
-
+<img height="700" width="900" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/00927101-3212-4e78-b727-93e2fc503797">
 
 
 
