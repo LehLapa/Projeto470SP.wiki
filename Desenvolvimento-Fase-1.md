@@ -333,7 +333,7 @@ Todo o Script apresenta suas respectivas descrições importantes.
 >    	   private float tempoGrafite = 0f; // um temporizador para controlar o tempo entre as pichações
 
 >    	 void Update() // Se ContarTempoGrafite é true, tempoGrafite é incrementado com o tempo decorrido desde o último frame (Time.deltaTime).
-> Se tempoGrafite estiver entre 2 e 4 segundos, ContarTempoGrafite é resetado para false e tempoGrafite é zerado.
+>                      // Se tempoGrafite estiver entre 2 e 4 segundos, ContarTempoGrafite é resetado para false e tempoGrafite é zerado.
 >     	{
 >       	  if(ContarTempoGrafite){
 >            	 tempoGrafite += 1* Time.deltaTime;
@@ -345,10 +345,10 @@ Todo o Script apresenta suas respectivas descrições importantes.
 >      	  if(!ContarTempoGrafite){
 >           	  if (Input.GetMouseButtonDown(0))
 >           	  {
->                	 point = new Vector3(cam.pixelWidth / 2, cam.pixelHeight / 2, 0);
->               	  raio = cam.ScreenPointToRay(point);
+>                	 point = new Vector3(cam.pixelWidth / 2, cam.pixelHeight / 2, 0); // Define point como o ponto central da tela.
+>               	  raio = cam.ScreenPointToRay(point); // Cria um raio a partir da câmera passando por point.
 >               	  RaycastHit hit;
->                	 float maxDistance = 6.0f;
+>                	 float maxDistance = 6.0f; // Define maxDistance como 6.0f.
 >                	 if (Physics.Raycast(transform.position, transform.TransformDirection(Vector3.forward), out hit, maxDistance, ~ignorar ))
 >               	  {
 >                       	  Debug.DrawRay(transform.position, transform.TransformDirection(Vector3.forward) * hit.distance, Color.yellow);
