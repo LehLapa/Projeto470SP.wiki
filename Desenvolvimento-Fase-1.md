@@ -78,6 +78,13 @@ https://github.com/LehLapa/Projeto470SP/assets/128638269/1f5e0a90-e20e-4b33-8e7a
 
 https://github.com/LehLapa/Projeto470SP/assets/128638269/d9c5936a-41aa-4017-8075-67b19f9e855f
 
+## Mudança de Cena 
+### Game Over 
+### Representação na Cena
+
+### Fase Finalizada
+### Representação na Cena
+
 
 
 
