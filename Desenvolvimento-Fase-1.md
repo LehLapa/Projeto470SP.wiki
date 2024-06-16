@@ -3,7 +3,7 @@
 Nessa wiki iremos abordar como foi realizada toda a produção da cena, dentre: mecâncias, funcionalidades, movimentações e etc. Criado na Game Engine Unity, o player deverá atravessar todo o fluxo de personagens sem ser empurrado no vão da plataforma, ao atravessar, é preciso passar pelos trens e chegar no checkpoint representado com efeitos, o personagem jogável também possui a habilidade de pichar na cena. 
 (Lembrando que todas as mecânicas estão funcionando, não foi aplicado as modelagens corretas dos personagens até o momento)
 
-# Integrantes
+# Integrantes 
 
 - **Aluno**: Filipe Custodio Gonçalves
 
@@ -276,7 +276,7 @@ De maneira mais técnica, no vão existe uma área colisão, ao personagem cair 
  
 ### **Game Over **
 
-Ao cair no vão, é apresentado ao jogador a opção de "reiniciar" e "sair" do jogo e também o áudio adicionado [People Screaming - Sound Effect](https://www.youtube.com/watch?v=yc-3anmzghk).
+Ao cair no vão, é apresentado ao jogador a opção de "reiniciar" e "sair" do jogo e também o áudio adicionado [People Screaming - Sound Effect](https://www.youtube.com/watch?v=yc-3anmzghk)
 
 ![image](https://github.com/LehLapa/Projeto470SP/assets/128638269/d149ca18-3a4b-404b-ac45-9eecf3dc65c4)
 
@@ -389,6 +389,7 @@ https://github.com/LehLapa/Projeto470SP/assets/128638269/954d6391-bea4-4b4b-b894
 Todo o Script apresenta suas respectivas descrições importantes. 
 
 <img height="500" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/60c68d69-6852-41d9-a070-7a16d133905d">
+
 
 > 		using System.Collections;
 > 		using System.Collections.Generic;
