@@ -56,7 +56,7 @@ Para a criação desse projeto, toda a estrutura (paredes, chão) foram utilizad
 # Desenvolvimento
 A seguir, vamos abordar como foi todo o **processo detalhado de desenvolvimento** da cena representada abaixo.
 
-<img height="900" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/00927101-3212-4e78-b727-93e2fc503797">
+<img height="700" width="1200" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/00927101-3212-4e78-b727-93e2fc503797">
 
 ## Câmera
 ### Representação na Cena
@@ -64,8 +64,8 @@ A seguir, vamos abordar como foi todo o **processo detalhado de desenvolvimento*
 https://github.com/LehLapa/Projeto470SP/assets/128638269/7cbad54c-760e-46a8-849c-958f8b0208e5
 
 ## Script
-<img height="500" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/de319bd1-bb13-4334-8a22-8657a972472d">
-<img height="500" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/b979029d-18d0-4fd1-9637-9219baf83d5e">
+<img height="410" width="450" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/de319bd1-bb13-4334-8a22-8657a972472d">
+<img height="400" width="350" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/b979029d-18d0-4fd1-9637-9219baf83d5e">
 
 
 ## Movimentação
