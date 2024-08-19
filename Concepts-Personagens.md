@@ -31,18 +31,10 @@ Nessa Wiki, vamos abordar as concepts iniciais dos personagens, seguindo as intr
 
 <img width="800" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/22e10f36-eb12-4bcc-9891-1ea559591048">
 
-<img width="800" src="">
-<img width="800" src="">
-<img width="800" src="">
-https://github.com/user-attachments/assets/190469bb-5465-4104-84ed-faf126b0f41c
-
-
-https://github.com/user-attachments/assets/89679f67-9046-4038-b527-f1bb6ddd5246
-https://github.com/user-attachments/assets/5a05a6b5-f8ca-4fe8-b7c3-6d95868cd041
-https://github.com/user-attachments/assets/429593dd-d1ae-4c06-b4d2-034dc6f5d765
-
-
-
+<img width="800" src="https://github.com/user-attachments/assets/190469bb-5465-4104-84ed-faf126b0f41c">
+<img width="800" src="https://github.com/user-attachments/assets/89679f67-9046-4038-b527-f1bb6ddd5246">
+<img width="800" src="https://github.com/user-attachments/assets/5a05a6b5-f8ca-4fe8-b7c3-6d95868cd041">
+<img width="800" src="https://github.com/user-attachments/assets/429593dd-d1ae-4c06-b4d2-034dc6f5d765">
 
 # **Bicho Preguiça - Trabalhadores Assalariados**
 
