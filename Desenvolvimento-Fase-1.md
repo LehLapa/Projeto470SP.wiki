@@ -223,7 +223,7 @@ Todo o Script apresenta suas respectivas descrições importantes.
 
 ## **Criação do Fluxo de Trabalhadores (Bichos Preguiças)**
 
-O fluxo de rabalhadores representa a realidade na região central da capital paulista, em nosso projeto eles se tornam o puzzel para o jogador. Seu **objetivo** é atravessar toda a multidão para chegar na outra plataforma que está atrás dos trens e concluir a pichação na parede, não se deixe colidir com os trabalhadores, **eles podem te empurrar para o vão**!
+O fluxo de trabalhadores representa a realidade na região central da capital paulista, em nosso projeto eles se tornam o puzzel para o jogador. Seu **objetivo** é atravessar toda a multidão para chegar na outra plataforma que está atrás dos trens e concluir a pichação na parede, não se deixe colidir com os trabalhadores, **eles podem te empurrar para o vão**!
 
 ### Representação na Cena
 
