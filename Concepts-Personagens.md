@@ -1,6 +1,6 @@
 Olá! Seja bem vindo as **Concepts dos Personagens**.
 
-Nessa Wiki, vamos abordar as concepts iniciais dos personagens, seguindo as intruções propostas pela orientadora. Cada personagem possui sua personalidade, comportamento e estilo, nos baseamos na rotina e vivências de São Paulo. 
+Nessa Wiki, vamos abordar as Concepts iniciais dos personagens, seguindo as instruções propostas pela orientadora. Cada personagem possui sua personalidade, comportamento e estilo, nos baseamos na rotina e vivências de São Paulo. Com o progresso do projeto, acrescentamos também os Turns Arounds realizados para auxiliar na modelagem.
 
 # **Saruê (Samuel - Vulgo: Samuca) - Protagonista**
 
@@ -11,11 +11,10 @@ Nessa Wiki, vamos abordar as concepts iniciais dos personagens, seguindo as intr
 - **Palheta de cores**:
 	- **Pele**: Cinza Claro/Tons de Roedores
 	- **Característica marcante**: Fucinho
-	- **Roupas**: Bermuda cargo c/ regata, Tons quentes (Contraste com o amigo Gusta))
+	- **Roupa**: Bermuda cargo c/ regata, Tons quentes (Contraste com o amigo Gusta))
 	- **Acessórios**: Mochila 
 
 <img width="800" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/c7ba342d-2f0c-4f2c-9956-e4d5bb9e642c">
-
 
 # **Barata (Rafael, Caio e Matheus) - Gangue dos Caros**
 
