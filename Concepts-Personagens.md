@@ -73,6 +73,8 @@ Nessa Wiki, vamos abordar as concepts iniciais dos personagens, seguindo as intr
 
 <img width="800" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/79605940-4f00-416c-90dd-81c2c8ebcddd">
 
+<img width="800" src="https://github.com/user-attachments/assets/ba6dd06e-a7e7-4c06-aff0-5913804c648d">
+
 # **Sarapós (Gustavo Vulgo: Gusta) - “Nemo” vida louca**
 
 *Características:*
