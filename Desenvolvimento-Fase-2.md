@@ -82,18 +82,6 @@ O código a seguir controla o personagem e támbem utiliza algumas interações,
 >            }
 >        }
 
-
-
-
-
-
-
-
-
-
-
-
-
 # Policial 
 ### Representação na Cena
 
@@ -153,7 +141,6 @@ Para o Script, esse código faz com que o policial siga o personagem usando o si
 >           
 >           
 
-
 # Movimento do carro
 ### Representação na Cena
 De maneira geral, este código faz com que o carro se mova no eixo Z, e se destrói quando move para além de uma certa posição do eixo X, que é aonde acaba a cena.
@@ -193,6 +180,70 @@ De maneira geral, este código faz com que o carro se mova no eixo Z, e se destr
 # Pichação (Habilidade)
 
 
+ >            using System.Collections;
+ >            using System.Collections.Generic;
+ >            using UnityEngine;
+
+
+ >            public class Spray : MonoBehaviour
+ >             {
+ >            	   Ray raio; // um raio usado para detectar colisões
+ >            	   Vector3 point; // um vetor para armazenar coordenadas
+ >            
+ >            	   public LayerMask ignorar; // uma máscara de camada para especificar quais camadas ignorar ao lançar um raio
+ >            	   public Camera cam; // uma referência à câmera principal
+ >             	   public GameObject imagePrefab; // um prefab de imagem que será instanciado ao "pichar"
+ >            	   public Rigidbody rb; // uma referência ao componente Rigidbody
+ >            	   public AudioSource somGrafite; // um componente de áudio para reproduzir um som ao "pichar"
+ >            
+ >            	   private int quantPicha = 0; // um contador para rastrear quantas vezes o jogador "pichou"
+ >                private bool ContarTempoGrafite = false; // uma flag para controlar o temporizador
+ >                private float tempoGrafite = 0f; // um temporizador para controlar o tempo entre as pichações
+
+ >                   void Update() // Se ContarTempoGrafite é true, tempoGrafite é incrementado com o tempo decorrido desde o último frame (Time.deltaTime).
+ >                                 // Se tempoGrafite estiver entre 2 e 4 segundos, ContarTempoGrafite é resetado para false e tempoGrafite é zerado.
+ >                	{
+ >                  	  if(ContarTempoGrafite){
+ >                       	 tempoGrafite += 1* Time.deltaTime;
+ >                       	 if(tempoGrafite >= 2 && tempoGrafite <= 4){
+ >                        	    ContarTempoGrafite = false;
+ >                         	  tempoGrafite = 0;
+ >                      	  }
+ >                  	  }
+ >                 	  if(!ContarTempoGrafite){
+ >                      	  if (Input.GetMouseButtonDown(0))
+ >                      	  {
+ >                           	 point = new Vector3(cam.pixelWidth / 2, cam.pixelHeight / 2, 0); // Define point como o ponto central da tela.
+ >                         	  raio = cam.ScreenPointToRay(point); // Cria um raio a partir da câmera passando por point.
+ >                         	  RaycastHit hit;
+ >                          	 float maxDistance = 6.0f; // Define maxDistance como 6.0f.
+ >                           	 if (Physics.Raycast(transform.position, transform.TransformDirection(Vector3.forward), out hit, maxDistance, ~ignorar ))
+ >                          	  {
+ >                                  	  Debug.DrawRay(transform.position, transform.TransformDirection(Vector3.forward) * hit.distance, Color.yellow);
+ >                                 	  quantPicha++;
+ >                                 	  ContarTempoGrafite = true;
+ >                                  	  somGrafite.Play();
+ >                
+ >                                   	 GameObject image = Instantiate(imagePrefab, hit.point, Quaternion.LookRotation(hit.normal));
+ >                                  	  image.transform.position += hit.normal * 0.01f;
+ >                              	  Debug.Log(1);
+ >                            }
+ >                        }
+ >                     }
+ >                  }
+ >                }
+
+Entretanto, é necessário um script anexado ao personagem jogável, a seguir o script abordado está anexado ao script de movimentação.
+
+
+		void OnTriggerStay(Collider collider)
+ {
+   		 if (Input.GetMouseButton(0) && collider.gameObject.tag == "pichar")
+     {
+      		  SceneManager.LoadScene("menu");
+             }
+         }
+    }
 # Criação: Gerandos Carros na cena
 
 # Mudança de cena: Voltar Fase
