@@ -36,6 +36,27 @@ Link irá redirecioná-lo para pasta no Drive: [Acesso ao Jogo](https://drive.go
 ##Script
 O código controla a rotação da câmera verticalmente com base no movimento do mouse.
 
+>        using System.Collections;
+>        using System.Collections.Generic;
+>        using UnityEngine;
+
+>        public class RotacaoCamera : MonoBehavior // criando uma classe chamada RotacaoCamera que herda de MonoBehaviour.
+>        {
+>        float rotacaoY = 0f; // Declara uma variável chamada rotacaoY do tipo float, que começa com o valor 0. 
+>        // Start is called before the first frame update
+>        void Start() // Ele é chamado uma vez quando o jogo começa
+>            {
+>            }
+
+>        // Update is called once per frame
+>        void Update() // Este método é chamado repetidamente, uma vez por frame
+>            {
+>        float mouseYInput = Input.GetAxis("Mouse Y"); // Aqui, estamos capturando a entrada do movimento do mouse no eixo Y e armazenando esse valor na variável mouseYInput.
+>        rotacaoY += mouseYInput; // Adiciona o valor do movimento do mouse (mouseYInput) à variável rotacaoY.
+>        rotacaoY = Math.Clamp (rotacaoY, -20, 20); // Limitamos o valor de rotacaoY para que não ultrapasse um certo limite.
+>        transform.localEulerAngles = new Vector3(-rotacaoY, 90f, 0f); // rotação ao objeto ao qual o script está anexado. transform.localEulerAngles define a rotação em graus no espaço 3D. 
+>             }
+>        }
 
 # Personagem
 ### Representação na Cena
