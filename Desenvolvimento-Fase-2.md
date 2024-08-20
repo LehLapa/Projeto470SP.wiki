@@ -236,14 +236,15 @@ De maneira geral, este código faz com que o carro se mova no eixo Z, e se destr
 Entretanto, é necessário um script anexado ao personagem jogável, a seguir o script abordado está anexado ao script de movimentação.
 
 
-		void OnTriggerStay(Collider collider)
- {
-   		 if (Input.GetMouseButton(0) && collider.gameObject.tag == "pichar")
-     {
-      		  SceneManager.LoadScene("menu");
-             }
-         }
-    }
+ >            		void OnTriggerStay(Collider collider)
+ >             {
+ >               		 if (Input.GetMouseButton(0) && collider.gameObject.tag == "pichar")
+ >                 {
+ >                  		  SceneManager.LoadScene("menu");
+ >                         }
+ >                     }
+ >                }
+
 # Criação: Gerandos Carros na cena
 
 # Mudança de cena: Voltar Fase
