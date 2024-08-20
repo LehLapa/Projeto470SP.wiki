@@ -34,8 +34,70 @@ Link irá redirecioná-lo para pasta no Drive: [Acesso ao Jogo](https://drive.go
 
 # Personagem
 
-# Policial 
+### Representação na Cena
 
+## Script
+O código a seguir controla o personagem e támbem utiliza algumas interações, como a detecção de colisões com os carros e a possibilidade de ser preso pelo policial.
+
+>        using System.Collections;
+>        using System.Collections.Generic;
+>        using UnityEngine;
+>        using UnityEngine.SceneManagement;
+>        
+>        public class Movimento : MonoBehaviour // Define uma nova classe chamada Movimento, que herda de MonoBehaviour, permitindo que essa classe seja usada como um componente em objetos da Unity.
+>        {
+>            private float velocidade = 25f; // Cria uma variável privada velocidade que define a velocidade de movimento do personagem.
+>        
+>            private Vector3 moveDirection = Vector3.zero; // Declara uma variável moveDirection do tipo Vector3, usada para armazenar a direção do movimento. Inicialmente, ela é definida como zero (sem movimento).
+>            private CharacterController controller; // Declara uma variável privada controller do tipo CharacterController, que será usada para controlar o movimento do personagem.
+>            private float veloRotacao = 2f; // Cria uma variável privada veloRotacao que define a velocidade de rotação do personagem.
+>        
+>            public bool sendoPreso = false; // Declara uma variável pública sendoPreso, usada para verificar se o personagem está preso. Inicialmente definida como false.
+>        
+>            void Start()
+>            {
+>                Cursor.lockState = CursorLockMode.Locked; // Dentro do método Start, trava o cursor no centro da tela para que ele não saia da janela do jogo.
+>                controller = GetComponent<CharacterController>(); // Inicializa a variável controller, obtendo o componente CharacterController do objeto. 
+>            }
+>        
+>            void Update()
+>            {
+>                if(!sendoPreso){ // Verifica se o personagem não está preso (sendoPreso é false). Se não estiver preso, o código dentro do bloco if será executado.
+>                    moveDirection = new Vector3(Input.GetAxis("Vertical"), 0, -Input.GetAxis("Horizontal")) * velocidade; // Calcula a direção do movimento com base na entrada do jogador (teclas de movimento), ajustando a direção para a frente e para os lados, e multiplica pela velocidade.
+>                    moveDirection = transform.TransformDirection(moveDirection); // Transforma a direção do movimento da coordenada local para a coordenada global, considerando a rotação do personagem.
+>                }
+>            controller.Move(moveDirection * Time.deltaTime); // Move o personagem na direção calculada (moveDirection), multiplicada pelo tempo entre os frames (Time.deltaTime).
+>            
+>            float mouseXinput = Input.GetAxis("Mouse X"); // Captura a entrada do mouse no eixo X (movimento horizontal) e armazena em mouseXinput.
+>            
+>            transform.Rotate(0f, mouseXinput * veloRotacao, 0f); // Rotaciona o personagem em torno do eixo Y (vertical), com base no movimento do mouse e na velocidade de rotação (veloRotacao).
+>            
+>            void OnCollisionEnter(Collision collider) // Define um método que é chamado automaticamente quando o personagem colide com outro objeto.
+>            {
+>                if(collider.gameObject.CompareTag("carroSpawn")){ // Verifica se o objeto colidido tem a tag "carroSpawn". Se sim, o código dentro do bloco if será executado.
+>                    SceneManager.LoadScene("telaPerdeu"); // arrega uma nova cena chamada "telaPerdeu".
+>                }
+>            }
+>            
+>            }
+>        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Policial 
+### Representação na Cena
+
+## Script
 Para o Script, esse código faz com que o policial siga o personagem usando o sistema de navegação NavMeshAgent.
 
 >        using System.Collections;
@@ -93,8 +155,10 @@ Para o Script, esse código faz com que o policial siga o personagem usando o si
 
 
 # Movimento do carro
+### Representação na Cena
 De maneira geral, este código faz com que o carro se mova no eixo Z, e se destrói quando move para além de uma certa posição do eixo X, que é aonde acaba a cena.
 
+## Script
 >        using System.Collections;
 >        using System.Collections.Generic;
 >        using UnityEngine;
