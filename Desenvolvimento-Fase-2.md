@@ -36,6 +36,8 @@ Link irá redirecioná-lo para pasta no Drive: [Acesso ao Jogo](https://drive.go
 
 # Policial 
 
+Para o Script, esse código faz com que o policial siga o personagem usando o sistema de navegação NavMeshAgent.
+
 >        using System.Collections;
 >        using System.Collections.Generic;
 >        using UnityEngine;
