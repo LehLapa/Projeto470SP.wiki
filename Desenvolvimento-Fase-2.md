@@ -43,7 +43,7 @@ O código a seguir controla o personagem e támbem utiliza algumas interações,
 >        using System.Collections.Generic;
 >        using UnityEngine;
 >        using UnityEngine.SceneManagement;
->        
+     
 >        public class Movimento : MonoBehaviour // Define uma nova classe chamada Movimento, que herda de MonoBehaviour, permitindo que essa classe seja usada como um componente em objetos da Unity.
 >        {
 >            private float velocidade = 25f; // Cria uma variável privada velocidade que define a velocidade de movimento do personagem.
@@ -53,13 +53,13 @@ O código a seguir controla o personagem e támbem utiliza algumas interações,
 >            private float veloRotacao = 2f; // Cria uma variável privada veloRotacao que define a velocidade de rotação do personagem.
 >        
 >            public bool sendoPreso = false; // Declara uma variável pública sendoPreso, usada para verificar se o personagem está preso. Inicialmente definida como false.
->        
+
 >            void Start()
 >            {
 >                Cursor.lockState = CursorLockMode.Locked; // Dentro do método Start, trava o cursor no centro da tela para que ele não saia da janela do jogo.
 >                controller = GetComponent<CharacterController>(); // Inicializa a variável controller, obtendo o componente CharacterController do objeto. 
 >            }
->        
+
 >            void Update()
 >            {
 >                if(!sendoPreso){ // Verifica se o personagem não está preso (sendoPreso é false). Se não estiver preso, o código dentro do bloco if será executado.
@@ -93,8 +93,7 @@ Para o Script, esse código faz com que o policial siga o personagem usando o si
 >        using UnityEngine;
 >        using UnityEngine.AI;
 >        using UnityEngine.SceneManagement;
->           
->           
+
 >        public class MoverPolicia : MonoBehaviour // Define uma nova classe chamada MoverPolicia, que herda de MonoBehaviour, permitindo que essa classe seja usada como um componente em objetos da Unity.
 >        {
 >           
@@ -110,13 +109,13 @@ Para o Script, esse código faz com que o policial siga o personagem usando o si
 >           
 >            private bool trocarCena = false; // Cria uma variável booleana privada trocarCena, inicialmente definida como false.
 >            private float tempoTrocarCena = 0f; // Cria uma variável privada tempoTrocarCena, inicializada com 0. Isso será usado para controlar o tempo até a cena ser trocada.
->           
+
 >           void Start()
 >            {
 >                agent = GetComponent<NavMeshAgent>(); // Dentro do método Start, a variável agent é inicializada pegando o componente NavMeshAgent do objeto. Isso permite que o script controle o movimento da polícia.
 >                agent.stoppingDistance = distanciaParar; // Define a distância mínima de parada do NavMeshAgent para o valor de distanciaParar. Isso impede que a polícia se aproxime muito do jogador.
 >            }
->           
+
 >            void Update()
 >            {
 >           
@@ -138,8 +137,8 @@ Para o Script, esse código faz com que o policial siga o personagem usando o si
 >                   trocarCena = true; // Define a variável trocarCena como true, o que fará com que a lógica de troca de cena seja iniciada no próximo frame.
 >               }
 >           }
->           
->           
+
+
 
 # Movimento do carro
 ### Representação na Cena
@@ -149,18 +148,16 @@ De maneira geral, este código faz com que o carro se mova no eixo Z, e se destr
 >        using System.Collections;
 >        using System.Collections.Generic;
 >        using UnityEngine;
->           
->           
+
 >        public class MoverCarro : MonoBehaviour // Define uma nova classe chamada MoverCarro, que herda de MonoBehaviour, permitindo que essa classe seja usada como um componente em objetos da Unity.
 >       {
 >           private float veloCarro = 0f; // Cria uma variável privada chamada veloCarro do tipo float (número decimal), e a inicializa com o valor 0. Ela vai armazenar a velocidade do carro.
->           
->           
+  
 >        // Start is called before the first frame update
 >        void Start() // Esse método é chamado automaticamente uma vez quando o jogo começa
 >        {
 >        }
->           
+
 >        // Update is called once per frame
 >        void Update() // Esse método é chamado automaticamente a cada frame. Movimento do carro acontece
 >        {
