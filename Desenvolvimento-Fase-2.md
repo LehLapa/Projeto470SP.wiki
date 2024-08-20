@@ -31,9 +31,13 @@ Link irá redirecioná-lo para pasta no Drive: [Acesso ao Jogo](https://drive.go
 # Desenvolvimento
 
 # Câmera
+## Representação na Cena
+
+##Script
+O código controla a rotação da câmera verticalmente com base no movimento do mouse.
+
 
 # Personagem
-
 ### Representação na Cena
 
 ## Script
@@ -175,6 +179,11 @@ De maneira geral, este código faz com que o carro se mova no eixo Z, e se destr
 
 
 # Pichação (Habilidade)
+
+## Representação na Cena
+
+## Script 
+Este código permite que jogador realize pichações em prédios. Ele usa Raycasting para detectar onde o jogador está apontando na tela e se apontar para um prédio, permite que o jogador faça uma pichação. O número de pichações é contado e exibido na tela. Quando o jogador completa 15 pichações, a cena "telaGanhou" é carregada.
 
 
  >            using System.Collections;
