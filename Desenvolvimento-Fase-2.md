@@ -273,8 +273,73 @@ Entretanto, é necessário um script anexado ao personagem jogável, a seguir o 
  >                }
 
 # Criação: Gerandos Carros na cena
+Esse código cria carros em pontos de spawn especificados repetidamente ao longo do tempo.
+
+ >            using System.Collections;
+ >            using System.Collections.Generic;
+ >            using UnityEngine;
+
+ >            public class SpawnarCarros : MonoBehavior // criando uma classe chamada SpawnarCarros que herda de MonoBehaviour. 
+ >          {
+ >            public Transform[] spawnpoint; // Declara uma variável pública chamada spawnpoint, que é um array (ou lista) de pontos de spawn (lugares onde os carros vão aparecer). Definindo, posição, rotação e escala.
+ >            public GameObject carro; // Declara uma variável pública chamada carro, que é do tipo GameObject.
+
+ >            private void Start() // Chamado uma vez quando o jogo começa.
+ >             {
+ >            InvokeRepeating("SpawnCarro", 1, 2); // Esta linha de código faz com que o Unity chame repetidamente o método SpawnCarro, começando 1 segundo após o início do jogo e repetindo a cada 2 segundos.
+ >             }
+
+ >            void SpawnCarro() // Método responsável por criar os carros no jogo.
+ >             {
+ >            Quaternion valorRotacao = Quaternion.Euler(0f, 90f, 0f); // Criamos uma variável chamada valorRotacao que define a rotação do carro quando ele for instanciado. O carro vai ser rotacionado em 90 graus, eixo Y.
+ >            int r = Random.Range(0,spawnpoint.Length); // Esta linha escolhe um número aleatório r, selecionar um dos pontos de spawn disponível no spawnpoint.
+ >            GameObject Carro = Instantiate(carro, spawnpoint[r].position, valorRotacao); //  Instanciamos um novo carro no jogo. O carro será colocado na posição do ponto de spawn escolhido aleatoriamente.
+ >            Carro.tag = "carroSpawn"; // Define uma "tag" para o carro recém-criado, que é uma forma de identificar o objeto como um "carroSpawn".
+ >             }
+ >          }
+
 
 # Mudança de cena: Voltar Fase
 
+##Script 
+Usamos esse código para mudar uma cena, ele foi anexado a um botão que, quando clicado, retorna o jogador a cena principal.
+
+ >            using System.Collections;
+ >            using System.Collections.Generic;
+ >            using UnityEngine;
+ >            using UnityEngine.SceneManagement;
+
+ >            public class VoltarFase : MonoBehaviour
+ >          {
+ >            // Start is called before the first frame update public void Voltar ()
+ >             {
+ >            SceneManager.LoadScene("CenaJogo"); // Faz a cena do jogo mudar. Ela usa o SceneManager para carregar uma cena específica chamada "CenaJogo".
+ >             }
+ >            
+ >          }
+
 # Implementação do Scroll 
+
+##Script
+Este código é responsável por fazer reaparecer o scroll do mouse na tela.
+
+
+ >            using System.Collections;
+ >            using System.Collections.Generic;
+ >            using UnityEngine;
+
+ >            public class VoltarScroll : MonoBehaviour
+ >          {
+ >            // Start is called before the first frame update 
+
+ >            void Start()
+ >            {
+ >            Cursor.lockState = CursorLockMode.None; // Define estado do cursor,  Cursor.lockState controla como o cursor se comporta na tela. CursorLockMode.None significa que o cursor ficará visível e livre para se mover pela tela.
+ >            }
+
+ >            // Update is called once per frame
+ >            void Update()
+ >              {
+ >              }
+ >          }
 
