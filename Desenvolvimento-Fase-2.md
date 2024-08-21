@@ -33,7 +33,8 @@ Link irá redirecioná-lo para pasta no Drive: [Acesso ao Jogo](https://drive.go
 # Câmera
 ## Representação na Cena
 
-##Script
+## Script
+
 O código controla a rotação da câmera verticalmente com base no movimento do mouse.
 
 >        using System.Collections;
