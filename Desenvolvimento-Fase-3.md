@@ -19,5 +19,6 @@
 # Efeitos Sonoros Utilizados
 
 # **Desenvolvimento**
+detalhar quais scripts foram add (ex: personagens, camera, movimentacao, picho e mecanica da fase)
 
 ## **Iluminação**
