@@ -6,7 +6,7 @@ Nessa wiki iremos abordar como foi realizada toda a produção da cena, dentre: 
 
 - **Aluno**: Carlos Alarcon
 
-- **Aluna**: Fernanda Viana
+- **Aluna**: Fernanda Viana Marcelino
 
 **Cursando**: ETEC Professor Basilídes de Godoy - Ensino Médio Integrado ao Curso Técnico de Programação de Jogos Digitais. 3ºA/2024
 
