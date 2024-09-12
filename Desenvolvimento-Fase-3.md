@@ -16,6 +16,12 @@
 
 # Assets Utilizados 
 
+Unity Asset Store
+
+![image](https://github.com/user-attachments/assets/ef76d4bd-76d9-441b-b365-5b5f53d532df)
+
+![image](https://github.com/user-attachments/assets/5d9b3484-92ad-4043-bba2-9716a851608c)
+
 # Efeitos Sonoros Utilizados
 
 # **Desenvolvimento**
