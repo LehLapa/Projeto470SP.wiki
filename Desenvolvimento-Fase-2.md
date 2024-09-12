@@ -33,6 +33,8 @@ Link irá redirecioná-lo para pasta no Drive: [Acesso ao Jogo](https://drive.go
 # Câmera
 ## Representação na Cena
 
+![image](https://github.com/user-attachments/assets/b6e28fcd-98a7-4cfd-9c8f-b625486c38c8)
+
 ## Script
 
 O código controla a rotação da câmera verticalmente com base no movimento do mouse.
