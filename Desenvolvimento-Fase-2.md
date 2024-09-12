@@ -113,7 +113,7 @@ O código a seguir controla o personagem e támbem utiliza algumas interações,
 # Policial 
 ### Representação na Cena
 
-<img height="600" width="800" src="https://github.com/user-attachments/assets/c320a9ee-6845-49c6-81ee-6e8bc0b261eb">
+
 
 ## Script
 Para o Script, esse código faz com que o policial siga o personagem usando o sistema de navegação NavMeshAgent.
