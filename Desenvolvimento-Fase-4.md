@@ -4,7 +4,7 @@
 
 - **Aluno**: Carlos Alarcon
 
-- **Aluno**: Nickolas 
+- **Aluno**: Nickolas Garcia 
 
 **Cursando**: ETEC Professor Basilídes de Godoy - Ensino Médio Integrado ao Curso Técnico de Programação de Jogos Digitais. 3ºA/2024
 
@@ -19,5 +19,5 @@
 # Efeitos Sonoros Utilizados
 
 # **Desenvolvimento**
-
+detalhar quais scripts foram add (ex: personagens, camera, movimentacao, picho e mecanica da fase)
 ## **Iluminação**
