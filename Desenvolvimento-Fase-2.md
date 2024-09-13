@@ -37,6 +37,7 @@ A seguir, vamos abordar como foi todo o processo detalhado de desenvolvimento da
 ![image](https://github.com/user-attachments/assets/f2d8b4d1-fa22-4282-8005-4d912ceb4653)
 
 # Câmera
+
 ## Representação na Cena
 
 
@@ -68,6 +69,10 @@ O código controla a rotação da câmera verticalmente com base no movimento do
 
 # Personagem
 ### Representação na Cena
+
+A câmera em nosso jogo foi elaborada para ser em terceira pessoa, fixa e com o ângulo de movimentação até em torno de 90º. Sua movimentação é muito importante na cena, principalmente nas próximas fases do projeto que estão a ser desenvolvidas, ao qual os jogadores precisam de agilidade e muita observação.
+
+https://github.com/user-attachments/assets/15938ce4-d9ab-4fd4-810d-5af6a1a33aae
 
 ## Script
 O código a seguir controla o personagem e támbem utiliza algumas interações, como a detecção de colisões com os carros e a possibilidade de ser preso pelo policial.
