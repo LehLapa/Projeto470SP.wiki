@@ -361,7 +361,9 @@ Ao completar a fase, ele é apresentado a tela de vitória e tem a possibilidade
 ## Vitória 
 ![78cd593a-e360-4530-9600-77802b5d16c1](https://github.com/user-attachments/assets/c834cddc-0e39-452e-9cb5-f399aa34e35c)
 
-##Script 
+
+## Script 
+
 
 Usamos esse código para mudar uma cena, ele foi anexado a um botão que, quando clicado, retorna o jogador a cena principal.
 
@@ -381,7 +383,10 @@ Usamos esse código para mudar uma cena, ele foi anexado a um botão que, quando
 
 # Implementação do Scroll 
 
-##Script
+
+## Script
+
+
 Este código é responsável por fazer reaparecer o scroll do mouse na tela.
 
 
