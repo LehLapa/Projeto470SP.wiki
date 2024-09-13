@@ -28,6 +28,8 @@ Link irá redirecioná-lo para pasta no Drive: [Acesso ao Jogo](https://drive.go
 2. Instalar, descompactar e abrir o projeto no Unity.
 
 # Assets Utilizados
+A modelagem do MASP foi autoral, sendo realizada por Carlos Alarcon.
+
 
 # Efeitos Sonoros Utilizados
 
@@ -37,6 +39,8 @@ A seguir, vamos abordar como foi todo o processo detalhado de desenvolvimento da
 ![image](https://github.com/user-attachments/assets/f2d8b4d1-fa22-4282-8005-4d912ceb4653)
 
 # Câmera
+
+A câmera em nosso jogo foi elaborada para ser em terceira pessoa, fixa e com o ângulo de movimentação até em torno de 90º.  Nessa cena, a câmera para nosso jogador é muito importante, para se atentar aos carros que passam na rua e fazer as pichações nos prédios. 
 
 ## Representação na Cena
 
@@ -129,11 +133,11 @@ O código a seguir controla o personagem e támbem utiliza algumas interações,
 >        }
 
 # Policial 
+A mecânica do policial é simples, na cena, deverá seguir e prender o jogador. 
+
 ### Representação na Cena
 
-
 https://github.com/user-attachments/assets/7c8df9de-2bb2-41db-a5ea-0e3d0d5a1738
-
 
 ## Script
 Para o Script, esse código faz com que o policial siga o personagem usando o sistema de navegação NavMeshAgent.
@@ -191,12 +195,11 @@ Para o Script, esse código faz com que o policial siga o personagem usando o si
 
 
 # Movimento do carro
+Os carros fazem parte dos fatores dificuldades dessa cena, pois é preciso olhar para os dois lados antes de atravessar. Com uma velocidade constante, eles passam apenas em um sentido e de maneira aleatória.
+
 ### Representação na Cena
 
-
 https://github.com/user-attachments/assets/eaca82ff-5c4f-4091-a0a2-99eba673bf5f
-
-
 
 De maneira geral, este código faz com que o carro se mova no eixo Z, e se destrói quando move para além de uma certa posição do eixo X, que é aonde acaba a cena.
 
@@ -235,9 +238,7 @@ De maneira geral, este código faz com que o carro se mova no eixo Z, e se destr
 # Pichação (Habilidade)
 ## Representação na Cena
 
-
 https://github.com/user-attachments/assets/cbb7eb8a-ced6-44b2-9b6d-1a86a0b45b6a
-
 
 ## Script 
 Este código permite que jogador realize pichações em prédios. Ele usa Raycasting para detectar onde o jogador está apontando na tela e se apontar para um prédio, permite que o jogador faça uma pichação. O número de pichações é contado e exibido na tela. Quando o jogador completa 15 pichações, a cena "telaGanhou" é carregada.
@@ -309,12 +310,12 @@ Entretanto, é necessário um script anexado ao personagem jogável, a seguir o 
  >                }
 
 # Criação: Gerandos Carros na cena
+
+Como comentado, os carros são gerados de maneira aleátorio seguindo apenas um sentido na pista, fazendo com que o jogador seja surpreendido e tenha que desviar dos carros constantes que aparecem.
+
 ## Representação na Cena
 
-
 https://github.com/user-attachments/assets/db1f8793-946f-4345-bbb1-b2341659421a
-
-
 
 Esse código cria carros em pontos de spawn especificados repetidamente ao longo do tempo.
 
@@ -345,6 +346,7 @@ Esse código cria carros em pontos de spawn especificados repetidamente ao longo
 # Mudança de cena: Voltar Fase
 ## Representação na Cena
 
+## Derrota
 ![44dbb6c3-af68-4fca-b195-82156ff96733](https://github.com/user-attachments/assets/68f0ca8a-2409-4c80-8680-fde417cca37c)
 
 ![78cd593a-e360-4530-9600-77802b5d16c1](https://github.com/user-attachments/assets/c834cddc-0e39-452e-9cb5-f399aa34e35c)
