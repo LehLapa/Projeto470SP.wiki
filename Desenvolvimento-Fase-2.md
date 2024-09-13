@@ -182,6 +182,12 @@ Para o Script, esse código faz com que o policial siga o personagem usando o si
 
 # Movimento do carro
 ### Representação na Cena
+
+
+https://github.com/user-attachments/assets/eaca82ff-5c4f-4091-a0a2-99eba673bf5f
+
+
+
 De maneira geral, este código faz com que o carro se mova no eixo Z, e se destrói quando move para além de uma certa posição do eixo X, que é aonde acaba a cena.
 
 ## Script
