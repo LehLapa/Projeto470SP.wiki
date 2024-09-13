@@ -70,8 +70,6 @@ O código controla a rotação da câmera verticalmente com base no movimento do
 # Personagem
 ### Representação na Cena
 
-A câmera em nosso jogo foi elaborada para ser em terceira pessoa, fixa e com o ângulo de movimentação até em torno de 90º. Sua movimentação é muito importante na cena, principalmente nas próximas fases do projeto que estão a ser desenvolvidas, ao qual os jogadores precisam de agilidade e muita observação.
-
 https://github.com/user-attachments/assets/15938ce4-d9ab-4fd4-810d-5af6a1a33aae
 
 ## Script
@@ -123,6 +121,8 @@ O código a seguir controla o personagem e támbem utiliza algumas interações,
 # Policial 
 ### Representação na Cena
 
+
+https://github.com/user-attachments/assets/7c8df9de-2bb2-41db-a5ea-0e3d0d5a1738
 
 
 ## Script
