@@ -12,7 +12,7 @@ Nessa wiki iremos abordar como foi realizada toda a produção da cena, dentre: 
 **Cursando**: ETEC Professor Basilídes de Godoy - Ensino Médio Integrado ao Curso Técnico de Programação de Jogos Digitais. 3ºA/2024
 
 # Video Gameplay 
-O link a seguir, irá encaminha-lo para o Google Drive, ao qual possui a Gameplay Finalizada com personagem jogável, cenário, efeitos especiais/habilidade e sonoros.
+O link a seguir, irá encaminha-lo para o Google Drive, ao qual possui a Gameplay Finalizada com personagem jogável, cenário, efeitos especiais/habilidade e efeitos sonoros.
 
 Clique aqui para assistir à gameplay: [Gameplay Completa](https://drive.google.com/file/d/1k5Xp1sPv5m3Pp9yMGQaagu02wVw-Clc6/view)
 
