@@ -32,6 +32,9 @@ Link irá redirecioná-lo para pasta no Drive: [Acesso ao Jogo](https://drive.go
 # Efeitos Sonoros Utilizados
 
 # Desenvolvimento
+A seguir, vamos abordar como foi todo o processo detalhado de desenvolvimento da cena representada abaixo.
+
+![image](https://github.com/user-attachments/assets/f2d8b4d1-fa22-4282-8005-4d912ceb4653)
 
 # Câmera
 ## Representação na Cena
