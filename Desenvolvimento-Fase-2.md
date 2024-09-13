@@ -43,6 +43,9 @@ A seguir, vamos abordar como foi todo o processo detalhado de desenvolvimento da
 
 ## Script
 
+<img height="410" width="450" src="https://github.com/user-attachments/assets/09c20e9d-59b7-496b-9530-7174378c1978">
+<img height="400" width="400" src="https://github.com/user-attachments/assets/756e4dd4-bd6c-43a6-b42f-318d49da3b7c">
+
 O código controla a rotação da câmera verticalmente com base no movimento do mouse.
 
 >        using System.Collections;
@@ -67,7 +70,14 @@ O código controla a rotação da câmera verticalmente com base no movimento do
 >             }
 >        }
 
-# Personagem
+# Movimentação
+
+Outro fator importante é a movimentação, utilizamos as teclas W, A, S, D.
+- **Tecla W**: Pressione para mover o personagem para a frente.
+- **Tecla A**: Pressione para mover o personagem para a esquerda.
+- **Tecla S**: Pressione para mover o personagem para trás.
+- **Tecla D**: Pressione para mover o personagem para a direita.
+
 ### Representação na Cena
 
 https://github.com/user-attachments/assets/15938ce4-d9ab-4fd4-810d-5af6a1a33aae
