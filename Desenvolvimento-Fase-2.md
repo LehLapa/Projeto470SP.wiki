@@ -44,6 +44,7 @@ A câmera em nosso jogo foi elaborada para ser em terceira pessoa, fixa e com o 
 
 ## Representação na Cena
 
+https://github.com/user-attachments/assets/1fe3955b-eb97-4bc7-8a78-17f7a476407f
 
 ## Script
 
