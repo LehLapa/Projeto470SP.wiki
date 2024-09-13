@@ -299,6 +299,13 @@ Entretanto, é necessário um script anexado ao personagem jogável, a seguir o 
  >                }
 
 # Criação: Gerandos Carros na cena
+## Representação na Cena
+
+
+https://github.com/user-attachments/assets/db1f8793-946f-4345-bbb1-b2341659421a
+
+
+
 Esse código cria carros em pontos de spawn especificados repetidamente ao longo do tempo.
 
  >            using System.Collections;
@@ -326,8 +333,15 @@ Esse código cria carros em pontos de spawn especificados repetidamente ao longo
 
 
 # Mudança de cena: Voltar Fase
+## Representação na Cena
+
+![44dbb6c3-af68-4fca-b195-82156ff96733](https://github.com/user-attachments/assets/68f0ca8a-2409-4c80-8680-fde417cca37c)
+
+![78cd593a-e360-4530-9600-77802b5d16c1](https://github.com/user-attachments/assets/c834cddc-0e39-452e-9cb5-f399aa34e35c)
+
 
 ##Script 
+
 Usamos esse código para mudar uma cena, ele foi anexado a um botão que, quando clicado, retorna o jogador a cena principal.
 
  >            using System.Collections;
