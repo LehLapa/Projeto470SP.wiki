@@ -236,6 +236,9 @@ De maneira geral, este código faz com que o carro se mova no eixo Z, e se destr
 
 
 # Pichação (Habilidade)
+
+A habilidade de pichação será apresentada e de muita importância em todo o desenvolvimento, está definida para iniciar ao clicar com o botão Direito do Mouse (0). Durante a fase, para alcançar a vitória, o jogador deverá completar 15 pichações espalhadas pelo cenário.
+ 
 ## Representação na Cena
 
 https://github.com/user-attachments/assets/cbb7eb8a-ced6-44b2-9b6d-1a86a0b45b6a
@@ -349,8 +352,8 @@ Esse código cria carros em pontos de spawn especificados repetidamente ao longo
 ## Derrota
 ![44dbb6c3-af68-4fca-b195-82156ff96733](https://github.com/user-attachments/assets/68f0ca8a-2409-4c80-8680-fde417cca37c)
 
+## Vitória 
 ![78cd593a-e360-4530-9600-77802b5d16c1](https://github.com/user-attachments/assets/c834cddc-0e39-452e-9cb5-f399aa34e35c)
-
 
 ##Script 
 
