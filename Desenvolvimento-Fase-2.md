@@ -244,6 +244,7 @@ A habilidade de pichação será apresentada e de muita importância em todo o d
 https://github.com/user-attachments/assets/cbb7eb8a-ced6-44b2-9b6d-1a86a0b45b6a
 
 ## Script 
+
 Este código permite que jogador realize pichações em prédios. Ele usa Raycasting para detectar onde o jogador está apontando na tela e se apontar para um prédio, permite que o jogador faça uma pichação. O número de pichações é contado e exibido na tela. Quando o jogador completa 15 pichações, a cena "telaGanhou" é carregada.
 
 
@@ -347,6 +348,11 @@ Esse código cria carros em pontos de spawn especificados repetidamente ao longo
 
 
 # Mudança de cena: Voltar Fase
+
+Ao colidir ao carro ou ser pego pelo policial, o jogador é levado para a tela de Derrota, e com apenas um click na imagem apresentada, ele voltada para o ínicio da fase, começando do zero as contagens novamente. 
+
+Ao completar a fase, ele é apresentado a tela de vitória e tem a possibilidade de jogar mais uma vez. 
+
 ## Representação na Cena
 
 ## Derrota
