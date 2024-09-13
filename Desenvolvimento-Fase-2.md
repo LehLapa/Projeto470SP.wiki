@@ -220,9 +220,14 @@ De maneira geral, este código faz com que o carro se mova no eixo Z, e se destr
 >      }
 
 
-# Pichação (Habilidade)
 
+
+# Pichação (Habilidade)
 ## Representação na Cena
+
+
+https://github.com/user-attachments/assets/cbb7eb8a-ced6-44b2-9b6d-1a86a0b45b6a
+
 
 ## Script 
 Este código permite que jogador realize pichações em prédios. Ele usa Raycasting para detectar onde o jogador está apontando na tela e se apontar para um prédio, permite que o jogador faça uma pichação. O número de pichações é contado e exibido na tela. Quando o jogador completa 15 pichações, a cena "telaGanhou" é carregada.
