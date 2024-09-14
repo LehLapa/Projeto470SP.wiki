@@ -28,7 +28,12 @@ Link irá redirecioná-lo para pasta no Drive: [Acesso ao Jogo](https://drive.go
 2. Instalar, descompactar e abrir o projeto no Unity.
 
 # Assets Utilizados
+**Unity Assets Store**
 A modelagem do MASP foi autoral, sendo realizada por Carlos Alarcon.
+
+**Unity Assets Store**
+
+![image](https://github.com/user-attachments/assets/9db375bc-f1fa-4884-9252-d46fff13a47d)
 
 
 # Efeitos Sonoros Utilizados
