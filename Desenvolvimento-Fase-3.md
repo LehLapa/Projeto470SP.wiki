@@ -9,15 +9,28 @@
 **Cursando**: ETEC Professor Basilídes de Godoy - Ensino Médio Integrado ao Curso Técnico de Programação de Jogos Digitais. 3ºA/2024
 
 # Video Gameplay
- 
+
+ O link a seguir, irá encaminha-lo para o Google Drive, ao qual possui a Gameplay Finalizada com personagem jogável, cenário, efeitos especiais/habilidade e efeitos sonoros.
+
+Clique aqui para assistir à gameplay:
+
 # Requisitos
+
+Para analisar e avaliar essa cena, é preciso a Game Engine Unity com a seguinte versão: **2023.2.11f1**
 
 # Instalação
 
+1. Clonar o projeto (Pasta está zipada para preservação do Projeto construído na Unity. Possuindo Scripts no C#, Projeto da Unity e imagem referente a pichação.
+
+Link irá redirecioná-lo para pasta no Drive: [Acesso ao Jogo](https://drive.google.com/drive/folders/1kh5m8shLBmdRZWtMXDfCwpAK9EZHKf19?usp=sharing)
+
+2. Instalar, descompactar e abrir o projeto no Unity.
+
 # Assets Utilizados 
 
-**Unity Asset Store**
+A criação do Museu CCBB (Centro Cultural do Banco do Brasil) e Titanossauro foi realizada por Letícia da Lapa.
 
+**Unity Asset Store**
 
 <img height="125" src="https://github.com/user-attachments/assets/ef76d4bd-76d9-441b-b365-5b5f53d532df">
 
@@ -25,10 +38,12 @@
 
 **CgTrader**
 
+<img height="500" src="https://github.com/user-attachments/assets/df673868-c294-46a8-88db-2fbcf2ce4434">
 
 # Efeitos Sonoros Utilizados
 
 # **Desenvolvimento**
+
 detalhar quais scripts foram add (ex: personagens, camera, movimentacao, picho e mecanica da fase)
 
 ## **Iluminação**
