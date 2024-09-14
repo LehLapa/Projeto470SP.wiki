@@ -38,7 +38,7 @@ A criação do Museu CCBB (Centro Cultural do Banco do Brasil) e Titanossauro fo
 
 **CgTrader**
 
-<img height="500" src="https://github.com/user-attachments/assets/df673868-c294-46a8-88db-2fbcf2ce4434">
+<img height="500" width="900" src="https://github.com/user-attachments/assets/df673868-c294-46a8-88db-2fbcf2ce4434">
 
 # Efeitos Sonoros Utilizados
 
