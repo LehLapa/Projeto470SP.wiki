@@ -38,6 +38,18 @@ A modelagem do MASP foi autoral, sendo realizada por Carlos Alarcon.
 
 # Efeitos Sonoros Utilizados
 
+**Link a seguir** irá redirecioná-lo para a plataforma Youtube. 
+
+- [Cars in the Street - Sound Effect](https://www.youtube.com/watch?v=PplP0ERv_yc) (Audio Ambiente de carros)
+
+**Link a seguir** irá redirecioná-lo para a plataforma Youtube.
+
+- [Handcuffs - Sound Effect](https://www.youtube.com/watch?v=2TBpxlnEv48) (Audio Algemas)
+
+**Link a seguir** irá redirecioná-lo para a plataforma Youtube.
+
+- [Spray Paint Sound Effect](https://www.youtube.com/watch?v=o0OjLB2A0VQ) (Audio ao usar a habilidade)
+
 # Desenvolvimento
 A seguir, vamos abordar como foi todo o processo detalhado de desenvolvimento da cena representada abaixo.
 
