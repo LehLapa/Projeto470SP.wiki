@@ -44,6 +44,30 @@ A criação do Museu CCBB (Centro Cultural do Banco do Brasil) e Titanossauro fo
 
 # **Desenvolvimento**
 
+A seguir, vamos abordar como foi todo o processo detalhado de desenvolvimento da cena representada abaixo.
+
+(Foto Cena Geral)
+
+# **Câmera**
+# **Representação na Cena**
+
+# **Script da Câmera**
+
+##
+
+# **Movimentação**
+# **Representação na Cena**
+
+# **Script de Movimentação**
+
+MECANICA 
+
+# **Pichação (Habilidade)**
+# **Representação na Cena**
+
+# **Script de Pichação**
+
+
 detalhar quais scripts foram add (ex: personagens, camera, movimentacao, picho e mecanica da fase)
 
 ## **Iluminação**
