@@ -53,21 +53,39 @@ A seguir, vamos abordar como foi todo o processo detalhado de desenvolvimento da
 
 # **Script da Câmera**
 
-##
-
 # **Movimentação**
 # **Representação na Cena**
 
 # **Script de Movimentação**
 
-MECANICA 
+# **Coleta de Ossos**
+# **Representação na Cena**
+
+# **Script Coleta de Ossos**
+
+# **Policiais**
+# **Representação na Cena**
+
+# **Script Policiais**
+
+# **Mecânica Stealth - Visão Policiais**
+# **Representação na Cena**
+
+# **Script Visão Policiais**
 
 # **Pichação (Habilidade)**
 # **Representação na Cena**
 
 # **Script de Pichação**
 
+# **Mudança de Cena - Fim Fase**
+# **Representação na Cena**
 
-detalhar quais scripts foram add (ex: personagens, camera, movimentacao, picho e mecanica da fase)
+# **Script Mudança de Cena**
+
+# **Reiniciar**
+# **Representação na Cena**
+
+# **Script Botão de Reiniciar**
 
 ## **Iluminação**
