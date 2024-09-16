@@ -63,7 +63,7 @@ A câmera em nosso jogo foi elaborada para ser em terceira pessoa, fixa e com o 
 
 https://github.com/user-attachments/assets/1fe3955b-eb97-4bc7-8a78-17f7a476407f
 
-## Script
+## Script da Câmera
 
 <img height="410" width="450" src="https://github.com/user-attachments/assets/09c20e9d-59b7-496b-9530-7174378c1978">
 <img height="400" width="400" src="https://github.com/user-attachments/assets/756e4dd4-bd6c-43a6-b42f-318d49da3b7c">
@@ -92,6 +92,10 @@ O código controla a rotação da câmera verticalmente com base no movimento do
 >             }
 >        }
 
+
+##
+
+
 # Movimentação
 
 Outro fator importante é a movimentação, utilizamos as teclas W, A, S, D.
@@ -104,7 +108,7 @@ Outro fator importante é a movimentação, utilizamos as teclas W, A, S, D.
 
 https://github.com/user-attachments/assets/15938ce4-d9ab-4fd4-810d-5af6a1a33aae
 
-## Script
+## Script de Movimentação
 O código a seguir controla o personagem e támbem utiliza algumas interações, como a detecção de colisões com os carros e a possibilidade de ser preso pelo policial.
 
 >        using System.Collections;
@@ -150,6 +154,10 @@ O código a seguir controla o personagem e támbem utiliza algumas interações,
 >            }
 >        }
 
+
+##
+
+
 # Policial 
 A mecânica do policial é simples, na cena, deverá seguir e prender o jogador. 
 
@@ -157,7 +165,7 @@ A mecânica do policial é simples, na cena, deverá seguir e prender o jogador.
 
 https://github.com/user-attachments/assets/7c8df9de-2bb2-41db-a5ea-0e3d0d5a1738
 
-## Script
+## Script do Policial
 Para o Script, esse código faz com que o policial siga o personagem usando o sistema de navegação NavMeshAgent.
 
 >        using System.Collections;
@@ -211,6 +219,8 @@ Para o Script, esse código faz com que o policial siga o personagem usando o si
 >           }
 
 
+##
+
 
 # Movimento do carro
 Os carros fazem parte dos fatores dificuldades dessa cena, pois é preciso olhar para os dois lados antes de atravessar. Com uma velocidade constante, eles passam apenas em um sentido e de maneira aleatória.
@@ -221,7 +231,7 @@ https://github.com/user-attachments/assets/eaca82ff-5c4f-4091-a0a2-99eba673bf5f
 
 De maneira geral, este código faz com que o carro se mova no eixo Z, e se destrói quando move para além de uma certa posição do eixo X, que é aonde acaba a cena.
 
-## Script
+## Script Movimento do Carro
 >        using System.Collections;
 >        using System.Collections.Generic;
 >        using UnityEngine;
@@ -251,7 +261,7 @@ De maneira geral, este código faz com que o carro se mova no eixo Z, e se destr
 >      }
 
 
-
+##
 
 # Pichação (Habilidade)
 
@@ -261,7 +271,7 @@ A habilidade de pichação será apresentada e de muita importância em todo o d
 
 https://github.com/user-attachments/assets/cbb7eb8a-ced6-44b2-9b6d-1a86a0b45b6a
 
-## Script 
+## Script de Pichação
 
 Este código permite que jogador realize pichações em prédios. Ele usa Raycasting para detectar onde o jogador está apontando na tela e se apontar para um prédio, permite que o jogador faça uma pichação. O número de pichações é contado e exibido na tela. Quando o jogador completa 15 pichações, a cena "telaGanhou" é carregada.
 
@@ -331,7 +341,11 @@ Entretanto, é necessário um script anexado ao personagem jogável, a seguir o 
  >                     }
  >                }
 
-# Criação: Gerandos Carros na cena
+
+##
+
+
+# Criação: Gerando Carros na cena
 
 Como comentado, os carros são gerados de maneira aleátorio seguindo apenas um sentido na pista, fazendo com que o jogador seja surpreendido e tenha que desviar dos carros constantes que aparecem.
 
@@ -363,6 +377,9 @@ Esse código cria carros em pontos de spawn especificados repetidamente ao longo
  >            Carro.tag = "carroSpawn"; // Define uma "tag" para o carro recém-criado, que é uma forma de identificar o objeto como um "carroSpawn".
  >             }
  >          }
+
+
+##
 
 
 # Mudança de cena: Voltar Fase
@@ -398,6 +415,8 @@ Usamos esse código para mudar uma cena, ele foi anexado a um botão que, quando
  >             }
  >            
  >          }
+
+##
 
 # Implementação do Scroll 
 
