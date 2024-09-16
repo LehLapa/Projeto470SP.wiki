@@ -49,10 +49,52 @@ A seguir, vamos abordar como foi todo o processo detalhado de desenvolvimento da
 (Foto Cena Geral)
 
 # **Câmera**
+A câmera é um elemento muito importante para cena, rotacionando de forma 360° movimentando também o jogador com ela. 
+
 # **Representação na Cena**
 
 # **Script da Câmera**
 
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class RotacaoCamera : MonoBehaviour
+{
+    private float rotacaoY;
+
+    public Transform alvo;
+    public Transform posicaoCamera;
+    public float ajusteCamera;
+
+    private RaycastHit hit;
+    private Vector3 initialPosition;
+    // Start is called before the first frame update
+    void Start()
+    {
+        
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        float movimentoMouseY = Input.GetAxis("Mouse Y");
+        rotacaoY += movimentoMouseY;
+        rotacaoY = Mathf.Clamp(rotacaoY, -30, 30);
+        transform.localEulerAngles = new Vector3(-rotacaoY, 0f, 0f);
+
+        // Ajustar camera se colidir com algum objeto
+
+        if (Physics.Linecast(alvo.position, transform.position, out hit))
+        {
+            transform.position = hit.point + transform.forward * ajusteCamera;
+        }
+        else
+        {
+            transform.position = Vector3.Lerp(transform.position, posicaoCamera.position, Time.deltaTime);
+        }
+    }
+}
 # **Movimentação**
 # **Representação na Cena**
 
