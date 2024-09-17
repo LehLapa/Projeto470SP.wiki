@@ -16,8 +16,7 @@ Nessa Wiki, vamos abordar as Concepts iniciais dos personagens, seguindo as inst
 
 <img width="800" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/c7ba342d-2f0c-4f2c-9956-e4d5bb9e642c">
 
-
-![image](https://github.com/user-attachments/assets/510125ec-8abd-4155-ab9f-b877e939e121)
+<img width="800" src="https://github.com/user-attachments/assets/510125ec-8abd-4155-ab9f-b877e939e121">
 
 
 # **Barata (Rafael, Caio e Matheus) - Gangue dos Caros**
