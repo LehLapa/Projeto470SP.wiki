@@ -282,9 +282,9 @@ Os policiais na cena devem vigiar as áreas, como seguranças do Museu, e prende
 
 >		public class Policiais : MonoBehaviour
 >		{
->    			public Transform[] locaisCaminho;  
->    			public float velocidade;
->    			private int localAtual = 0;  
+>    			public Transform[] locaisCaminho;  // array de Transform que armazena os diferentes pontos do caminho que os policiais irão seguir
+>    			public float velocidade; // velocidade com que os policiais se movem
+>    			private int localAtual = 0;  // índice que acompanha o ponto de destino atual no array locaisCaminho
 
 >    		void Start(){
 >        
@@ -292,16 +292,16 @@ Os policiais na cena devem vigiar as áreas, como seguranças do Museu, e prende
 
 >    		void Update()
 >    		{
->        		if (localAtual < locaisCaminho.Length)
+>        		if (localAtual < locaisCaminho.Length) //  verifica se o policial ainda não atingiu o último ponto do caminho
 >       	{
->            		Vector3 direction = (locaisCaminho[localAtual].position - transform.position).normalized;
->            		transform.position += direction * velocidade * Time.deltaTime;
->            		transform.LookAt(locaisCaminho[localAtual]);
+>            		Vector3 direction = (locaisCaminho[localAtual].position - transform.position).normalized; // calcula a direção do próximo ponto no caminho, subtraindo a posição atual do policial da posição do próximo ponto
+>            		transform.position += direction * velocidade * Time.deltaTime; // move o policial na direção calculada, com base na sua velocidade e no tempo
+>            		transform.LookAt(locaisCaminho[localAtual]); // faz o policial "olhar" para o próximo ponto no caminho
 >
->            	if (Vector3.Distance(transform.position, locaisCaminho[localAtual].position) < 1f)
+>            	if (Vector3.Distance(transform.position, locaisCaminho[localAtual].position) < 1f) // verifica se o policial está a uma distância menor que 1 unidade do ponto atual no caminho (se ele está perto o suficiente para considerar que chegou ao destino)
 >            	{
->                	localAtual++;
->                	if (localAtual == locaisCaminho.Length)
+>                	localAtual++; //  incrementa o índice localAtual para mover o policial para o próximo ponto do caminho
+>                	if (localAtual == locaisCaminho.Length) // se o policial atingir o último ponto do caminho, redefine o índice para 0, volta pro primeiro ponto
 >                	{
 >                    		localAtual = 0;
 >                	}
