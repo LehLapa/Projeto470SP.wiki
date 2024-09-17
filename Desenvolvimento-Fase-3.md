@@ -385,38 +385,38 @@ A habilidade de pichação será apresentada e de muita importância em todo o d
 
 >		public class Pichar : MonoBehaviour
 >		{
->   			Ray ray;
->    			Vector3 point;
+>   			Ray ray; // Cria raio para definir o ponto onde irá o grafite
+>    			Vector3 point; // armazena a posição do centro da tela
 >
->    			public Camera _camera;
->    			public GameObject imagePrefab;
+>    			public Camera _camera; // referência à câmera do jogo
+>    			public GameObject imagePrefab; // objeto prefab que será instanciado para representar o grafite
 >
->    			public AudioSource somGrafite;
+>    			public AudioSource somGrafite; // som que será reproduzido quando o jogador grafitar
 >
->    			private bool ContarTempoGrafite = false;
->    			private float tempoGrafite = 0f;
+>    			private bool ContarTempoGrafite = false; // controla se o tempo para o próximo grafite deve ser contado
+>    			private float tempoGrafite = 0f; // cronômetro que impede o jogador de grafitar várias vezes seguidas
 >
->    			public int grafitesFeitos;
->    			public Text textGrafitesFeitos;
+>    			public int grafitesFeitos; // contador de quantos grafites foram feitos
+>    			public Text textGrafitesFeitos; // Para exibir numeros de grafites feitos
 
 
 >    		void Update()
 >    		{
->        		textGrafitesFeitos.text = "Grafites feitos: " + grafitesFeitos;
+>        		textGrafitesFeitos.text = "Grafites feitos: " + grafitesFeitos; // atualiza o texto na interface para exibir quantos grafites o jogador já fez
 >
->        			if(ContarTempoGrafite){
->            			tempoGrafite += 1* Time.deltaTime;
->            			if(tempoGrafite >= 2 && tempoGrafite <= 4){
->                		ContarTempoGrafite = false;
->                		tempoGrafite = 0;
+>        			if(ContarTempoGrafite){ // verifica se o cronômetro de tempo de grafite está ativo
+>            			tempoGrafite += 1* Time.deltaTime; // aumenta o cronômetro baseado no tempo real, segundos
+>            			if(tempoGrafite >= 2 && tempoGrafite <= 4){ // impede que o jogador grafite rapidamente
+>                		ContarTempoGrafite = false; // desativa o temporizador para permitir que o jogador grafite novamente
+>                		tempoGrafite = 0; // reseta o cronômetro
 >            			}
 >        	}
 >
 >
->        	if(!ContarTempoGrafite){
->            		if (Input.GetMouseButtonDown(0))
+>        	if(!ContarTempoGrafite){ //  verifica se o jogador pode grafitar, se o temporizador de grafite não está ativo
+>            		if (Input.GetMouseButtonDown(0)) // detecta se o jogador pressionou o botão esquerdo do mouse
 >            		{
->                		point = new Vector3(_camera.pixelWidth / 2, _camera.pixelHeight / 2, 0);
+>                		point = new Vector3(_camera.pixelWidth / 2, _camera.pixelHeight / 2, 0); // define o ponto central da tela
 >                		ray = _camera.ScreenPointToRay(point);
 >	
 >                		RaycastHit hit;
