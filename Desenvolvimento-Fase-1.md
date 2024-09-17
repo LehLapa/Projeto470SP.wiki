@@ -301,7 +301,6 @@ Fazendo parte do **Script de movimentação do personagem**.
 
 A habilidade de pichação será apresentada e de muita importância em todo o desenvolvimento, está definida para iniciar ao clicar com o botão Direito do Mouse (0). 
 
-(Até o momento ão foi definida a arte exata para ser executada ao concluir a pichação)
 
 ### Representação na Cena
 
