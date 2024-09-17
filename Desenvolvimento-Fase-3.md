@@ -442,6 +442,9 @@ A habilidade de pichação será apresentada e de muita importância em todo o d
 
 
 # **Mudança de Cena - Fim Fase**
+
+Este script controla o fim da fase no jogo. Quando o jogador entra na área de colisão, exibe a mensagem e depois de 5 segundos ativa a tela de fim de fase, mostrando também os grafites realizados ao longo do jogo.
+
 # **Representação na Cena**
 
 # **Script Mudança de Cena**
@@ -453,13 +456,13 @@ A habilidade de pichação será apresentada e de muita importância em todo o d
 >
 >		public class fimFase : MonoBehaviour
 >		{
->   				public Text mensagem;
->   				public Text textoTela;
->    				public Pichar grafites;
->    				public GameObject telaFimFase;
->    				public GameObject audios;
->    				public GameObject portaMuseu;
->    				public GameObject player;
+>   				public Text mensagem; // texto exibido na tela ao final da fase
+>   				public Text textoTela; // texto que aparece na tela quando o jogador escapa
+>    				public Pichar grafites; // referência ao script Pichar, utilizado para acessar o número de grafites feitos pelo jogador
+>    				public GameObject telaFimFase; // tela de finalização da fase que aparece ao término do jogo
+>    				public GameObject audios; // objeto que controla o som de fundo ou efeitos de áudio do jogo
+>    				public GameObject portaMuseu; // objeto da porta do museu que se abre quando o jogador escapa
+>    				public GameObject player; // referência ao jogador, usada para desativar o movimento
 
 
 >    		// Start is called before the first frame update
@@ -474,26 +477,29 @@ A habilidade de pichação será apresentada e de muita importância em todo o d
 >        
 >    		}
 
->   		 void OnTriggerEnter(Collider other){
->        		if(other.gameObject.CompareTag("Player")){
->            		textoTela.enabled = true;
->            		textoTela.text = "Você escapou!";
->            		portaMuseu.SetActive(true);
->            		Invoke("final", 5);
+>   		 void OnTriggerEnter(Collider other){ // este método é chamado quando outro objeto entra na área de colisão
+>        		if(other.gameObject.CompareTag("Player")){ // verifica se o objeto que entrou na área de colisão tem a tag "Player"
+>            		textoTela.enabled = true; // ativa o texto na tela para que seja visível
+>            		textoTela.text = "Você escapou!"; // altera o texto para "Você escapou!"
+>            		portaMuseu.SetActive(true); // ativa a porta do museu
+>            		Invoke("final", 5); // chama o método final() após um atraso de 5 segundos
 >        		}
 >    		}
 
 >    		void final(){
->        		telaFimFase.SetActive(true);
->        		mensagem.text = "Vezes que deixou sua arte: " + grafites.grafitesFeitos;
->        		audios.SetActive(false);
->        		player.GetComponent<MoverPlayer>().enabled = false;
->        		Cursor.lockState = CursorLockMode.None;
+>        		telaFimFase.SetActive(true); // ativa a tela de finalização da fase
+>        		mensagem.text = "Vezes que deixou sua arte: " + grafites.grafitesFeitos; // atualiza a mensagem para exibir quantos grafites o jogador fez
+>        		audios.SetActive(false); // desativa os sons do jogo
+>        		player.GetComponent<MoverPlayer>().enabled = false; // desativa o script de movimento do jogador
+>        		Cursor.lockState = CursorLockMode.None; // libera o cursor do mouse
 >    			}
 >	  }
 >
 
 # **Reiniciar**
+
+Este código define um botão que, quando clicado, reinicia a cena Fase 3.
+
 # **Representação na Cena**
 
 # **Script Botão de Reiniciar**
@@ -506,8 +512,8 @@ A habilidade de pichação será apresentada e de muita importância em todo o d
 
 >		public class BotoesFuncoes : MonoBehaviour
 >		{
->    		public void Reiniciar(){
->        		SceneManager.LoadScene("Fase_3");
+>    		public void Reiniciar(){ // método público que será chamado quando o botão associado a ele for pressionado
+>        		SceneManager.LoadScene("Fase_3"); // carrega a cena chamada "Fase_3" usando o gerenciador de cenas do Unity
 >    				}
 >		}
 
