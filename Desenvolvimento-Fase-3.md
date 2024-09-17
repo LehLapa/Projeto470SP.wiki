@@ -202,16 +202,16 @@ A coleta de ossos é um dos puzzels planejado para essa cena. O jogador deverá 
 
 >		public class PlayerAreas : MonoBehaviour
 >		{
->    			public GameObject textoOssosColetados;
->    			public Text mensagem;
+>    			public GameObject textoOssosColetados; // referência ao elemento de texto que exibe a quantidade de ossos coletados.
+>    			public Text mensagem; // texto usado para exibir mensagens ao jogador.
 >
->    			public AudioSource somColeta;
->    			public GameObject somAlarme;
->    			public GameObject objetoFim;
+>    			public AudioSource somColeta; // som reproduzido quando o jogador coleta um osso
+>    			public GameObject somAlarme; // som de alarme ativado ao fim da coleta dos ossos
+>    			public GameObject objetoFim; // referência ao objeto que aparece no final, quando todos os ossos são coletados
 >
->    			public int ossosColetados;
+>    			public int ossosColetados; // conta quantos ossos o jogador já coletou
 >
->    			private bool ossosHabilitados = false;
+>    			private bool ossosHabilitados = false; // indica se os ossos estão habilitados para serem coletados
 
 
 >    			// Start is called before the first frame update
@@ -226,15 +226,15 @@ A coleta de ossos é um dos puzzels planejado para essa cena. O jogador deverá 
 >    			// Update is called once per frame
 >    		void Update()
 >    		{
->        		ColetaDeOssos();
+>        		ColetaDeOssos(); // chamada para verificar a lógica de coleta
 >    		}
 >
->    		void OnTriggerEnter(Collider other){
->        		if(other.gameObject.CompareTag("areaObjetivo")){
->            			mensagem.enabled = true;
->            			mensagem.text = "Colete os ossos do Titanossauro para montar seu fóssil";
->            			Invoke("habilitarOssosPegos", 4);
->            			Destroy(other.gameObject);
+>    		void OnTriggerEnter(Collider other){ // chamado quando o jogador entra em uma área que possui um Trigger
+>        		if(other.gameObject.CompareTag("areaObjetivo")){ // verifica se o objeto com o qual o jogador colidiu tem a tag areaObjetivo
+>            			mensagem.enabled = true; // habilita a exibição da mensagem
+>            			mensagem.text = "Colete os ossos do Titanossauro para montar seu fóssil"; // define o texto explicando o próximo objetivo
+>            			Invoke("habilitarOssosPegos", 4); // chama o método habilitarOssosPegos após 4 segundos
+>            			Destroy(other.gameObject); // destrói o objeto da área objetivo
 >        		       }
 >
 >        		if(other.gameObject.CompareTag("itens")){
