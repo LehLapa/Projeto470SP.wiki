@@ -46,12 +46,15 @@ A criação do Museu CCBB (Centro Cultural do Banco do Brasil) e Titanossauro fo
 
 A seguir, vamos abordar como foi todo o processo detalhado de desenvolvimento da cena representada abaixo.
 
-(Foto Cena Geral)
+![image](https://github.com/user-attachments/assets/bdd03e4e-af0a-43ca-baee-b148db0699f8)
 
 # **Câmera**
 A câmera é um elemento muito importante para cena, rotacionando de forma 360° movimentando também o jogador com ela. 
 
 # **Representação na Cena**
+
+https://github.com/user-attachments/assets/f85098e0-b249-49a4-aea4-294b00c44e96
+
 
 # **Script da Câmera**
 
@@ -115,6 +118,8 @@ Outro fator importante é a movimentação, utilizamos as teclas W, A, S, D.
 Nesta fase foi implementado um diferencial, o jogador tem a possibilidade de efetuar o Sprint ao pressionar Shift juntamente com a Tecla W ou demais teclas de movimentação.
 
 # **Representação na Cena**
+
+https://github.com/user-attachments/assets/40b266c9-dec8-45b2-bc25-0a6a5b2e41e5
 
 # **Script de Movimentação**
 
@@ -191,6 +196,8 @@ Nesta fase foi implementado um diferencial, o jogador tem a possibilidade de efe
 A coleta de ossos é um dos puzzels planejado para essa cena. O jogador deverá coleta-los para concluir o desafio. 
 
 # **Representação na Cena**
+
+https://github.com/user-attachments/assets/e728c892-785e-4589-89db-c62d4245db76
 
 # **Script Coleta de Ossos**
 
@@ -274,6 +281,8 @@ Os policiais na cena devem vigiar as áreas, como seguranças do Museu, e prende
 
 # **Representação na Cena**
 
+https://github.com/user-attachments/assets/1a7f1048-1dfa-4982-9ed4-050a08491e66
+
 # **Script Policiais**
 
 >		using System.Collections;
@@ -317,6 +326,8 @@ Esse é o fator principal para o jogador concluir nessa fase, o Stealth. O polic
 
 
 # **Representação na Cena**
+
+https://github.com/user-attachments/assets/20c16d61-ddb3-4e94-bcbd-a495a269dec0
 
 # **Script Visão Policiais**
 
@@ -375,6 +386,8 @@ Esse é o fator principal para o jogador concluir nessa fase, o Stealth. O polic
 A habilidade de pichação será apresentada e de muita importância em todo o desenvolvimento, está definida para iniciar ao clicar com o botão Direito do Mouse (0).
 
 # **Representação na Cena**
+
+https://github.com/user-attachments/assets/0f22aa67-204b-4054-8a46-08b6e8d143de
 
 # **Script de Pichação**
 
@@ -447,6 +460,14 @@ Este script controla o fim da fase no jogo. Quando o jogador entra na área de c
 
 # **Representação na Cena**
 
+### **Derrota**
+
+![image](https://github.com/user-attachments/assets/42f5660f-003c-4059-b7a8-a407a7ad18b8)
+
+### **Vitória**
+
+![image](https://github.com/user-attachments/assets/0770c102-0bfe-4cbf-a487-02e7c3e34923)
+
 # **Script Mudança de Cena**
 
 >		using System.Collections;
@@ -502,6 +523,8 @@ Este código define um botão que, quando clicado, reinicia a cena Fase 3.
 
 # **Representação na Cena**
 
+![image](https://github.com/user-attachments/assets/c95e72e8-b942-44a7-b19a-44da5ba240d6)
+
 # **Script Botão de Reiniciar**
 
 
@@ -518,3 +541,10 @@ Este código define um botão que, quando clicado, reinicia a cena Fase 3.
 >		}
 
 ## **Iluminação**
+### **Visão Interna**
+
+![image](https://github.com/user-attachments/assets/070c0477-91c5-4b64-8319-302110c77b51)
+
+### **Visão Externa**
+
+![image](https://github.com/user-attachments/assets/ca30bfb2-4261-4248-9f5a-8e9687f43559)
