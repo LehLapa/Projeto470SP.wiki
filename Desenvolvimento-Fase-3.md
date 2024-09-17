@@ -124,63 +124,63 @@ Nesta fase foi implementado um diferencial, o jogador tem a possibilidade de efe
 
 >		public class MoverPlayer : MonoBehaviour
 >		{
->   			private float velocidade;
->    			public float velocidadeAndando;
->        		public float velocidadeCorrendo;
+>   			private float velocidade; // armazena a velocidade atual do jogador
+>    			public float velocidadeAndando; // a velocidade que o jogador se move ao andar
+>        		public float velocidadeCorrendo; // a velocidade que o jogador se move ao correr
 >    
->           		public float velocidadeRotacao;
->           		private Animator animator;
->           		private float velocidadeQueda;
->           		private CharacterController controller;
+>           		public float velocidadeRotacao; // define a velocidade com que o jogador gira
+>           		private Animator animator; // responsável por controlar as animações do jogador
+>           		private float velocidadeQueda; // armazena a velocidade com que o jogador cai ao pular ou cair de uma superfície
+>           		private CharacterController controller; // referencia o componente CharacterController, usado para controlar o movimento do jogador no Unity
 
 >           		// Start is called before the first frame update
 >          		 void Start()
 >           		{
->               		       animator = GetComponent<Animator>();
->               		       controller = GetComponent<CharacterController>();
->               		       Cursor.lockState = CursorLockMode.Locked;
+>               		       animator = GetComponent<Animator>(); // obtém o componente Animator anexado ao GameObject
+>               		       controller = GetComponent<CharacterController>(); // obtém o componente CharacterController anexado ao GameObject
+>               		       Cursor.lockState = CursorLockMode.Locked; //  trava o cursor no meio da tela para impedir que ele saia da janela do jogo
 >           		}
 
 
 >           		// Update is called once per frame
 >           		void Update()
 >           		{  
->               		       	animator.SetInteger("valores", 0);
+>               		       	animator.SetInteger("valores", 0); // Define estado de "parado" do jogador
 >
->              		       		if(Input.GetKey(KeyCode.W) || Input.GetKey(KeyCode.A) || Input.GetKey(KeyCode.S) || Input.GetKey(KeyCode.D)){
->                  		       	animator.SetInteger("valores", 1);
->                 		        velocidade = velocidadeAndando;
+>              		       		if(Input.GetKey(KeyCode.W) || Input.GetKey(KeyCode.A) || Input.GetKey(KeyCode.S) || Input.GetKey(KeyCode.D)){ //  Verifica se ta andando e verifica se o jogador está pressionando uma das teclas de movimento
+>                  		       	animator.SetInteger("valores", 1); // se estiver se movendo, muda para valor 1
+>                 		        velocidade = velocidadeAndando; // define a velocidade de movimento para a velocidade de andar
 >               	}
 >
 >              		       		 if(Input.GetKey(KeyCode.W) && Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.A) &&        		       		       		              		       		               		       		               		       		 
 >                                     Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.S) && Input.GetKey(KeyCode.LeftShift) || 
->                                     Input.GetKey(KeyCode.D) && Input.GetKey(KeyCode.LeftShift)){
->                       		         animator.SetInteger("valores", 2);
->                       		         velocidade = velocidadeCorrendo;
+>                                     Input.GetKey(KeyCode.D) && Input.GetKey(KeyCode.LeftShift)){ // verifica se o jogador está segurando a tecla de movimento e Shift
+>                       		         animator.SetInteger("valores", 2); // Add valor 2, o que pode acionar animação de corrida 
+>                       		         velocidade = velocidadeCorrendo; //velocidade de movimento para a velocidade de corrida
 >                   	}
 >
->                   		          Vector3 movimento = new Vector3(Input.GetAxis("Horizontal"), 0, Input.GetAxis("Vertical"));
->                  		          movimento = transform.TransformDirection(movimento);
+>                   		          Vector3 movimento = new Vector3(Input.GetAxis("Horizontal"), 0, Input.GetAxis("Vertical")); //capturam o input de movimento nas direções horizontal
+>                  		          movimento = transform.TransformDirection(movimento); // Ajusta movimento para andar na direção que está olhando
 >
->                  	if (controller.isGrounded)
+>                  	if (controller.isGrounded) // verifica se o personagem está no chão
 >                          {
->                              	velocidadeQueda = 0f;
+>                              	velocidadeQueda = 0f; // reseta a velocidade de queda se o jogador está no chão
 >
->                          if(Input.GetKey(KeyCode.Space)){
->                          velocidadeQueda = 2f;
+>                          if(Input.GetKey(KeyCode.Space)){ // verifica se a barra de espaço foi pressionada
+>                          velocidadeQueda = 2f; // define uma velocidade de salto
 >                               }
 >                          }
 >                        else
 >                         {
->                              	velocidadeQueda -= 9.8f * Time.deltaTime;
+>                              	velocidadeQueda -= 9.8f * Time.deltaTime; // aplica a gravidade ao personagem
 >                         }
 >
->                        movimento.y = velocidadeQueda;
+>                        movimento.y = velocidadeQueda; // ajusta o eixo Y do movimento com base na gravidade ou salto
 >
->                        controller.Move(movimento * velocidade * Time.deltaTime);
+>                        controller.Move(movimento * velocidade * Time.deltaTime); // move o jogador com base no vetor de movimento ajustado pela velocidade e pelo tempo
 >
->                        float movimentoMouse = Input.GetAxis("Mouse X");
->                        transform.Rotate(0, movimentoMouse * velocidadeRotacao, 0);
+>                        float movimentoMouse = Input.GetAxis("Mouse X"); // captura o movimento do mouse no eixo X
+>                        transform.Rotate(0, movimentoMouse * velocidadeRotacao, 0); // girar em torno de si mesmo com base no movimento do mouse e na velocidade de rotação configurada
 >                      	}
 >      }
 >
