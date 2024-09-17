@@ -313,7 +313,8 @@ Os policiais na cena devem vigiar as áreas, como seguranças do Museu, e prende
 
 # **Mecânica Stealth - Visão Policiais**
 
-Esse é o fator principal para o jogador concluir nessa fase, o Stealth. Ao detectar o player em seu campo de visão, a cor da luz mudará (informando que o jogador foi preso) após isso, será apresentado a tela de Derrota.
+Esse é o fator principal para o jogador concluir nessa fase, o Stealth. O policial usa um holofote para representar sua visão, ao detectar o player em seu campo de visão, a cor da luz mudará (informando que o jogador foi preso) após isso, será apresentado a tela de Derrota.
+
 
 # **Representação na Cena**
 
@@ -325,12 +326,12 @@ Esse é o fator principal para o jogador concluir nessa fase, o Stealth. Ao dete
 
 >		public class PoliciaisVisao : MonoBehaviour
 >		{
->    			public Light spotLight;
->    			public float areaDetectar;
->    			public GameObject player;
->    			public LayerMask LayersBloqueadas;
+>    			public Light spotLight; // referência à luz usada para representar a visão do policial
+>    			public float areaDetectar; // distância máxima em que o policial pode detectar o jogador
+>    			public GameObject player; // referência ao objeto do jogador
+>    			public LayerMask LayersBloqueadas; //  máscara de camadas que define os obstáculos que podem bloquear a visão do policial
 >
->    			public GameObject telaGameOver;
+>    			public GameObject telaGameOver; // referência à tela de "Game Over" que será exibida quando o jogador for pego
 >
 
 >    		void Start()
@@ -341,30 +342,30 @@ Esse é o fator principal para o jogador concluir nessa fase, o Stealth. Ao dete
 
 >    		void Update()
 >    		{
->        		Vector3 directionToPlayer = player.GetComponent<Transform>().position - transform.position;
+>        		Vector3 directionToPlayer = player.GetComponent<Transform>().position - transform.position; // calcula a direção do policial até o jogador subtraindo a posição do policial da posição do jogador
 >
->        		float angleToPlayer = Vector3.Angle(transform.forward, directionToPlayer);
+>        		float angleToPlayer = Vector3.Angle(transform.forward, directionToPlayer); // calcula o ângulo entre a direção para onde o policial está olhando (transform.forward) e a direção até o jogador
 >
->        		if (angleToPlayer < spotLight.spotAngle / 2 && directionToPlayer.magnitude <= areaDetectar)
+>        		if (angleToPlayer < spotLight.spotAngle / 2 && directionToPlayer.magnitude <= areaDetectar) // verifica se o jogador está dentro do cone de visão do holofote e dentro da distância máxima de detecção
 >        		{
->            		if (!Physics.Linecast(transform.position, player.GetComponent<Transform>().position, LayersBloqueadas))
+>            		if (!Physics.Linecast(transform.position, player.GetComponent<Transform>().position, LayersBloqueadas)) // verifica se há algum obstáculo entre policial e jogador
 >            		{
->                		spotLight.color = Color.red;
->                		player.GetComponent<MoverPlayer>().enabled = false;
->                		player.GetComponent<Rigidbody>().isKinematic = true;
->                		player.GetComponent<Animator>().SetInteger("valores", 0);
->                		GetComponent<Policiais>().velocidade = 0;
->                		Invoke("aparecerGameOver", 2);
+>                		spotLight.color = Color.red; // quando pego muda pra vermelho
+>                		player.GetComponent<MoverPlayer>().enabled = false; // desativa o script que controla o movimento do jogador
+>                		player.GetComponent<Rigidbody>().isKinematic = true; // torna o corpo do jogador cinemático
+>                		player.GetComponent<Animator>().SetInteger("valores", 0); // ajusta o estado da animação do jogador
+>                		GetComponent<Policiais>().velocidade = 0; // ajusta a velocidade do policial para zero, parando-o após detectar o jogador
+>                		Invoke("aparecerGameOver", 2); //  chama o método aparecerGameOver() após 2 segundos, para exibir a tela de Game Over
 >            		}
 >        	}
 >        		else{
->            			spotLight.color = Color.white;
+>            			spotLight.color = Color.white; // se o jogador não for detectado, a cor do holofote permanece branca
 >        			}
 >    		}
 >
 >    		void aparecerGameOver(){
->        		telaGameOver.SetActive(true);
->        		Cursor.lockState = CursorLockMode.None;
+>        		telaGameOver.SetActive(true); // ativa a tela de "Game Over" no jogo
+>        		Cursor.lockState = CursorLockMode.None; // Libera cursor do jogador após Game Over
 >    			}
 >     }
 >
