@@ -541,6 +541,9 @@ Este código define um botão que, quando clicado, reinicia a cena Fase 3.
 >		}
 
 ## **Iluminação**
+
+Todas as luzes utilziadas foram do estilo Spot, em tons quentes e com ângulos abertos para melhor iluminação.
+
 ### **Visão Interna**
 
 ![image](https://github.com/user-attachments/assets/070c0477-91c5-4b64-8319-302110c77b51)
