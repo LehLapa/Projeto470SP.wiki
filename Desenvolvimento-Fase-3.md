@@ -436,22 +436,24 @@ A coleta de ossos é um dos puzzels planejado para essa cena. O jogador deverá 
 
 # **Script Mudança de Cena**
 
-using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
-using UnityEngine.UI;
+		using System.Collections;
+		using System.Collections.Generic;
+		using UnityEngine;
+		using UnityEngine.UI;
 
-public class fimFase : MonoBehaviour
-{
-    public Text mensagem;
-    public Text textoTela;
-    public Pichar grafites;
-    public GameObject telaFimFase;
-    public GameObject audios;
-    public GameObject portaMuseu;
-    public GameObject player;
-    // Start is called before the first frame update
-    void Start()
+		public class fimFase : MonoBehaviour
+		{
+    				public Text mensagem;
+   				public Text textoTela;
+    				public Pichar grafites;
+    				public GameObject telaFimFase;
+    				public GameObject audios;
+    				public GameObject portaMuseu;
+    				public GameObject player;
+
+
+    		// Start is called before the first frame update
+   		void Start()
     {
         
     }
