@@ -269,6 +269,9 @@ A coleta de ossos é um dos puzzels planejado para essa cena. O jogador deverá 
 
 
 # **Policiais**
+
+Os policiais na cena devem vigiar as áreas, como seguranças do Museu, e prender o jogador caso ele entre em seu campo de visão.
+
 # **Representação na Cena**
 
 # **Script Policiais**
@@ -309,6 +312,9 @@ A coleta de ossos é um dos puzzels planejado para essa cena. O jogador deverá 
 
 
 # **Mecânica Stealth - Visão Policiais**
+
+Esse é o fator principal para o jogador concluir nessa fase, o Stealth. Ao detectar o player em seu campo de visão, a cor da luz mudará (informando que o jogador foi preso) após isso, será apresentado a tela de Derrota.
+
 # **Representação na Cena**
 
 # **Script Visão Policiais**
@@ -364,6 +370,9 @@ A coleta de ossos é um dos puzzels planejado para essa cena. O jogador deverá 
 >
 
 # **Pichação (Habilidade)**
+
+A habilidade de pichação será apresentada e de muita importância em todo o desenvolvimento, está definida para iniciar ao clicar com o botão Direito do Mouse (0).
+
 # **Representação na Cena**
 
 # **Script de Pichação**
