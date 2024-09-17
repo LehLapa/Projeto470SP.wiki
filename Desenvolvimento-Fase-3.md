@@ -12,7 +12,7 @@
 
  O link a seguir, irá encaminha-lo para o Google Drive, ao qual possui a Gameplay Finalizada com personagem jogável, cenário, efeitos especiais/habilidade e efeitos sonoros.
 
-Clique aqui para assistir à gameplay:
+Clique aqui para assistir à gameplay: [Gameplay Completa](https://drive.google.com/file/d/12kpbjVeRUbEOj8eD6okIJ3zE9fH2hDpT/view?usp=sharing)
 
 # Requisitos
 
