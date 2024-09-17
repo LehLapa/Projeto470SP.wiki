@@ -237,31 +237,31 @@ A coleta de ossos é um dos puzzels planejado para essa cena. O jogador deverá 
 >            			Destroy(other.gameObject); // destrói o objeto da área objetivo
 >        		       }
 >
->        		if(other.gameObject.CompareTag("itens")){
->           		ossosColetados++;
->            		Destroy(other.gameObject);
->            		somColeta.Play();
+>        		if(other.gameObject.CompareTag("itens")){ //  verifica se o jogador coletou um item com a tag itens
+>           		ossosColetados++; // incrementa o número de ossos coletados
+>            		Destroy(other.gameObject); // destrói o item coletado
+>            		somColeta.Play(); // toca o som de coleta
 >        	       }
 >    	  }
 >
->    		void habilitarOssosPegos(){
->        		mensagem.enabled = false;
->        		mensagem.text = "";
->        		ossosHabilitados = true;
+>    		void habilitarOssosPegos(){ // desabilita a mensagem de objetivo e habilita a coleta de ossos
+>        		mensagem.enabled = false; // desativa a exibição da mensagem
+>        		mensagem.text = ""; // limpa o texto da mensagem
+>        		ossosHabilitados = true; // permite que o jogador comece a coletar ossos
 >    		}
 >
->    		void ColetaDeOssos(){
->        		if(ossosHabilitados){
->            		textoOssosColetados.SetActive(true);
->            		textoOssosColetados.GetComponent<Text>().text = "Ossos coletados: " + ossosColetados + "/15";
+>    		void ColetaDeOssos(){ // controla a lógica de coleta de ossos e o progresso do jogador
+>        		if(ossosHabilitados){ // verifica se a coleta de ossos está habilitada
+>            		textoOssosColetados.SetActive(true); // exibe o texto que mostra o número de ossos coletados
+>            		textoOssosColetados.GetComponent<Text>().text = "Ossos coletados: " + ossosColetados + "/15"; // atualiza o texto com o número de ossos coletados e o total de 15
 >
->            		if(ossosColetados >= 15){
->                		objetoFim.SetActive(true);
->                		somAlarme.SetActive(true);
->                		textoOssosColetados.SetActive(false);
->                		mensagem.enabled = true;
->                		mensagem.text = "Saia do local sem ser visto pelos policiais, enquanto grafita";
->                		ossosHabilitados = false;
+>            		if(ossosColetados >= 15){ // verifica se o jogador já coletou 15 ossos
+>                		objetoFim.SetActive(true); // exibe o objeto de fim de jogo 
+>                		somAlarme.SetActive(true); // toca o som de alarme quando o jogador coleta todos os ossos
+>                		textoOssosColetados.SetActive(false); // desativa o texto de coleta de ossos
+>                		mensagem.enabled = true; // exibe uma nova mensagem de objetivo
+>                		mensagem.text = "Saia do local sem ser visto pelos policiais, enquanto grafita"; // informa o jogador sobre a próxima missão
+>                		ossosHabilitados = false; //  desabilita a coleta de ossos
 >            		 } 
 >                  }
 >   	    }
