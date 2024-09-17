@@ -31,7 +31,7 @@ Link irá redirecioná-lo para pasta no Drive:
 A criação do Museu CCBB (Centro Cultural do Banco do Brasil) e Titanossauro foi realizada por Letícia da Lapa.
 
 **Unity Asset Store**
-Criação do
+
 <img height="125" src="https://github.com/user-attachments/assets/ef76d4bd-76d9-441b-b365-5b5f53d532df">
 
 <img height="125" src="https://github.com/user-attachments/assets/5d9b3484-92ad-4043-bba2-9716a851608c">
@@ -302,10 +302,10 @@ A coleta de ossos é um dos puzzels planejado para essa cena. O jogador deverá 
 >                	{
 >                    		localAtual = 0;
 >                	}
->            	}
->           }    
->        }
->    } 
+>            	 }
+>            }    
+>         }
+>      } 
 
 
 # **Mecânica Stealth - Visão Policiais**
@@ -313,118 +313,122 @@ A coleta de ossos é um dos puzzels planejado para essa cena. O jogador deverá 
 
 # **Script Visão Policiais**
 
-using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
+>		using System.Collections;
+>		using System.Collections.Generic;
+>		using UnityEngine;
 
-public class PoliciaisVisao : MonoBehaviour
-{
-    public Light spotLight;
-    public float areaDetectar;
-    public GameObject player;
-    public LayerMask LayersBloqueadas;
+>		public class PoliciaisVisao : MonoBehaviour
+>		{
+>    			public Light spotLight;
+>    			public float areaDetectar;
+>    			public GameObject player;
+>    			public LayerMask LayersBloqueadas;
+>
+>    			public GameObject telaGameOver;
+>
 
-    public GameObject telaGameOver;
+>    		void Start()
+>    		{
+>        		spotLight.color = Color.white;
+>    		}
+>
 
-    void Start()
-    {
-        spotLight.color = Color.white;
-    }
-
-    void Update()
-    {
-        Vector3 directionToPlayer = player.GetComponent<Transform>().position - transform.position;
-
-        float angleToPlayer = Vector3.Angle(transform.forward, directionToPlayer);
-
-        if (angleToPlayer < spotLight.spotAngle / 2 && directionToPlayer.magnitude <= areaDetectar)
-        {
-            if (!Physics.Linecast(transform.position, player.GetComponent<Transform>().position, LayersBloqueadas))
-            {
-                spotLight.color = Color.red;
-                player.GetComponent<MoverPlayer>().enabled = false;
-                player.GetComponent<Rigidbody>().isKinematic = true;
-                player.GetComponent<Animator>().SetInteger("valores", 0);
-                GetComponent<Policiais>().velocidade = 0;
-                Invoke("aparecerGameOver", 2);
-            }
-        }
-        else{
-            spotLight.color = Color.white;
-        }
-    }
-
-    void aparecerGameOver(){
-        telaGameOver.SetActive(true);
-        Cursor.lockState = CursorLockMode.None;
-    }
-}
-
+>    		void Update()
+>    		{
+>        		Vector3 directionToPlayer = player.GetComponent<Transform>().position - transform.position;
+>
+>        		float angleToPlayer = Vector3.Angle(transform.forward, directionToPlayer);
+>
+>        		if (angleToPlayer < spotLight.spotAngle / 2 && directionToPlayer.magnitude <= areaDetectar)
+>        		{
+>            		if (!Physics.Linecast(transform.position, player.GetComponent<Transform>().position, LayersBloqueadas))
+>            		{
+>                		spotLight.color = Color.red;
+>                		player.GetComponent<MoverPlayer>().enabled = false;
+>                		player.GetComponent<Rigidbody>().isKinematic = true;
+>                		player.GetComponent<Animator>().SetInteger("valores", 0);
+>                		GetComponent<Policiais>().velocidade = 0;
+>                		Invoke("aparecerGameOver", 2);
+>            		}
+>        	}
+>        		else{
+>            			spotLight.color = Color.white;
+>        			}
+>    		}
+>
+>    		void aparecerGameOver(){
+>        		telaGameOver.SetActive(true);
+>        		Cursor.lockState = CursorLockMode.None;
+>    			}
+>     }
+>
 
 # **Pichação (Habilidade)**
 # **Representação na Cena**
 
 # **Script de Pichação**
 
-using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
-using UnityEngine.UI;
+>		using System.Collections;
+>		using System.Collections.Generic;
+>		using UnityEngine;
+>		using UnityEngine.UI;
 
-public class Pichar : MonoBehaviour
-{
-    Ray ray;
-    Vector3 point;
+>		public class Pichar : MonoBehaviour
+>		{
+>   			Ray ray;
+>    			Vector3 point;
+>
+>    			public Camera _camera;
+>    			public GameObject imagePrefab;
+>
+>    			public AudioSource somGrafite;
+>
+>    			private bool ContarTempoGrafite = false;
+>    			private float tempoGrafite = 0f;
+>
+>    			public int grafitesFeitos;
+>    			public Text textGrafitesFeitos;
 
-    public Camera _camera;
-    public GameObject imagePrefab;
 
-    public AudioSource somGrafite;
-
-    private bool ContarTempoGrafite = false;
-    private float tempoGrafite = 0f;
-
-    public int grafitesFeitos;
-    public Text textGrafitesFeitos;
-
-    void Update()
-    {
-        textGrafitesFeitos.text = "Grafites feitos: " + grafitesFeitos;
-
-        if(ContarTempoGrafite){
-            tempoGrafite += 1* Time.deltaTime;
-            if(tempoGrafite >= 2 && tempoGrafite <= 4){
-                ContarTempoGrafite = false;
-                tempoGrafite = 0;
-            }
-        }
-
-        if(!ContarTempoGrafite){
-            if (Input.GetMouseButtonDown(0))
-            {
-                point = new Vector3(_camera.pixelWidth / 2, _camera.pixelHeight / 2, 0);
-                ray = _camera.ScreenPointToRay(point);
-
-                RaycastHit hit;
-
-                float maxDistance = 500f;
-
-                if (Physics.Raycast(ray, out hit, maxDistance))
-                {
-                    if (hit.transform.gameObject.CompareTag("predios"))
-                    {
-                        ContarTempoGrafite = true;
-                        somGrafite.Play();
-                        grafitesFeitos++;
-
-                        GameObject image = Instantiate(imagePrefab, hit.point, Quaternion.LookRotation(hit.normal));
-                        image.transform.position += hit.normal * 0.01f;
-                    }
-                }
-            }
-        }
-    }
-}
+>    		void Update()
+>    		{
+>        		textGrafitesFeitos.text = "Grafites feitos: " + grafitesFeitos;
+>
+>        			if(ContarTempoGrafite){
+>            			tempoGrafite += 1* Time.deltaTime;
+>            			if(tempoGrafite >= 2 && tempoGrafite <= 4){
+>                		ContarTempoGrafite = false;
+>                		tempoGrafite = 0;
+>            			}
+>        	}
+>
+>
+>        	if(!ContarTempoGrafite){
+>            		if (Input.GetMouseButtonDown(0))
+>            		{
+>                		point = new Vector3(_camera.pixelWidth / 2, _camera.pixelHeight / 2, 0);
+>                		ray = _camera.ScreenPointToRay(point);
+>	
+>                		RaycastHit hit;
+>
+>               		float maxDistance = 500f;
+>
+>                	if (Physics.Raycast(ray, out hit, maxDistance))
+>                		{
+>                    			if (hit.transform.gameObject.CompareTag("predios"))
+>                    		{
+>                        		ContarTempoGrafite = true;
+>                        		somGrafite.Play();
+>                        		grafitesFeitos++;
+>
+>                        	GameObject image = Instantiate(imagePrefab, hit.point, 				Quaternion.LookRotation(hit.normal));
+>                        	image.transform.position += hit.normal * 0.01f;
+>                   		 }
+>                	}
+>            	    }
+>             }	
+>         }
+>     }
 
 
 # **Mudança de Cena - Fim Fase**
