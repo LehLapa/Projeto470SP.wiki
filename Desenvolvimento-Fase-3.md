@@ -421,18 +421,18 @@ A habilidade de pichação será apresentada e de muita importância em todo o d
 >	
 >                		RaycastHit hit;
 >
->               		float maxDistance = 500f;
+>               		float maxDistance = 500f; // define a distância máxima em que o grafite pode ser aplicado
 >
->                	if (Physics.Raycast(ray, out hit, maxDistance))
+>                	if (Physics.Raycast(ray, out hit, maxDistance)) //  lança o raio e verifica se ele colidiu com algum objeto 
 >                		{
->                    			if (hit.transform.gameObject.CompareTag("predios"))
+>                    			if (hit.transform.gameObject.CompareTag("predios")) // verifica se o objeto atingido pelo raio é um prédio
 >                    		{
->                        		ContarTempoGrafite = true;
->                        		somGrafite.Play();
->                        		grafitesFeitos++;
+>                        		ContarTempoGrafite = true; // inicia o cronômetro, impedindo que o jogador faça outro grafite imediatamente
+>                        		somGrafite.Play(); // toca o som de grafite
+>                        		grafitesFeitos++; // incrementa o número de grafites feitos
 >
->                        	GameObject image = Instantiate(imagePrefab, hit.point, 				Quaternion.LookRotation(hit.normal));
->                        	image.transform.position += hit.normal * 0.01f;
+>                        	GameObject image = Instantiate(imagePrefab, hit.point, Quaternion.LookRotation(hit.normal)); // cria uma instância do prefab de imagem no ponto onde o raio atingiu
+>                        	image.transform.position += hit.normal * 0.01f; //  ajusta a posição da imagem um pouco para fora da superfície
 >                   		 }
 >                	}
 >            	    }
