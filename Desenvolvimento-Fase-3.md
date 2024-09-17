@@ -61,14 +61,14 @@ A câmera é um elemento muito importante para cena, rotacionando de forma 360°
 
 >		public class RotacaoCamera : MonoBehaviour
 >		{
->    			private float rotacaoY;
+>    			private float rotacaoY; // armazena a rotação vertical da câmera, baseada no movimento do mouse.
 >
->    			public Transform alvo;
->    			public Transform posicaoCamera;
->    			public float ajusteCamera;
+>    			public Transform alvo; // é o objeto que a câmera segue
+>    			public Transform posicaoCamera; // a posição original desejada para a câmera.
+>    			public float ajusteCamera; // um valor para ajustar a posição da câmera ao colidir com objetos.
 >
->    			private RaycastHit hit;
->    			private Vector3 initialPosition;
+>    			private RaycastHit hit; // armazena informações sobre colisões de raios (raycasts)
+>    			private Vector3 initialPosition; // posição inicial da câmera
 
 
 >    		// Start is called before the first frame update
@@ -82,20 +82,20 @@ A câmera é um elemento muito importante para cena, rotacionando de forma 360°
 >    		// Update is called once per frame
 >    		void Update()
 >    		{
->        		float movimentoMouseY = Input.GetAxis("Mouse Y");
->        		rotacaoY += movimentoMouseY;
->        		rotacaoY = Mathf.Clamp(rotacaoY, -30, 30);
->        		transform.localEulerAngles = new Vector3(-rotacaoY, 0f, 0f);
+>        		float movimentoMouseY = Input.GetAxis("Mouse Y"); // captura o movimento do mouse no eixo Y e armazena o valor do movimento do mouse
+>        		rotacaoY += movimentoMouseY; // adiciona o valor do movimento do mouse à variável rotacaoY, atualizando a rotação vertical acumulada
+>        		rotacaoY = Mathf.Clamp(rotacaoY, -30, 30); // limita o valor de rotacaoY para ficar entre -30 e 30 graus, evitando que a câmera rotacione demais
+>        		transform.localEulerAngles = new Vector3(-rotacaoY, 0f, 0f); // A câmera se move para cima ou para baixo
 >
 >        		// Ajustar camera se colidir com algum objeto
 >
->        		if (Physics.Linecast(alvo.position, transform.position, out hit))
+>        		if (Physics.Linecast(alvo.position, transform.position, out hit)) // dispara um raio entre o alvo e a câmera para verificar se há algum obstáculo no caminho. Se houver colisão, armazena as informações no hit
 >        		{
->            			transform.position = hit.point + transform.forward * ajusteCamera;
+>            			transform.position = hit.point + transform.forward * ajusteCamera; // se houver colisão, a câmera é movida para o ponto de impacto
 >        		}
 >       			else
 >        		{
->            			transform.position = Vector3.Lerp(transform.position, posicaoCamera.position, Time.deltaTime);
+>            			transform.position = Vector3.Lerp(transform.position, posicaoCamera.position, Time.deltaTime); // se não houver colisão, move suavemente a câmera de volta para sua posição desejada
 >        		}
 >   		  }
 >	  }
