@@ -31,7 +31,7 @@ Link irá redirecioná-lo para pasta no Drive:
 A criação do Museu CCBB (Centro Cultural do Banco do Brasil) e Titanossauro foi realizada por Letícia da Lapa.
 
 **Unity Asset Store**
-
+Criação do
 <img height="125" src="https://github.com/user-attachments/assets/ef76d4bd-76d9-441b-b365-5b5f53d532df">
 
 <img height="125" src="https://github.com/user-attachments/assets/5d9b3484-92ad-4043-bba2-9716a851608c">
@@ -103,7 +103,6 @@ A câmera é um elemento muito importante para cena, rotacionando de forma 360°
 >
 
 ## 
-
 
 # **Movimentação**
 
@@ -188,77 +187,85 @@ Nesta fase foi implementado um diferencial, o jogador tem a possibilidade de efe
 >
 
 # **Coleta de Ossos**
+
+A coleta de ossos é um dos puzzels planejado para essa cena. O jogador deverá coleta-los para concluir o desafio. 
+
 # **Representação na Cena**
 
 # **Script Coleta de Ossos**
 
-using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
-using UnityEngine.UI;
+>		using System.Collections;
+>		using System.Collections.Generic;
+>		using UnityEngine;
+>		using UnityEngine.UI;
 
-public class PlayerAreas : MonoBehaviour
-{
-    public GameObject textoOssosColetados;
-    public Text mensagem;
 
-    public AudioSource somColeta;
-    public GameObject somAlarme;
+>		public class PlayerAreas : MonoBehaviour
+>		{
+>    			public GameObject textoOssosColetados;
+>    			public Text mensagem;
+>
+>    			public AudioSource somColeta;
+>    			public GameObject somAlarme;
+>    			public GameObject objetoFim;
+>
+>    			public int ossosColetados;
+>
+>    			private bool ossosHabilitados = false;
 
-    public GameObject objetoFim;
 
-    public int ossosColetados;
+>    			// Start is called before the first frame update
+>    		void Start()
+>    		{
+>        
+>    		}
+>
 
-    private bool ossosHabilitados = false;
-    // Start is called before the first frame update
-    void Start()
-    {
-        
-    }
+>
 
-    // Update is called once per frame
-    void Update()
-    {
-        ColetaDeOssos();
-    }
-
-    void OnTriggerEnter(Collider other){
-        if(other.gameObject.CompareTag("areaObjetivo")){
-            mensagem.enabled = true;
-            mensagem.text = "Colete os ossos do Titanossauro para montar seu fóssil";
-            Invoke("habilitarOssosPegos", 4);
-            Destroy(other.gameObject);
-        }
-
-        if(other.gameObject.CompareTag("itens")){
-            ossosColetados++;
-            Destroy(other.gameObject);
-            somColeta.Play();
-        }
-    }
-
-    void habilitarOssosPegos(){
-        mensagem.enabled = false;
-        mensagem.text = "";
-        ossosHabilitados = true;
-    }
-
-    void ColetaDeOssos(){
-        if(ossosHabilitados){
-            textoOssosColetados.SetActive(true);
-            textoOssosColetados.GetComponent<Text>().text = "Ossos coletados: " + ossosColetados + "/15";
-
-            if(ossosColetados >= 15){
-                objetoFim.SetActive(true);
-                somAlarme.SetActive(true);
-                textoOssosColetados.SetActive(false);
-                mensagem.enabled = true;
-                mensagem.text = "Saia do local sem ser visto pelos policiais, enquanto grafita";
-                ossosHabilitados = false;
-            }
-        }
-    }
-}
+>    			// Update is called once per frame
+>    		void Update()
+>    		{
+>        		ColetaDeOssos();
+>    		}
+>
+>    		void OnTriggerEnter(Collider other){
+>        		if(other.gameObject.CompareTag("areaObjetivo")){
+>            			mensagem.enabled = true;
+>            			mensagem.text = "Colete os ossos do Titanossauro para montar seu fóssil";
+>            			Invoke("habilitarOssosPegos", 4);
+>            			Destroy(other.gameObject);
+>        		       }
+>
+>        		if(other.gameObject.CompareTag("itens")){
+>           		ossosColetados++;
+>            		Destroy(other.gameObject);
+>            		somColeta.Play();
+>        	       }
+>    	  }
+>
+>    		void habilitarOssosPegos(){
+>        		mensagem.enabled = false;
+>        		mensagem.text = "";
+>        		ossosHabilitados = true;
+>    		}
+>
+>    		void ColetaDeOssos(){
+>        		if(ossosHabilitados){
+>            		textoOssosColetados.SetActive(true);
+>            		textoOssosColetados.GetComponent<Text>().text = "Ossos coletados: " + ossosColetados + "/15";
+>
+>            		if(ossosColetados >= 15){
+>                		objetoFim.SetActive(true);
+>                		somAlarme.SetActive(true);
+>                		textoOssosColetados.SetActive(false);
+>                		mensagem.enabled = true;
+>                		mensagem.text = "Saia do local sem ser visto pelos policiais, enquanto grafita";
+>                		ossosHabilitados = false;
+>            		 } 
+>                  }
+>   	    }
+>     }
 
 
 # **Policiais**
@@ -266,39 +273,39 @@ public class PlayerAreas : MonoBehaviour
 
 # **Script Policiais**
 
-using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
+>		using System.Collections;
+>		using System.Collections.Generic;
+>		using UnityEngine;
 
-public class Policiais : MonoBehaviour
-{
-    public Transform[] locaisCaminho;  
-    public float velocidade;
-    private int localAtual = 0;  
+>		public class Policiais : MonoBehaviour
+>		{
+>    			public Transform[] locaisCaminho;  
+>    			public float velocidade;
+>    			private int localAtual = 0;  
 
-    void Start(){
-        
-    } 
+>    		void Start(){
+>        
+>    		} 
 
-    void Update()
-    {
-        if (localAtual < locaisCaminho.Length)
-        {
-            Vector3 direction = (locaisCaminho[localAtual].position - transform.position).normalized;
-            transform.position += direction * velocidade * Time.deltaTime;
-            transform.LookAt(locaisCaminho[localAtual]);
-
-            if (Vector3.Distance(transform.position, locaisCaminho[localAtual].position) < 1f)
-            {
-                localAtual++;
-                if (localAtual == locaisCaminho.Length)
-                {
-                    localAtual = 0;
-                }
-            }
-        }
-    }
-}
+>    		void Update()
+>    		{
+>        		if (localAtual < locaisCaminho.Length)
+>       	{
+>            		Vector3 direction = (locaisCaminho[localAtual].position - transform.position).normalized;
+>            		transform.position += direction * velocidade * Time.deltaTime;
+>            		transform.LookAt(locaisCaminho[localAtual]);
+>
+>            	if (Vector3.Distance(transform.position, locaisCaminho[localAtual].position) < 1f)
+>            	{
+>                	localAtual++;
+>                	if (localAtual == locaisCaminho.Length)
+>                	{
+>                    		localAtual = 0;
+>                	}
+>            	}
+>           }    
+>        }
+>    } 
 
 
 # **Mecânica Stealth - Visão Policiais**
