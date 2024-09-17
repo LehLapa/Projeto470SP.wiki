@@ -417,7 +417,7 @@ A habilidade de pichação será apresentada e de muita importância em todo o d
 >            		if (Input.GetMouseButtonDown(0)) // detecta se o jogador pressionou o botão esquerdo do mouse
 >            		{
 >                		point = new Vector3(_camera.pixelWidth / 2, _camera.pixelHeight / 2, 0); // define o ponto central da tela
->                		ray = _camera.ScreenPointToRay(point);
+>                		ray = _camera.ScreenPointToRay(point); // cria um raio a partir do ponto central da tela 
 >	
 >                		RaycastHit hit;
 >
