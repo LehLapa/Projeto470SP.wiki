@@ -48,6 +48,9 @@ A seguir, vamos abordar como foi todo o processo detalhado de desenvolvimento da
 
 ![image](https://github.com/user-attachments/assets/bdd03e4e-af0a-43ca-baee-b148db0699f8)
 
+##
+
+
 # **Câmera**
 A câmera é um elemento muito importante para cena, rotacionando de forma 360° movimentando também o jogador com ela. 
 
@@ -55,8 +58,11 @@ A câmera é um elemento muito importante para cena, rotacionando de forma 360°
 
 https://github.com/user-attachments/assets/f85098e0-b249-49a4-aea4-294b00c44e96
 
-
 # **Script da Câmera**
+
+<img height="410" width="450" src="https://github.com/user-attachments/assets/12d49032-6ae0-40b6-9d78-a928d4517f3b">
+<img height="400" width="400" src="https://github.com/user-attachments/assets/0f3ae123-1905-45b4-ad9d-c4ef1b27f70f">
+
 
 >		using System.Collections;
 >		using System.Collections.Generic;
@@ -80,7 +86,6 @@ https://github.com/user-attachments/assets/f85098e0-b249-49a4-aea4-294b00c44e96
 >        
 >    		}
 >
-
 
 >    		// Update is called once per frame
 >    		void Update()
@@ -191,6 +196,10 @@ https://github.com/user-attachments/assets/40b266c9-dec8-45b2-bc25-0a6a5b2e41e5
 >
 >
 
+
+##
+
+
 # **Coleta de Ossos**
 
 A coleta de ossos é um dos puzzels planejado para essa cena. O jogador deverá coleta-los para concluir o desafio. 
@@ -275,6 +284,9 @@ https://github.com/user-attachments/assets/e728c892-785e-4589-89db-c62d4245db76
 >     }
 
 
+##
+
+
 # **Policiais**
 
 Os policiais na cena devem vigiar as áreas, como seguranças do Museu, e prender o jogador caso ele entre em seu campo de visão.
@@ -318,6 +330,9 @@ https://github.com/user-attachments/assets/1a7f1048-1dfa-4982-9ed4-050a08491e66
 >            }    
 >         }
 >      } 
+
+
+##
 
 
 # **Mecânica Stealth - Visão Policiais**
@@ -380,6 +395,10 @@ https://github.com/user-attachments/assets/20c16d61-ddb3-4e94-bcbd-a495a269dec0
 >    			}
 >     }
 >
+
+
+##
+
 
 # **Pichação (Habilidade)**
 
@@ -454,6 +473,9 @@ https://github.com/user-attachments/assets/0f22aa67-204b-4054-8a46-08b6e8d143de
 >     }
 
 
+##
+
+
 # **Mudança de Cena - Fim Fase**
 
 Este script controla o fim da fase no jogo. Quando o jogador entra na área de colisão, exibe a mensagem e depois de 5 segundos ativa a tela de fim de fase, mostrando também os grafites realizados ao longo do jogo.
@@ -517,6 +539,10 @@ Este script controla o fim da fase no jogo. Quando o jogador entra na área de c
 >	  }
 >
 
+
+##
+
+
 # **Reiniciar**
 
 Este código define um botão que, quando clicado, reinicia a cena Fase 3.
@@ -539,6 +565,10 @@ Este código define um botão que, quando clicado, reinicia a cena Fase 3.
 >        		SceneManager.LoadScene("Fase_3"); // carrega a cena chamada "Fase_3" usando o gerenciador de cenas do Unity
 >    				}
 >		}
+
+
+##
+
 
 ## **Iluminação**
 
