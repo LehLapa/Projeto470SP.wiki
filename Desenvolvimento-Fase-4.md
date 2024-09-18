@@ -48,6 +48,8 @@ Além disso, ele rotaciona o objeto conforme o movimento do mouse e bloqueia o c
 
 # **Representação na Cena**
 
+https://github.com/user-attachments/assets/e0b306c6-c792-4f04-b330-7449be399e26
+
 # **Script da Movimentação**
 
 <img height="410" width="460" src="https://github.com/user-attachments/assets/3b928ea9-3ef5-40f8-a7a4-6629a376348e">
@@ -101,15 +103,15 @@ Além disso, ele rotaciona o objeto conforme o movimento do mouse e bloqueia o c
 
 ##
 
-
 # **Painel de Senha**
-
-Esse script é responsável por controlar um painel de senha, onde o jogador insere números. Ele verifica se a senha digitada está correta, ativando a porta quando a senha for válida e mostrando mensagens de feedback.
 
 # **Representação na Cena**
 
+https://github.com/user-attachments/assets/11824315-0adc-4bdb-999f-193b7917810a
+
 # **Script do Painel de Senha**
 
+Esse script é responsável por controlar um painel de senha, onde o jogador insere números. Ele verifica se a senha digitada está correta, ativando a porta quando a senha for válida e mostrando mensagens de feedback.
 
 >	   using System.Collections;
 >	   using System.Collections.Generic;
@@ -226,10 +228,13 @@ Esse script é responsável por controlar um painel de senha, onde o jogador ins
 
 # **Pichação (Habilidade)**
 
-Esse script permite que o jogador faça "pichações" no cenário ao clicar com o mouse. Ele projeta um raio para detectar onde o jogador está mirando e, se acertar um objeto com a tag "prédios", cria uma imagem de grafite no local, enquanto toca um som. O script também controla uma tela de fim de jogo após um certo tempo de pichação
 # **Representação na Cena**
 
+https://github.com/user-attachments/assets/34b8ad1b-02a5-4315-95ca-b3af707e6903
+
 # **Script de Pichação**
+
+Esse script permite que o jogador faça "pichações" no cenário ao clicar com o mouse. Ele projeta um raio para detectar onde o jogador está mirando e, se acertar um objeto com a tag "prédios", cria uma imagem de grafite no local, enquanto toca um som. O script também controla uma tela de fim de jogo após um certo tempo de pichação.
 
 
 >	    using UnityEngine;
