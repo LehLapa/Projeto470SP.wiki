@@ -10,8 +10,13 @@
 
 # Video Gameplay
  
+O link a seguir, irá encaminha-lo para o Google Drive, ao qual possui a Gameplay Finalizada com personagem jogável, cenário, efeitos especiais/habilidade e efeitos sonoros.
+
+Clique aqui para assistir à gameplay:
+
 # Requisitos
 
+Para analisar e avaliar essa cena, é preciso a Game Engine Unity com a seguinte versão: **2023.2.11f1**
 # Instalação
 
 # Assets Utilizados 
