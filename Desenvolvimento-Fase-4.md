@@ -294,8 +294,17 @@ Esse script permite que o jogador faça "pichações" no cenário ao clicar com 
 
 # **Mudança de Tela**
 
-sse script é ativado quando o jogador colide com um objeto específico (tela de Derrota). Ele exibe uma tela de derrota, desbloqueia o cursor e, ao chamar a função de reiniciar, recarrega a cena do jogo.
+Esse script é ativado quando o jogador colide com um objeto específico (tela de Derrota). Ele exibe uma tela de derrota, desbloqueia o cursor e, ao chamar a função de reiniciar, recarrega a cena do jogo.
+
 # **Representação na Cena**
+
+### **Derrota** 
+
+![image](https://github.com/user-attachments/assets/d9acf8ad-6967-4712-b326-1beab19d526c)
+
+### **Vitória**
+
+![image](https://github.com/user-attachments/assets/dc6672ca-2cb4-4b7b-aa89-f15a719214f7)
 
 # **Script de Mudança de Tela**
 
@@ -341,3 +350,9 @@ sse script é ativado quando o jogador colide com um objeto específico (tela de
 ##
 
 ## **Iluminação**
+
+### **Representação na Cena**
+
+Para a iluminação, foi utilizada a Directional Light (Luz Direcional) representando o sol e sua posição gera sombras e mais detalhamento na cena.
+
+![image](https://github.com/user-attachments/assets/1640714d-f812-4112-ad8e-2c320251cc41)
