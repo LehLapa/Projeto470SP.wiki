@@ -1,5 +1,6 @@
 # Desenvolvimento Fase: Museu CCBB (Centro Cultural Banco do Brasil)
 
+Nessa wiki iremos abordar como foi realizada toda a produção da cena, dentre: mecâncias, funcionalidades, movimentações e etc.
 # Integrantes 
 
 - **Aluna**: Fernanda Viana Marcelino
