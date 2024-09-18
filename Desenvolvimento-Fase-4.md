@@ -303,7 +303,9 @@ Esse script permite que o jogador faça "pichações" no cenário ao clicar com 
 
 # **Mudança de Tela**
 
+A mudança de tela ocorre de duas maneiras, sendo elas: Vitória e Derrota. Ao cair do mapa efetuando o parkour, o jogador é direcionado a tela de derrota, e com o click do mouse no botão Reiniciar, é levado para o inicio do jogo novamente. 
 
+Para a vitória, o jogador deve efetuar o puzzel, chegar ao ponto mais alto onde está a Catedral da Sé, e assim de maneira simples, após alguns segundos é redirecionado para a tela de vitória.
 
 # **Representação na Cena**
 
@@ -315,10 +317,10 @@ Esse script permite que o jogador faça "pichações" no cenário ao clicar com 
 
 ![image](https://github.com/user-attachments/assets/dc6672ca-2cb4-4b7b-aa89-f15a719214f7)
 
-# **Script de Mudança de Tela**
-
+# **Script de Mudança de Tela e Botão 'Reiniciar'**
 
 Esse script é ativado quando o jogador colide com um objeto específico (tela de Derrota). Ele exibe uma tela de derrota, desbloqueia o cursor e, ao chamar a função de reiniciar, recarrega a cena do jogo.
+
 >	     using System.Collections;
 >	     using System.Collections.Generic;
 >	     using UnityEngine;
