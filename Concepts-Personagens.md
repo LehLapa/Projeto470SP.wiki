@@ -96,3 +96,4 @@ Nessa Wiki, vamos abordar as Concepts iniciais dos personagens, seguindo as inst
 
 <img width="800" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/584f619f-25ec-486d-85a6-ae1ee3026b3b">
 
+<img width="800" src="https://github.com/user-attachments/assets/72581566-728e-401d-8b07-ae40bcd9ffc7">
