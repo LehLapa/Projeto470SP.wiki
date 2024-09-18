@@ -105,6 +105,8 @@ https://github.com/user-attachments/assets/e0b306c6-c792-4f04-b330-7449be399e26
 
 # **Painel de Senha**
 
+O painel de senha está localizado na árvore, ao lado da grande teia principal. O jogador deverá contar quantas cruzes estão espalhadas pelo mapa, e de maneira unitária, digitar o valor em sequencia crescente para desbloquear todas as teias que fazem as barreiras.
+
 # **Representação na Cena**
 
 https://github.com/user-attachments/assets/11824315-0adc-4bdb-999f-193b7917810a
@@ -228,6 +230,8 @@ Esse script é responsável por controlar um painel de senha, onde o jogador ins
 
 # **Pichação (Habilidade)**
 
+Como em todo o projeto, o grafite é a habilidade do nosso protagonista, deixar sua marca espalhada pelo cenário. Nessa cena, ele devera efetuar o parkour pelas pedras, chegar a Catedral da Sé e concluir apenas 1 (um) grafite para concluir a fase. Diferentemente das  outras cenas, o jogador não está sobre situação de perigo, então pode se atentar a concluir a exploração e pulos em obstáculos.
+
 # **Representação na Cena**
 
 https://github.com/user-attachments/assets/34b8ad1b-02a5-4315-95ca-b3af707e6903
@@ -299,7 +303,7 @@ Esse script permite que o jogador faça "pichações" no cenário ao clicar com 
 
 # **Mudança de Tela**
 
-Esse script é ativado quando o jogador colide com um objeto específico (tela de Derrota). Ele exibe uma tela de derrota, desbloqueia o cursor e, ao chamar a função de reiniciar, recarrega a cena do jogo.
+
 
 # **Representação na Cena**
 
@@ -313,6 +317,8 @@ Esse script é ativado quando o jogador colide com um objeto específico (tela d
 
 # **Script de Mudança de Tela**
 
+
+Esse script é ativado quando o jogador colide com um objeto específico (tela de Derrota). Ele exibe uma tela de derrota, desbloqueia o cursor e, ao chamar a função de reiniciar, recarrega a cena do jogo.
 >	     using System.Collections;
 >	     using System.Collections.Generic;
 >	     using UnityEngine;
