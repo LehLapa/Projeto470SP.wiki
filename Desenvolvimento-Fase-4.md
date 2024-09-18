@@ -29,6 +29,13 @@ Link irá redirecioná-lo para pasta no Drive: [Acesso ao Jogo](https://drive.go
 
 # Assets Utilizados 
 
+**Unity Asset Store** 
+
+![image](https://github.com/user-attachments/assets/df3990f2-fe2c-4fbb-a2ac-a460fe069062)
+
+
+
+
 # Efeitos Sonoros Utilizados
 
 # **Desenvolvimento**
