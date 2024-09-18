@@ -50,7 +50,6 @@ A criação do Museu CCBB (Centro Cultural do Banco do Brasil) e Titanossauro fo
 
 - [Spray Paint Sound Effect](https://www.youtube.com/watch?v=o0OjLB2A0VQ) (Audio ao usar a habilidade)
 
-
 # **Desenvolvimento**
 
 A seguir, vamos abordar como foi todo o processo detalhado de desenvolvimento da cena representada abaixo.
