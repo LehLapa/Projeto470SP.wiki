@@ -11,7 +11,7 @@ Nessa Wiki, vamos abordar as Concepts iniciais dos personagens, seguindo as inst
 - **Palheta de cores**:
 	- **Pele**: Cinza Claro/Tons de Roedores
 	- **Característica marcante**: Fucinho
-	- **Roupa**: Bermuda cargo c/ regata, Tons quentes (Contraste com o amigo Gusta))
+	- **Roupa**: Bermuda cargo c/ regata, Tons quentes (Contraste com o amigo Gusta)
 	- **Acessórios**: Mochila 
 
 **Esboço**
@@ -84,7 +84,7 @@ Nessa Wiki, vamos abordar as Concepts iniciais dos personagens, seguindo as inst
 
 **Características:**
 
-- **Personalidade**: Conservador, Autoritário, Corrupto/Mentiroso
+- **Personalidade**: Conservador, Autoritário, Corrupto e Mentiroso
 - **Comportamento**: Passivo-Agressivo, "Gerente de empresa" 
 - **Palheta de Cores**: 
 	- **Pele**: Castanho Escuro
@@ -107,10 +107,10 @@ Nessa Wiki, vamos abordar as Concepts iniciais dos personagens, seguindo as inst
 - **Personalidade**: Hippie, menino tranquilo
 - **Comportamento**: Despojado, Roupas leves e largas
 - **Palheta de Cores**: 
-	- **Pele**: Cinza/ Listra representando tatuagens 
+	- **Pele**: Cinza/Listra representando tatuagens 
 	- **Característica Marcante**: Barbatanas: representando um mullet, Colorido, Listras Coloridas
 	- **Roupas**: Tons calmos, sem muita estampa. Calça larga c/ camiseta oversized  
-	- **Complemento**: (Ideia a se solidificar: Pochete preta/couro)
+
 
 **Esboço**
 
