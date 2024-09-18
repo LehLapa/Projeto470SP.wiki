@@ -272,59 +272,61 @@ Esse script permite que o jogador faça "pichações" no cenário ao clicar com 
 >                        	GameObject image = Instantiate(imagePrefab, hit.point, Quaternion.LookRotation(hit.normal)); // Instancia a imagem no ponto de colisão
 >                        	image.transform.position += hit.normal * 0.01f; // Ajusta a posição da imagem para evitar sobreposição
 >                    	}
->                	}	
+>                    }	
 >            	} 
 >           }
->    	}
->    }
+>    	 }
+>     }
 >
 
 ##
 
 # **Mudança de Tela**
+
+sse script é ativado quando o jogador colide com um objeto específico (tela de Derrota). Ele exibe uma tela de derrota, desbloqueia o cursor e, ao chamar a função de reiniciar, recarrega a cena do jogo.
 # **Representação na Cena**
 
 # **Script de Mudança de Tela**
 
-	using System.Collections;
-	using System.Collections.Generic;
-	using UnityEngine;
-	using UnityEngine.SceneManagement;
+>	     using System.Collections;
+>	     using System.Collections.Generic;
+>	     using UnityEngine;
+>	     using UnityEngine.SceneManagement;
+>
+>	    public class Derrota : MonoBehaviour
+>	    {
+>    	    public GameObject telaDerrota; // Referência à tela de derrota que será ativada
+>
 
-	public class Derrota : MonoBehaviour
-	{
-    	public GameObject telaDerrota; // Refer�ncia � tela de derrota que ser� ativada
+>    	// Start is called before the first frame update
+>    	void Start()
+>    	{
+>        	// Método Start vazio, pode ser removido se não for usado
+>    	}
 
+>    	// Update is called once per frame
+>    	void Update()
+>    	{
+>        	// Método Update vazio, pode ser removido se não for usado
+>    	}
+>
+>    	private void OnTriggerEnter(Collider other) // Método chamado quando outro collider entra no trigger
+>    	{
+>        	if (other.gameObject.CompareTag("Player")) // Verifica se o objeto que entrou no trigger tem a tag "Player"
+>        	{
+>            	telaDerrota.SetActive(true); // Ativa a tela de derrota
+>            	Cursor.lockState = CursorLockMode.None; // Desbloqueia o cursor do mouse
+>            	Cursor.visible = true; // Torna o cursor do mouse visível
+>        	}
+>    	}
 
-    	// Start is called before the first frame update
-    	void Start()
-    	{
-        	// M�todo Start vazio, pode ser removido se n�o for usado
-    	}
+>    	 public void Reiniciar() // Método para reiniciar a cena
+>    	 { 
+>        	SceneManager.LoadScene("Fase4"); // Carrega a cena "Fase4"
+>    	 }
+>     }
 
-    	// Update is called once per frame
-    	void Update()
-    	{
-        	// M�todo Update vazio, pode ser removido se n�o for usado
-    	}
-
-    	private void OnTriggerEnter(Collider other) // M�todo chamado quando outro collider entra no trigger
-    	{
-        	if (other.gameObject.CompareTag("Player")) // Verifica se o objeto que entrou no trigger tem a tag "Player"
-        	{
-            	telaDerrota.SetActive(true); // Ativa a tela de derrota
-            	Cursor.lockState = CursorLockMode.None; // Desbloqueia o cursor do mouse
-            	Cursor.visible = true; // Torna o cursor do mouse vis�vel
-        	}
-    	}
-
-    	public void Reiniciar() // M�todo para reiniciar a cena
-    	{
-        	SceneManager.LoadScene("Fase4"); // Carrega a cena "Fase4"
-    	}
-     }
 
 ##
-
 
 ## **Iluminação**
