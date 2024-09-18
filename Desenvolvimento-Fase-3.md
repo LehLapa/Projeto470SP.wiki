@@ -64,7 +64,7 @@ A seguir, vamos abordar como foi todo o processo detalhado de desenvolvimento da
 
 
 # **Câmera**
-A câmera é um elemento muito importante para cena, rotacionando de forma 360° movimentando também o jogador com ela. 
+A câmera é um elemento muito importante para cena, rotacionando de forma consistente e movimentando também o jogador com ela. 
 
 # **Representação na Cena**
 
