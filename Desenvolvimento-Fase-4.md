@@ -20,234 +20,264 @@
 
 # **Desenvolvimento**
 
+A seguir, vamos abordar como foi todo o processo detalhado de desenvolvimento da cena representada abaixo.
 
-# **Movimentação **
+![image](https://github.com/user-attachments/assets/4d04238a-a48c-4f01-b9b6-800e72d6a6e7)
+
+# **Movimentação**
+
+Outro fator importante é a movimentação, utilizamos as teclas W, A, S, D.
+- **Tecla W**: Pressione para mover o personagem para a frente.
+- **Tecla A**: Pressione para mover o personagem para a esquerda.
+- **Tecla S**: Pressione para mover o personagem para trás.
+- **Tecla D**: Pressione para mover o personagem para a direita.
+- **Barra de Espaço:** Pressione para pular.
+
+Além disso, ele rotaciona o objeto conforme o movimento do mouse e bloqueia o cursor no centro da tela, detectando se os cliques foram pressionados pelo Botão Mouse (0)
+
 # **Representação na Cena**
 
 # **Script da Movimentação**
-	using System.Collections;
-	using System.Collections.Generic;
-	using UnityEngine;
 
-	public class NewBehaviourScript : MonoBehaviour
-	{
-    		public float velocidade = 1f; // Velocidade de movimento do objeto
-    		public float pulo = 0.5f; // Altura do pulo do objeto
+<img height="410" width="450" src="https://github.com/user-attachments/assets/3b928ea9-3ef5-40f8-a7a4-6629a376348e">
+<img height="400" width="400" src="https://github.com/user-attachments/assets/e9d1b187-f608-443b-9b4e-1149f5db8883">
 
-
-    	// Start is called before the first frame update
-    	void Start()
-    	{
-        	Cursor.lockState = CursorLockMode.Locked; // Trava o cursor no centro da tela
-        	Cursor.visible = false; // Torna o cursor invis�vel
-    	}
+>
+>	   using System.Collections;
+>	   using System.Collections.Generic;
+>	   using UnityEngine;
+>
 
 
-    	// Update is called once per frame
-    	void Update()
-    	{
-        	if (Input.GetKey(KeyCode.D)) { transform.Translate(velocidade, 0f, 0f); } // Move para a direita
-        	if (Input.GetKey(KeyCode.A)) { transform.Translate(-velocidade, 0f, 0f); } // Move para a esquerda
-        	if (Input.GetKey(KeyCode.S)) { transform.Translate(0.0f, 0f, -velocidade); } // Move para tr�s
-        	if (Input.GetKey(KeyCode.W)) { transform.Translate(0.0f, 0f, velocidade); } // Move para frente
-        	if (Input.GetKey(KeyCode.Space)) { transform.Translate(0.0f, pulo, 0.0f); } // Pula
-
-        	bool isLeftButtonDown = Input.GetMouseButtonDown(0); // Verifica se o bot�o esquerdo do mouse foi pressionado
-        	bool isRightButtonDown = Input.GetMouseButtonDown(1); // Verifica se o bot�o direito do mouse foi pressionado
-        	bool isMiddleButtonDown = Input.GetMouseButtonDown(2); // Verifica se o bot�o do meio do mouse foi pressionado
-        	print(isLeftButtonDown); // Imprime no console se o bot�o esquerdo do mouse foi pressionado
-
-        	Rotacionar(); // Chama o m�todo para rotacionar o objeto
-    	}
+>	    public class NewBehaviourScript : MonoBehaviour
+>	    {
+>    		  public float velocidade = 1f; // Velocidade de movimento do objeto
+>    		  public float pulo = 0.5f; // Altura do pulo do objeto
 
 
-    	void Rotacionar()
-    	{
-        	float moveMouse = Input.GetAxis("Mouse X"); // Obt�m o movimento do mouse no eixo X
-        	transform.Rotate(0f, moveMouse, 0f); // Rotaciona o objeto com base no movimento do mouse
-    	}
-  }
+>    	// Start is called before the first frame update
+>    	void Start()
+>    	{
+>        	Cursor.lockState = CursorLockMode.Locked; // Trava o cursor no centro da tela
+>        	Cursor.visible = false; // Torna o cursor invisível
+>    	}
+
+
+>    	// Update is called once per frame
+>    	void Update()
+>    	{
+>        	if (Input.GetKey(KeyCode.D)) { transform.Translate(velocidade, 0f, 0f); } // Move para a direita
+>        	if (Input.GetKey(KeyCode.A)) { transform.Translate(-velocidade, 0f, 0f); } // Move para a esquerda
+>        	if (Input.GetKey(KeyCode.S)) { transform.Translate(0.0f, 0f, -velocidade); } // Move para trás
+>        	if (Input.GetKey(KeyCode.W)) { transform.Translate(0.0f, 0f, velocidade); } // Move para frente
+>        	if (Input.GetKey(KeyCode.Space)) { transform.Translate(0.0f, pulo, 0.0f); } // Pula
+>
+>        	bool isLeftButtonDown = Input.GetMouseButtonDown(0); // Verifica se o botão esquerdo do mouse foi pressionado
+>        	bool isRightButtonDown = Input.GetMouseButtonDown(1); // Verifica se o botão direito do mouse foi pressionado
+>        	bool isMiddleButtonDown = Input.GetMouseButtonDown(2); // Verifica se o botão do meio do mouse foi pressionado
+>        	print(isLeftButtonDown); // Imprime no console se o botão esquerdo do mouse foi pressionado
+>
+>        	Rotacionar(); // Chama o método para rotacionar o objeto
+>    	}
+
+
+>    	void Rotacionar()
+>    	{
+>        	float moveMouse = Input.GetAxis("Mouse X"); // Obtém o movimento do mouse no eixo X
+>        	transform.Rotate(0f, moveMouse, 0f); // Rotaciona o objeto com base no movimento do mouse
+>    	}
+>     }
 
 ##
 
 
 # **Painel de Senha**
+
+Esse script é responsável por controlar um painel de senha, onde o jogador insere números. Ele verifica se a senha digitada está correta, ativando a porta quando a senha for válida e mostrando mensagens de feedback.
+
 # **Representação na Cena**
 
 # **Script do Painel de Senha**
 
-	using System.Collections;
-	using System.Collections.Generic;
-	using TMPro;
-	using UnityEngine;
-	using UnityEngine.UI;
 
-	public class Senha : MonoBehaviour
-	{
-    		[Header("Senha")]
-    		public TextMeshProUGUI telasenha; // Texto que mostra a senha inserida
-    		public string senhacorreta = "1234"; // Senha correta
-    		private string senhainserida = ""; // Senha inserida pelo jogador
-
-    		[Header("Bot�es")]
-    		public Button[] numberButtons; // Array de bot�es num�ricos
-
-    		[Header("Objetos para Ativar")]
-    		public GameObject txtsenhacorreta; // Mensagem de senha correta
-    		public GameObject txtsenhaincorreta; // Mensagem de senha incorreta
-    		public GameObject painelsenha; // Painel da senha
-    		public GameObject cliqueaqui; // Mensagem para interagir com a senha
-    		public GameObject porta; // Porta a ser desbloqueada
+>	   using System.Collections;
+>	   using System.Collections.Generic;
+>	   using TMPro;
+>	   using UnityEngine;
+>	   using UnityEngine.UI;
 
 
+>	    public class Senha : MonoBehaviour
+>	  {
+>    		[Header("Senha")]
+>    		public TextMeshProUGUI telasenha; // Texto que mostra a senha inserida
+>    		public string senhacorreta = "1234"; // Senha correta
+>    		private string senhainserida = ""; // Senha inserida pelo jogador
+>
+>    		[Header("Botões")]
+>    		public Button[] numberButtons; // Array de botões numéricos
+>
+>    		[Header("Objetos para Ativar")]
+>    		public GameObject txtsenhacorreta; // Mensagem de senha correta
+>    		public GameObject txtsenhaincorreta; // Mensagem de senha incorreta
+>    		public GameObject painelsenha; // Painel da senha
+>    		public GameObject cliqueaqui; // Mensagem para interagir com a senha
+>    		public GameObject porta; // Porta a ser desbloqueada
+>
 
-    	void Start()
-    	{
-        	// Adiciona um ouvinte de clique a cada bot�o num�rico
-        	for (int i = 0; i < numberButtons.Length; i++)
-        {
-            	int number = i + 1; // Define o n�mero correspondente ao bot�o
-            	numberButtons[i].onClick.AddListener(() => OnNumberButtonClick(number));
-        	}
-   	 }
+
+>    	void Start()
+>    	{
+>        	// Adiciona um ouvinte de clique a cada botão numérico
+>        	for (int i = 0; i < numberButtons.Length; i++)
+>        	{
+>            	int number = i + 1; // Define o número correspondente ao botão
+>            	numberButtons[i].onClick.AddListener(() => OnNumberButtonClick(number));
+>        	}
+>   	 }
+>
+
+>    	void Update() { }
+>
+>    		// Adiciona o número clicado à senha inserida e atualiza a exibição
+>    		public void OnNumberButtonClick(int number)
+>    		{
+>        		if (senhainserida.Length < 4) // Verifica se a senha inserida tem menos de 4 dígitos
+>        		{
+>            	senhainserida += number.ToString(); // Adiciona o número à senha inserida
+>            	telasenha.text = senhainserida; // Atualiza o texto da senha
+>        		}
+>    		}
+>
+>    		// Verifica se a senha inserida está correta e realiza ações apropriadas
+>    	public void CheckPassword()
+>    	{
+>        	if (senhainserida == senhacorreta) // Verifica se a senha inserida é a correta
+>        	{
+>            	Debug.Log("Senha correta!"); // Mensagem de sucesso no console
+>            	txtsenhacorreta.SetActive(true); // Ativa a mensagem de senha correta
+>            	senhainserida = ""; // Limpa a senha inserida
+>            	telasenha.text = senhainserida; // Atualiza o texto da senha
+>            	porta.SetActive(false); // Abre a porta
+>        	}
+>        	else
+>        	{
+>            	Debug.Log("Senha incorreta!"); // Mensagem de erro no console
+>            	senhainserida = ""; // Limpa a senha inserida
+>            	telasenha.text = senhainserida; // Atualiza o texto da senha
+>            	txtsenhaincorreta.SetActive(true); // Ativa a mensagem de senha incorreta
+>            	Invoke("TxtSenhaDesativar", 2); // Desativa a mensagem de senha incorreta após 2 segundos
+>        	}
+>    	}
+
+>    		// Desativa a mensagem de senha incorreta
+>    	public void TxtSenhaDesativar()
+>    	{
+>        	txtsenhaincorreta.SetActive(false);
+>    	}
 
 
-    	void Update() { }
+>    	// Fecha o painel da senha e altera o estado do cursor
+>    	public void Fechar()
+>    	{
+>        	painelsenha.SetActive(false); // Desativa o painel da senha
+>        	Cursor.lockState = CursorLockMode.Locked; // Trava o cursor
+>        	Cursor.visible = false; // Torna o cursor invisível
+>    	}
 
-    		// Adiciona o n�mero clicado � senha inserida e atualiza a exibi��o
-    		public void OnNumberButtonClick(int number)
-    		{
-        		if (senhainserida.Length < 4) // Verifica se a senha inserida tem menos de 4 d�gitos
-        	{
-            	senhainserida += number.ToString(); // Adiciona o n�mero � senha inserida
-            	telasenha.text = senhainserida; // Atualiza o texto da senha
-        	}
-    }
+>    	// Ativa a mensagem de interagir com a senha e abre o painel quando a tecla F é pressionada
+>    	public void OnTriggerStay(Collider other)
+>    	{
+>        	if (other.gameObject.CompareTag("Player"))
+>        	{
+>            	cliqueaqui.SetActive(true);
+>            	Debug.Log("colidiu com player");
+>        	}
+>
+>        	if (Input.GetKeyDown(KeyCode.F)) // Verifica se a tecla F foi pressionada
+>        	{
+>            	Cursor.lockState = CursorLockMode.None; // Destrava o cursor
+>            	Cursor.visible = true; // Torna o cursor visível
+>            	painelsenha.SetActive(true); // Ativa o painel da senha
+>        	}
+>    	}
 
-    		// Verifica se a senha inserida est� correta e realiza a��es apropriadas
-    	public void CheckPassword()
-    	{
-        	if (senhainserida == senhacorreta) // Verifica se a senha inserida � a correta
-        	{
-            	Debug.Log("Senha correta!"); // Mensagem de sucesso no console
-            	txtsenhacorreta.SetActive(true); // Ativa a mensagem de senha correta
-            	senhainserida = ""; // Limpa a senha inserida
-            	telasenha.text = senhainserida; // Atualiza o texto da senha
-            	porta.SetActive(false); // Ativa a porta
-        	}
-
-       		else
-        	{
-            	Debug.Log("Senha incorreta!"); // Mensagem de erro no console
-            	senhainserida = ""; // Limpa a senha inserida
-            	telasenha.text = senhainserida; // Atualiza o texto da senha
-            	txtsenhaincorreta.SetActive(true); // Ativa a mensagem de senha incorreta
-            	Invoke("TxtSenhaDesativar", 2); // Desativa a mensagem de senha incorreta ap�s 2 segundos
-        	}
-    	}
-
-    		// Desativa a mensagem de senha incorreta
-    	public void TxtSenhaDesativar()
-    	{
-        	txtsenhaincorreta.SetActive(false);
-    	}
-
-    	// Fecha o painel da senha e altera o estado do cursor
-    	public void Fechar()
-    	{
-       		painelsenha.SetActive(false); // Desativa o painel da senha
-        	Cursor.lockState = CursorLockMode.Locked; // Trava o cursor
-        	Cursor.visible = false; // Torna o cursor invis�vel
-    	}
-
-    	// Ativa a mensagem de interagir com a senha e abre o painel quando a tecla F � pressionada
-    	public void OnTriggerStay(Collider other)
-    	{
-        	if (other.gameObject.CompareTag("Player"))
-        	{
-            	cliqueaqui.SetActive(true);
-            	Debug.Log("colidiu com player");
-        	}
-
-        	if (Input.GetKeyDown(KeyCode.F)) // Verifica se a tecla F foi pressionada
-        	{
-            	Cursor.lockState = CursorLockMode.None; // Destrava o cursor
-            	Cursor.visible = true; // Torna o cursor vis�vel
-            	painelsenha.SetActive(true); // Ativa o painel da senha
-        	}
-    	}
-
-    	// Desativa a mensagem de interagir quando o jogador sai da �rea de colis�o
-    	void OnTriggerExit(Collider other)
-    	{
-        	if (other.gameObject.CompareTag("Player"))
-            	cliqueaqui.SetActive(false); // Desativa a mensagem de interagir
-    	}
-     }
-
+>    	// Desativa a mensagem de interagir quando o jogador sai da área de colisão
+>    	void OnTriggerExit(Collider other)
+>    	{
+>        	if (other.gameObject.CompareTag("Player"))
+>            	cliqueaqui.SetActive(false); // Desativa a mensagem de interagir
+>    	}
+>     }
+>
 
 ##
 
 # **Pichação (Habilidade)**
+
+Esse script permite que o jogador faça "pichações" no cenário ao clicar com o mouse. Ele projeta um raio para detectar onde o jogador está mirando e, se acertar um objeto com a tag "prédios", cria uma imagem de grafite no local, enquanto toca um som. O script também controla uma tela de fim de jogo após um certo tempo de pichação
 # **Representação na Cena**
 
 # **Script de Pichação**
-	using UnityEngine;
-
-	public class GraffitiScript : MonoBehaviour
-	{
-    	Ray ray; // Declara��o do raio que ser� usado para detectar colis�es
-    	Vector3 point; // Ponto na tela onde o raio ser� lan�ado
-
-    	public Camera _camera; // Refer�ncia � c�mera principal
-    	public GameObject imagePrefab; // Prefab da imagem que ser� instanciada
-    	public AudioSource somGrafite; // Som que ser� tocado ao grafitar
-
-    	public GameObject telaFimDeJogo; // Tela de fim de jogo que ser� ativada
-
-    	private bool ContarTempoGrafite = false; // Flag para controlar o tempo de grafite
-    	private float tempoGrafite = 0f; // Tempo decorrido desde o in�cio do grafite
 
 
+>	    using UnityEngine;
 
-    	void Update()
-    	{
-        	if (ContarTempoGrafite) // Verifica se o tempo de grafite deve ser contado
-        	{
-            	tempoGrafite += 1 * Time.deltaTime; // Incrementa o tempo de grafite
-            	if (tempoGrafite >= 2 && tempoGrafite <= 4) // Verifica se o tempo est� entre 2 e 4 segundos
-            	{
-                	telaFimDeJogo.SetActive(true); // Ativa a tela de fim de jogo
-                	gameObject.GetComponent<NewBehaviourScript>().enabled = true; // Habilita um novo script
-            	}
-        	}
+>	    public class GraffitiScript : MonoBehaviour
+>	   {
+>    	Ray ray; // Declaração do raio que será usado para detectar colisões
+>    	Vector3 point; // Ponto na tela onde o raio será lançado
+>
+>    	public Camera _camera; // Referência à câmera principal
+>    	public GameObject imagePrefab; // Prefab da imagem que será instanciada
+>    	public AudioSource somGrafite; // Som que será tocado ao grafitar
+>
+>    	public GameObject telaFimDeJogo; // Tela de fim de jogo que será ativada
+>
+>    	private bool ContarTempoGrafite = false; // Flag para controlar o tempo de grafite
+>    	private float tempoGrafite = 0f; // Tempo decorrido desde o início do grafite
+>
 
 
-        	else
-        	{
-            	if (Input.GetMouseButtonDown(0)) // Verifica se o bot�o do mouse foi pressionado
-            	{
-                	point = new Vector3(_camera.pixelWidth / 2, _camera.pixelHeight / 2, 0); // Define o ponto no centro da tela
-                	ray = _camera.ScreenPointToRay(point); // Cria um raio a partir do ponto definido
-
-                	RaycastHit hit; // Estrutura para armazenar informa��es sobre a colis�o
-                	float maxDistance = 25.0f; // Dist�ncia m�xima do raio
-
-                	if (Physics.Raycast(ray, out hit, maxDistance)) // Lan�a o raio e verifica se houve colis�o
-                	{
-                    	if (hit.transform.gameObject.CompareTag("predios")) // Verifica se o objeto colidido tem a tag "predios"
-                    	{
-                        	ContarTempoGrafite = true; // Inicia a contagem do tempo de grafite
-                        	somGrafite.Play(); // Toca o som do grafite
-
-                        	GameObject image = Instantiate(imagePrefab, hit.point, Quaternion.LookRotation(hit.normal)); // Instancia a imagem no ponto de colis�o
-                        	image.transform.position += hit.normal * 0.01f; // Ajusta a posi��o da imagem para evitar sobreposi��o
-                    	}
-                   }	
-              } 
-          }
-      }
-    }
+>   	void Update()
+>    	{
+>        	if (ContarTempoGrafite) // Verifica se o tempo de grafite deve ser contado
+>        	{
+>            	tempoGrafite += 1 * Time.deltaTime; // Incrementa o tempo de grafite
+>            	if (tempoGrafite >= 2 && tempoGrafite <= 4) // Verifica se o tempo está entre 2 e 4 segundos
+>            	{
+>                	telaFimDeJogo.SetActive(true); // Ativa a tela de fim de jogo
+>                	gameObject.GetComponent<NewBehaviourScript>().enabled = true; // Habilita um novo script
+>            	}
+>        	}
+>
+>
+>        	else
+>        	{
+>            	if (Input.GetMouseButtonDown(0)) // Verifica se o botão do mouse foi pressionado
+>            	{
+>                	point = new Vector3(_camera.pixelWidth / 2, _camera.pixelHeight / 2, 0); // Define o ponto no centro da tela
+>                	ray = _camera.ScreenPointToRay(point); // Cria um raio a partir do ponto definido
+>
+>                	RaycastHit hit; // Estrutura para armazenar informações sobre a colisão
+>                	float maxDistance = 25.0f; // Distância máxima do raio
+>
+>                	if (Physics.Raycast(ray, out hit, maxDistance)) // Lança o raio e verifica se houve colisão
+>                	{
+>                    	if (hit.transform.gameObject.CompareTag("predios")) // Verifica se o objeto colidido tem a tag "predios"
+>                    	{
+>                        	ContarTempoGrafite = true; // Inicia a contagem do tempo de grafite
+>                        	somGrafite.Play(); // Toca o som do grafite
+>
+>                        	GameObject image = Instantiate(imagePrefab, hit.point, Quaternion.LookRotation(hit.normal)); // Instancia a imagem no ponto de colisão
+>                        	image.transform.position += hit.normal * 0.01f; // Ajusta a posição da imagem para evitar sobreposição
+>                    	}
+>                	}	
+>            	} 
+>           }
+>    	}
+>    }
+>
 
 ##
 
