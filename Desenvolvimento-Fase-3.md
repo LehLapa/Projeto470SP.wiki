@@ -32,7 +32,7 @@ Link irá redirecioná-lo para pasta no Drive: [Acesso ao Jogo](https://drive.go
 
 # Assets Utilizados 
 
-A criação do Museu CCBB (Centro Cultural do Banco do Brasil) e Titanossauro foi realizada por Letícia da Lapa.
+A criação da modelagem do Museu CCBB (Centro Cultural do Banco do Brasil) e Titanossauro foi realizada por Letícia da Lapa.
 
 **Unity Asset Store**
 
