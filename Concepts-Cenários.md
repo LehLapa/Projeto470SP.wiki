@@ -81,6 +81,5 @@ Durante essa fase, a representação da Catedral da Sé será um show de luzes, 
 
 A fachada do Aquário de São Paulo foi alterada para fins criativos, inovadores e composição no cenário. 
 
-Por fim, essa fase acompanhando a narrativa, será uma fase mística, tons de azul e roxo representam o controle mental e a calmaria na fachada do Aquário. Ao iniciar o combate, as luzes se apagam e o alarme de emergência dispara, as luzes vermelhas iniciam e transmite o perigo que a cena irá comportar. Deve ser elaborado em diante o percurso dentro do cenário, que em seu interior contém aquários que o levaram até o ambiente de combate, sendo o aquário e seguindo instruções da narrativa.
+Por fim, essa fase acompanhando a narrativa, será uma fase mística, tons de azul e roxo representam o controle mental, calmaria e uma pequeno toque de perigo na fachada do Aquário. Ao iniciar o combate, as luzes se apagam e o alarme de emergência dispara, as luzes vermelhas iniciam e transmite a tensão que a cena irá comportar. Deve ser elaborado em diante o percurso dentro do cenário, que em seu interior contém aquários que o levaram até o ambiente de combate seguindo instruções da narrativa.
 
-<img width="900" src="https://github.com/LehLapa/Projeto470SP/assets/128638269/3b15060f-d9d2-4566-9635-d1311ccf08ae">
