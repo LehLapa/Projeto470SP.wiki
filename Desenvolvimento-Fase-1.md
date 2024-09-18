@@ -1,7 +1,7 @@
 # Desenvolvimento Fase: Estação da Luz 
 
 Nessa wiki iremos abordar como foi realizada toda a produção da cena, dentre: mecâncias, funcionalidades, movimentações e etc. Criado na Game Engine Unity, o player deverá atravessar todo o fluxo de personagens sem ser empurrado no vão da plataforma, ao atravessar, é preciso passar pelos trens e chegar no checkpoint representado com efeitos, o personagem jogável também possui a habilidade de pichar na cena. 
-(Lembrando que todas as mecânicas estão funcionando, não foi aplicado as modelagens corretas dos personagens até o momento)
+
 
 # Integrantes 
 
