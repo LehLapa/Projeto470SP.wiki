@@ -19,6 +19,12 @@ Clique aqui para assistir à gameplay:
 Para analisar e avaliar essa cena, é preciso a Game Engine Unity com a seguinte versão: **2023.2.11f1**
 # Instalação
 
+1. Clonar o projeto (Pasta está zipada para preservação do Projeto construído na Unity. Possuindo Scripts no C#, Projeto da Unity e imagem referente a pichação.
+
+Link irá redirecioná-lo para pasta no Drive:
+
+2. Instalar, descompactar e abrir o projeto no Unity.
+
 # Assets Utilizados 
 
 # Efeitos Sonoros Utilizados
