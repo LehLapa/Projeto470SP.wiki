@@ -183,7 +183,7 @@
         	if (other.gameObject.CompareTag("Player"))
             	cliqueaqui.SetActive(false); // Desativa a mensagem de interagir
     	}
-   }
+     }
 
 
 ##
@@ -247,7 +247,7 @@
               } 
           }
       }
-  }
+    }
 
 ##
 
@@ -292,7 +292,7 @@
     	{
         	SceneManager.LoadScene("Fase4"); // Carrega a cena "Fase4"
     	}
-   }
+     }
 
 ##
 
