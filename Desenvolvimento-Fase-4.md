@@ -50,8 +50,8 @@ Além disso, ele rotaciona o objeto conforme o movimento do mouse e bloqueia o c
 
 # **Script da Movimentação**
 
-<img height="410" width="450" src="https://github.com/user-attachments/assets/3b928ea9-3ef5-40f8-a7a4-6629a376348e">
-<img height="400" width="400" src="https://github.com/user-attachments/assets/e9d1b187-f608-443b-9b4e-1149f5db8883">
+<img height="410" width="470" src="https://github.com/user-attachments/assets/3b928ea9-3ef5-40f8-a7a4-6629a376348e">
+<img height="400" width="470" src="https://github.com/user-attachments/assets/e9d1b187-f608-443b-9b4e-1149f5db8883">
 
 >
 >	   using System.Collections;
