@@ -1,6 +1,9 @@
 # Desenvolvimento Fase: Museu CCBB (Centro Cultural Banco do Brasil)
 
-Nessa wiki iremos abordar como foi realizada toda a produção da cena, dentre: mecâncias, funcionalidades, movimentações e etc.
+Nessa wiki iremos abordar como foi realizada toda a produção da cena, dentre: mecâncias, funcionalidades, movimentações e etc. Desenvolvido na Game Engine Unity, o jogador deverá adentrar ao Museu, se atentando com os policiais que rondam o local, e desta forma, coletar os ossos posicionados no ambiente. Ao coletar todos, a sirene de perigo despara, o jogador deverá sair o quanto antes do ambiente sem ser pego pelos policiais enquanto deixa suas marcas (grafites) na parede. Escapando do local, as portas se fecham e o jogo se finaliza, e de extrema importância, não deixe ser pego pelos policiais, você irá reiniciar toda sua trajetória perdendo sua pontuação acumulada, muito cuidado! 
+
+Atenção, os grafites realizados não possuem restrições, assim o jogador pode realizar quantos grafites quiser, a contagem será exibida no final ao concluir a cena. 
+
 # Integrantes 
 
 - **Aluna**: Fernanda Viana Marcelino
