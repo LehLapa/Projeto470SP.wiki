@@ -130,6 +130,7 @@ Outro fator importante é a movimentação, utilizamos as teclas W, A, S, D.
 - **Tecla A**: Pressione para mover o personagem para a esquerda.
 - **Tecla S**: Pressione para mover o personagem para trás.
 - **Tecla D**: Pressione para mover o personagem para a direita.
+- **Barra de Espaço**: Pressione para pular
 
 ### Representação na Cena
 
