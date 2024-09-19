@@ -1,4 +1,4 @@
-# Desenvolvimento Fase: Estação da Luz 
+# Desenvolvimento Fase: Catedral da Sé
 
 Nessa wiki iremos abordar como foi realizada toda a produção da cena, dentre: mecâncias, funcionalidades, movimentações e etc. Desenvolvido na Game Engine Unity, o jogador deverá explorar todo o ambiente prestando bastante atenção, encontrar o painel de senhas e digitar quantas cruzes encontrou pelo cenário. Após isso, as barreiras de teias deixadas pelos policiais caem, seguindo, o jogador precisa efetuar o parkour e chegar a Catedral da Sé, seu pichando sua arte na mesma. Muita cautela ao percorrer pelo parkour, se cair, você será redirecionado ao inicio da fase novamente!
 
