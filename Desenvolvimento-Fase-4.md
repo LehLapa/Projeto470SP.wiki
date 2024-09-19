@@ -37,6 +37,11 @@ A modelagem da Catedral da Sé foi elaborada por Carlos Alarcon
 
 # Efeitos Sonoros Utilizados
 
+**Link a seguir** irá redirecioná-lo para a plataforma Youtube.
+
+- [Spray Paint Sound Effect](https://www.youtube.com/watch?v=o0OjLB2A0VQ) (Audio ao usar a habilidade)
+
+
 # **Desenvolvimento**
 
 A seguir, vamos abordar como foi todo o processo detalhado de desenvolvimento da cena representada abaixo.
