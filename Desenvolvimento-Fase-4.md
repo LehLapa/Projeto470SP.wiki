@@ -239,7 +239,7 @@ Esse script é responsável por controlar um painel de senha, onde o jogador ins
 
 # **Pichação (Habilidade)**
 
-Como em todo o projeto, o grafite é a habilidade do nosso protagonista, deixar sua marca espalhada pelo cenário. Nessa cena, ele devera efetuar o parkour pelas pedras, chegar a Catedral da Sé e concluir apenas 1 (um) grafite para concluir a fase. Diferentemente das  outras cenas, o jogador não está sobre situação de perigo, então pode se atentar a concluir a exploração e pulos em obstáculos.
+Como em todo o projeto, o grafite é a habilidade do nosso protagonista, deixar sua marca espalhada pelo cenário. Nessa cena, ele devera efetuar o parkour pelas pedras, chegar a Catedral da Sé e concluir apenas 1 (um) grafite para concluir a fase. Diferentemente das  outras cenas, o jogador não está sobre situação de perigo, então pode se atentar a concluir a exploração e pulos em obstáculos. O pichação é feita pelo click do botão Esquerdo do Mouse (0).
 
 # **Representação na Cena**
 
