@@ -54,6 +54,12 @@ A criação da modelagem do Museu CCBB (Centro Cultural do Banco do Brasil) e Ti
 
 - [Spray Paint Sound Effect](https://www.youtube.com/watch?v=o0OjLB2A0VQ) (Audio ao usar a habilidade)
 
+Audios também utilizados mas sem link para adicionar no momento. 
+
+- Sound Effect Ambiente período da Noite
+
+- Sound Effect Sirene (Alerta)
+
 # **Desenvolvimento**
 
 A seguir, vamos abordar como foi todo o processo detalhado de desenvolvimento da cena representada abaixo.
