@@ -299,8 +299,7 @@ Fazendo parte do **Script de movimentação do personagem**.
 
 ## **Pichação (Habilidade)**
 
-A habilidade de pichação será apresentada e de muita importância em todo o desenvolvimento, está definida para iniciar ao clicar com o botão Direito do Mouse (0). 
-
+A habilidade de pichação será apresentada e de muita importância em todo o desenvolvimento, está definida para iniciar ao clicar com o botão Esquerdo do Mouse (0). 
 
 ### Representação na Cena
 
