@@ -19,7 +19,7 @@ Nessa Wiki, vamos abordar as concepts iniciais dos cenários, seguindo as intru�
 
 - **Manhã**, **Fase 2: Avenida Paulista**
 
-- **Tarde**, **Fase 3: Museu (Centro Cultural Banco do Brasil**
+- **Tarde**, **Fase 3: Museu Centro Cultural Banco do Brasil**
 
 - **Anoitecer**, **Fase 4: Catedral da Sé**
 
