@@ -64,6 +64,8 @@ Nessa Wiki, vamos abordar as Concepts iniciais dos personagens, seguindo as inst
 
 **Turn Around**
 
+<img width="800" src="https://github.com/user-attachments/assets/d0a5d8dc-4ac9-45f0-892f-26833405770c">
+
 # **Aranha de Fio de Ouro - Policiais**
 
 *Características:*
