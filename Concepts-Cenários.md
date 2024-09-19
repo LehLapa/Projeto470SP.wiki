@@ -15,15 +15,15 @@ Nessa Wiki, vamos abordar as concepts iniciais dos cenários, seguindo as intru�
 
  Os horários do dia evoluem ao longo das fases.
 
-- **Amanhecer** **(Estação da Luz (Tutorial do Jogo))**
+- **Amanhecer** **Estação da Luz (Tutorial do Jogo)**
 
-- **Manhã** **Fase 2: (Avenida Paulista)**
+- **Manhã** **Fase 2: Avenida Paulista**
 
-- **Tarde** **Fase 3: (Museu (Centro Cultural Banco do Brasil))**
+- **Tarde** **Fase 3: Museu (Centro Cultural Banco do Brasil**
 
-- **Anoitecer** **(Fase 4: Catedral da Sé)**
+- **Anoitecer** **Fase 4: Catedral da Sé**
 
-- **Madrugada** **(Final) Fase 5: Aquário de SP)**
+- **Madrugada** **(Final) Fase 5: Aquário de SP**
 
 # **Estação da Luz (Tutorial do Jogo)**
 
