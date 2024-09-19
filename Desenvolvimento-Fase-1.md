@@ -273,7 +273,7 @@ Todo o Script apresenta suas respectivas descrições importantes.
 https://github.com/LehLapa/Projeto470SP/assets/128638269/1f5e0a90-e20e-4b33-8e7a-8539d9723c40
 
 ## **Mudança de Cena**
-De maneira mais técnica, no vão existe uma área colisão, ao personagem cair é apresenta a Tela de Game Over, com dois botôes visíveis para retornar ou sair do jogo.
+De maneira mais técnica, no vão existe uma área colisão, ao personagem cair é apresenta a Tela de Game Over, com dois botões visíveis para retornar ou sair do jogo.
  
 ### **Game Over**
 
