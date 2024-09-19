@@ -6,7 +6,7 @@ Nessa wiki iremos abordar como foi realizada toda a produção da cena, dentre: 
 
 - **Aluno**: Carlos Alarcon
 
-- **Aluno**: Nickolas Garcia 
+- **Aluno**: Nickolas Garcia Franco Avelino Lopes
 
 **Cursando**: ETEC Professor Basilídes de Godoy - Ensino Médio Integrado ao Curso Técnico de Programação de Jogos Digitais. 3ºA/2024
 
