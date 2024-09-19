@@ -265,7 +265,7 @@ De maneira geral, este código faz com que o carro se mova no eixo Z, e se destr
 
 # Pichação (Habilidade)
 
-A habilidade de pichação será apresentada e de muita importância em todo o desenvolvimento, está definida para iniciar ao clicar com o botão Direito do Mouse (0). Durante a fase, para alcançar a vitória, o jogador deverá completar 15 pichações espalhadas pelo cenário.
+A habilidade de pichação será apresentada e de muita importância em todo o desenvolvimento, está definida para iniciar ao clicar com o botão Esquerdo do Mouse (0). Durante a fase, para alcançar a vitória, o jogador deverá completar 15 pichações espalhadas pelo cenário.
  
 ## Representação na Cena
 
