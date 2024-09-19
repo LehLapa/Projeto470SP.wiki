@@ -414,7 +414,7 @@ https://github.com/user-attachments/assets/20c16d61-ddb3-4e94-bcbd-a495a269dec0
 
 # **Pichação (Habilidade)**
 
-A habilidade de pichação será apresentada e de muita importância em todo o desenvolvimento, está definida para iniciar ao clicar com o botão Direito do Mouse (0).
+A habilidade de pichação será apresentada e de muita importância em todo o desenvolvimento, está definida para iniciar ao clicar com o botão Esquerdo do Mouse (0).
 
 # **Representação na Cena**
 
